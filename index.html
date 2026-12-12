@@ -1,1 +1,51 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vexa</title><body style="font-family:system-ui;background:#0b0d17;color:#f2f4ff;display:grid;place-items:center;height:100vh;margin:0"><div style="text-align:center"><h1 style="font-size:42px;margin:0">Vexa</h1><p style="color:#9aa3c7">شغال</p></div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<title>Vexa — learn a language</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<div id="gate" class="gate" hidden>
+  <div class="gate-card">
+    <div class="logo-mark">V</div>
+    <h1>Welcome to Vexa</h1>
+    <p class="muted">Pick a display name. It stays on this device and is only used to greet you.</p>
+    <form id="gate-form" autocomplete="off">
+      <label class="sr-only" for="gate-name">Display name</label>
+      <input id="gate-name" name="name" type="text" maxlength="24" placeholder="Your name" required>
+      <button class="btn primary" type="submit">Start learning</button>
+    </form>
+    <p class="tiny muted">Pi sign-in is not connected yet. This is a local profile for now.</p>
+  </div>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="logo-mark small">V</span>
+    <span>Vexa</span>
+  </a>
+  <div class="who" id="who"></div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<nav class="bottomnav" id="nav">
+  <a href="#/" data-nav="home"><span class="ico">◆</span><span>Home</span></a>
+  <a href="#/progress" data-nav="progress"><span class="ico">▤</span><span>Progress</span></a>
+</nav>
+
+<footer class="footer">
+  <p>Vexa · first version. Chinese and German lessons should be reviewed by a native speaker before launch.</p>
+</footer>
+
+<script src="/content/en.js"></script>
+<script src="/content/ar.js"></script>
+<script src="/content/zh.js"></script>
+<script src="/content/de.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
