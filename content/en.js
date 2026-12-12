@@ -30,7 +30,7 @@ window.VEXA.en = {
         "English"
        ],
        "a": 1,
-       "w": "The answer is study. English sentences usually follow one order: subject, then verb, then the rest."
+       "w": "Study is the action; We is the subject and English the object."
       },
       {
        "q": "Which one is a complete sentence?",
@@ -40,21 +40,21 @@ window.VEXA.en = {
         "Very tired."
        ],
        "a": 1,
-       "w": "The answer is He sleeps. Every sentence needs a subject: I, you, he, she, it, we, they."
+       "w": "Only He sleeps has a subject and a verb; the others are fragments."
       },
       {
        "q": "Type the missing verb: I ___ a teacher. (the verb to be)",
        "ans": [
         "am"
        ],
-       "w": "The answer is am. A complete sentence can be very short: I work. She sleeps."
+       "w": "I always takes am, never is or are."
       },
       {
        "q": "Type the subject in: They work here.",
        "ans": [
         "they"
        ],
-       "w": "The answer is they. English sentences usually follow one order: subject, then verb, then the rest."
+       "w": "They is the doer here; work is the verb."
       }
      ]
     },
@@ -84,7 +84,7 @@ window.VEXA.en = {
         "Reading books"
        ],
        "a": 1,
-       "w": "The answer is Studying English. A short text has one main idea. The other sentences give details about it."
+       "w": "Both sentences are about study, not about the evening."
       },
       {
        "q": "Where does the main idea usually appear?",
@@ -94,7 +94,7 @@ window.VEXA.en = {
         "Nowhere"
        ],
        "a": 0,
-       "w": "The answer is In the first sentence. Read the first sentence, it often states the main idea."
+       "w": "Writers usually state the point first and support it after."
       },
       {
        "q": "Type the word that means the most important idea of a text.",
@@ -102,7 +102,7 @@ window.VEXA.en = {
         "main idea",
         "main"
        ],
-       "w": "The answer is main idea. Ask yourself: what is this text mostly about?"
+       "w": "Main idea names the point; the other choices are marks or shapes."
       },
       {
        "q": "A main idea is...",
@@ -112,7 +112,7 @@ window.VEXA.en = {
         "the longest word"
        ],
        "a": 0,
-       "w": "The answer is the point of the text. A short text has one main idea. The other sentences give details about it."
+       "w": "A main idea is the point, not a mark or the longest word."
       }
      ]
     },
@@ -142,7 +142,7 @@ window.VEXA.en = {
         "closed"
        ],
        "a": 1,
-       "w": "The answer is the way out. Signs use short words and no verbs. Learn the shapes you see every day."
+       "w": "EXIT marks where you leave; ENTRANCE is the way in."
       },
       {
        "q": "Which pair are opposites?",
@@ -152,14 +152,14 @@ window.VEXA.en = {
         "enter / entrance"
        ],
        "a": 0,
-       "w": "The answer is open / closed. OPEN and CLOSED are opposites. PUSH and PULL tell you what to do with a door."
+       "w": "Only open and closed are opposite states; push and enter are actions."
       },
       {
        "q": "Type the word that means the way in.",
        "ans": [
         "entrance"
        ],
-       "w": "The answer is entrance. EXIT is the way out, ENTRANCE is the way in."
+       "w": "ENTRANCE is the way in; EXIT is the way out."
       },
       {
        "q": "Closed on Sunday means the shop is...",
@@ -169,7 +169,7 @@ window.VEXA.en = {
         "new"
        ],
        "a": 1,
-       "w": "The answer is shut. Signs use short words and no verbs. Learn the shapes you see every day."
+       "w": "Closed means shut, so the shop does not open that day."
       }
      ]
     }
@@ -201,7 +201,7 @@ window.VEXA.en = {
         "My Name Is Omar"
        ],
        "a": 1,
-       "w": "The answer is My name is Omar. English writing starts with a capital letter and ends with a full stop."
+       "w": "It needs a capital for the name and a full stop at the end."
       },
       {
        "q": "What does a question end with?",
@@ -211,14 +211,14 @@ window.VEXA.en = {
         "A comma"
        ],
        "a": 1,
-       "w": "The answer is A question mark. Capitalise the first word and names: Ahmed lives in Cairo."
+       "w": "A question ends with a question mark, a statement with a full stop."
       },
       {
        "q": "Type the pronoun that is always written with a capital letter.",
        "ans": [
         "i"
        ],
-       "w": "The answer is i. Questions end with a question mark: Where do you live?"
+       "w": "English always writes I as a capital, even mid-sentence."
       },
       {
        "q": "Every sentence needs a capital letter and a...",
@@ -228,7 +228,7 @@ window.VEXA.en = {
         "question mark"
        ],
        "a": 1,
-       "w": "The answer is full stop. English writing starts with a capital letter and ends with a full stop."
+       "w": "A sentence opens with a capital and closes with a full stop."
       }
      ]
     },
@@ -258,7 +258,7 @@ window.VEXA.en = {
         "and"
        ],
        "a": 1,
-       "w": "The answer is because. Three small words join two ideas: and adds, but contrasts, because explains."
+       "w": "The second half gives the reason, so because fits and but does not."
       },
       {
        "q": "Choose the best word: He is small ___ strong.",
@@ -268,21 +268,21 @@ window.VEXA.en = {
         "or"
        ],
        "a": 0,
-       "w": "The answer is but. I am tired and hungry. (two things are true)"
+       "w": "But marks the contrast; because would wrongly give a reason."
       },
       {
        "q": "Type the word that adds two ideas together.",
        "ans": [
         "and"
        ],
-       "w": "The answer is and. I am tired but happy. (contrast) I am happy because I passed. (reason)"
+       "w": "And joins two ideas; because would give a reason instead."
       },
       {
        "q": "Type the word that gives a reason.",
        "ans": [
         "because"
        ],
-       "w": "The answer is because. Three small words join two ideas: and adds, but contrasts, because explains."
+       "w": "Because introduces a reason; and only adds."
       }
      ]
     },
@@ -312,7 +312,7 @@ window.VEXA.en = {
         "My name is Sara."
        ],
        "a": 1,
-       "w": "The answer is I work in a school. Three sentences cover name, place and work."
+       "w": "Work answers what you do; live answers where you are."
       },
       {
        "q": "Choose the correct sentence.",
@@ -322,14 +322,14 @@ window.VEXA.en = {
         "Live I in Cairo."
        ],
        "a": 0,
-       "w": "The answer is I live in Cairo. My name is Sara. I live in Cairo. I work in a school."
+       "w": "English order is subject, verb, then place."
       },
       {
        "q": "Type the missing word: My name ___ Omar.",
        "ans": [
         "is"
        ],
-       "w": "The answer is is. Keep the same order every time you practise."
+       "w": "My name is singular, so the verb is is."
       },
       {
        "q": "Where does the time usually go in a simple sentence?",
@@ -339,7 +339,7 @@ window.VEXA.en = {
         "Never"
        ],
        "a": 0,
-       "w": "The answer is At the end. Three sentences cover name, place and work."
+       "w": "Time usually comes last: I study English every evening."
       }
      ]
     }
@@ -371,7 +371,7 @@ window.VEXA.en = {
         "a"
        ],
        "a": 1,
-       "w": "The answer is ticket. English speakers say the important word louder and longer. Listening for it gives you the meaning even when you miss small words."
+       "w": "The stressed word carries the new information, here the ticket."
       },
       {
        "q": "Stressed words are usually...",
@@ -381,14 +381,14 @@ window.VEXA.en = {
         "removed"
        ],
        "a": 0,
-       "w": "The answer is louder and longer. Stress changes the message: I did not say THAT is different from I did not SAY that."
+       "w": "Stress means more volume and length, not less."
       },
       {
        "q": "Type the word that carries the main information in: She bought a RED car.",
        "ans": [
         "red"
        ],
-       "w": "The answer is red. Catch the stressed word first, then fill in the small words."
+       "w": "Red is the new information; she and bought are already known."
       },
       {
        "q": "Which word would you stress: I said BLUE, not green?",
@@ -398,7 +398,7 @@ window.VEXA.en = {
         "not"
        ],
        "a": 1,
-       "w": "The answer is blue. English speakers say the important word louder and longer. Listening for it gives you the meaning even when you miss small words."
+       "w": "The contrast is blue against green, so blue takes the stress."
       }
      ]
     },
@@ -428,7 +428,7 @@ window.VEXA.en = {
         "five"
        ],
        "a": 0,
-       "w": "The answer is fifteen. Numbers are the hardest part of listening. Train the pairs that sound alike."
+       "w": "Fifteen stresses the second half; fifty stresses the first."
       },
       {
        "q": "Seven fifty means...",
@@ -438,7 +438,7 @@ window.VEXA.en = {
         "70.50"
        ],
        "a": 1,
-       "w": "The answer is 7.50. teen numbers stress the second part: thirTEEN. Tens stress the first: THIRty."
+       "w": "Seven fifty is seven dollars fifty, not seven fifteen."
       },
       {
        "q": "Type the number you hear: THIRty.",
@@ -446,7 +446,7 @@ window.VEXA.en = {
         "30",
         "thirty"
        ],
-       "w": "The answer is 30. Prices: five ninety-nine means 5.99."
+       "w": "THIRty stresses the first part, which makes it thirty, not thirteen."
       },
       {
        "q": "Type the number: nine ninety-nine.",
@@ -454,7 +454,7 @@ window.VEXA.en = {
         "9.99",
         "nine ninety nine"
        ],
-       "w": "The answer is 9.99. Numbers are the hardest part of listening. Train the pairs that sound alike."
+       "w": "Nine ninety-nine is 9.99, not 9.09."
       }
      ]
     },
@@ -484,7 +484,7 @@ window.VEXA.en = {
         "He sits down."
        ],
        "a": 1,
-       "w": "The answer is Sit down. Instructions use the verb first and no subject."
+       "w": "An instruction starts with the verb and has no subject."
       },
       {
        "q": "Which word makes an instruction polite?",
@@ -494,14 +494,14 @@ window.VEXA.en = {
         "No"
        ],
        "a": 0,
-       "w": "The answer is Please. Sit down. Open your book. Listen carefully."
+       "w": "Please makes a command polite; now only adds time."
       },
       {
        "q": "Type the verb in: Close the window.",
        "ans": [
         "close"
        ],
-       "w": "The answer is close. Please makes it polite: Please close the door."
+       "w": "Close is the action; the window is what it acts on."
       },
       {
        "q": "Instructions usually start with...",
@@ -511,7 +511,7 @@ window.VEXA.en = {
         "a question word"
        ],
        "a": 0,
-       "w": "The answer is the verb. Instructions use the verb first and no subject."
+       "w": "Instructions begin with the verb: Sit, Close, Open."
       }
      ]
     }
@@ -543,7 +543,7 @@ window.VEXA.en = {
         "I am fine."
        ],
        "a": 0,
-       "w": "The answer is Nice to meet you too. The first exchange in English is short and fixed. Learn it as one block."
+       "w": "You return the same phrase; Yes, please answers an offer."
       },
       {
        "q": "Which is a greeting?",
@@ -553,7 +553,7 @@ window.VEXA.en = {
         "Sorry"
        ],
        "a": 1,
-       "w": "The answer is Hello. Hello, my name is Ahmed. Nice to meet you."
+       "w": "Hello greets; Goodbye leaves and Sorry apologises."
       },
       {
        "q": "Type the reply to How are you? (two words, starting with I)",
@@ -562,7 +562,7 @@ window.VEXA.en = {
         "i'm fine",
         "i am good"
        ],
-       "w": "The answer is i am fine. Answer with the same shape: Nice to meet you too."
+       "w": "The standard reply is I am fine, starting with I."
       },
       {
        "q": "My name ___ Ahmed.",
@@ -572,7 +572,7 @@ window.VEXA.en = {
         "am"
        ],
        "a": 0,
-       "w": "The answer is is. The first exchange in English is short and fixed. Learn it as one block."
+       "w": "My name is singular, so the verb is is."
       }
      ]
     },
@@ -602,7 +602,7 @@ window.VEXA.en = {
         "Speak you English?"
        ],
        "a": 1,
-       "w": "The answer is Do you speak English?. Questions rise at the end in English. Practise the melody, not just the words."
+       "w": "A present simple question needs do before the subject."
       },
       {
        "q": "Yes or no questions usually...",
@@ -612,21 +612,21 @@ window.VEXA.en = {
         "stay flat"
        ],
        "a": 0,
-       "w": "The answer is rise at the end. Yes or no questions go up: Do you speak English?"
+       "w": "Yes or no questions rise at the end; statements fall."
       },
       {
        "q": "Type the question word for a place.",
        "ans": [
         "where"
        ],
-       "w": "The answer is where. Wh questions usually go down: Where are you from?"
+       "w": "Where asks about a place; when asks about time."
       },
       {
        "q": "Type the question word for time.",
        "ans": [
         "when"
        ],
-       "w": "The answer is when. Questions rise at the end in English. Practise the melody, not just the words."
+       "w": "When asks about time; where asks about place."
       }
      ]
     },
@@ -656,7 +656,7 @@ window.VEXA.en = {
         "Coffee!"
        ],
        "a": 1,
-       "w": "The answer is Can I have a coffee, please?. A short script you can say in any cafe."
+       "w": "Can I have plus please is the polite way to order."
       },
       {
        "q": "That is all means...",
@@ -666,14 +666,14 @@ window.VEXA.en = {
         "one more"
        ],
        "a": 0,
-       "w": "The answer is nothing more. Can I have a coffee, please?"
+       "w": "That is all closes the order; nothing else is wanted."
       },
       {
        "q": "Type the word that makes a request polite.",
        "ans": [
         "please"
        ],
-       "w": "The answer is please. That is all, thank you. How much is it?"
+       "w": "Please turns a request into a polite one."
       },
       {
        "q": "How do you ask the price?",
@@ -683,7 +683,7 @@ window.VEXA.en = {
         "What is it?"
        ],
        "a": 0,
-       "w": "The answer is How much is it?. A short script you can say in any cafe."
+       "w": "Price uses how much; how many counts things."
       }
      ]
     }
@@ -715,7 +715,7 @@ window.VEXA.en = {
         "are"
        ],
        "a": 1,
-       "w": "The answer is is. To be is the most common English verb. It changes with the subject."
+       "w": "She takes is; am goes with I and are with we."
       },
       {
        "q": "We ___ ready.",
@@ -725,21 +725,21 @@ window.VEXA.en = {
         "are"
        ],
        "a": 2,
-       "w": "The answer is are. I am. You are. He, she, it is. We, you, they are."
+       "w": "We takes are."
       },
       {
        "q": "Type the correct form: I ___ hungry.",
        "ans": [
         "am"
        ],
-       "w": "The answer is am. Use it for names, jobs, feelings and places: I am a student. She is tired."
+       "w": "I takes am."
       },
       {
        "q": "Type the correct form: You ___ welcome.",
        "ans": [
         "are"
        ],
-       "w": "The answer is are. To be is the most common English verb. It changes with the subject."
+       "w": "You takes are, singular or plural."
       }
      ]
     },
@@ -769,7 +769,7 @@ window.VEXA.en = {
         "an"
        ],
        "a": 0,
-       "w": "The answer is a. Use a for one thing you have not named yet. Use the for a thing both people already know."
+       "w": "A first mention of one countable thing takes a."
       },
       {
        "q": "Which is correct?",
@@ -779,14 +779,14 @@ window.VEXA.en = {
         "the apple a"
        ],
        "a": 1,
-       "w": "The answer is an apple. I saw a dog. The dog was black."
+       "w": "An comes before a vowel sound, as in apple."
       },
       {
        "q": "Type the article for a thing both people already know.",
        "ans": [
         "the"
        ],
-       "w": "The answer is the. Use an before a vowel sound: an apple, an hour."
+       "w": "The marks something both people already know."
       },
       {
        "q": "She is ___ engineer.",
@@ -796,7 +796,7 @@ window.VEXA.en = {
         "the"
        ],
        "a": 1,
-       "w": "The answer is an. Use a for one thing you have not named yet. Use the for a thing both people already know."
+       "w": "Engineer starts with a vowel sound, so it takes an."
       }
      ]
     },
@@ -826,7 +826,7 @@ window.VEXA.en = {
         "cityes"
        ],
        "a": 1,
-       "w": "The answer is cities. Add s for most plurals. This is one, these are many."
+       "w": "A consonant plus y becomes ies, so cities."
       },
       {
        "q": "___ books are mine.",
@@ -836,14 +836,14 @@ window.VEXA.en = {
         "That"
        ],
        "a": 1,
-       "w": "The answer is These. book becomes books, box becomes boxes, city becomes cities."
+       "w": "Plural books needs these; this is for one thing."
       },
       {
        "q": "Type the plural of box.",
        "ans": [
         "boxes"
        ],
-       "w": "The answer is boxes. This book is new. These books are new."
+       "w": "Words ending in x add es, so boxes."
       },
       {
        "q": "This is used for...",
@@ -853,7 +853,7 @@ window.VEXA.en = {
         "people only"
        ],
        "a": 0,
-       "w": "The answer is one thing. Add s for most plurals. This is one, these are many."
+       "w": "This points to one thing; these points to many."
       }
      ]
     }
@@ -885,7 +885,7 @@ window.VEXA.en = {
         "daughter"
        ],
        "a": 1,
-       "w": "The answer is grandmother. Ten words that cover the people around you."
+       "w": "Your father's mother is your grandmother."
       },
       {
        "q": "Which word means a person living next door?",
@@ -895,14 +895,14 @@ window.VEXA.en = {
         "doctor"
        ],
        "a": 1,
-       "w": "The answer is neighbour. mother, father, brother, sister, son, daughter, friend, neighbour, teacher, doctor"
+       "w": "A neighbour lives next door; a teacher teaches."
       },
       {
        "q": "Type the word for a male sibling.",
        "ans": [
         "brother"
        ],
-       "w": "The answer is brother. my mother, his sister, their teacher"
+       "w": "A male sibling is a brother; a sister is female."
       },
       {
        "q": "Your mother's brother is your...",
@@ -912,7 +912,7 @@ window.VEXA.en = {
         "nephew"
        ],
        "a": 0,
-       "w": "The answer is uncle. Ten words that cover the people around you."
+       "w": "Your mother's brother is your uncle; a cousin is another line."
       }
      ]
     },
@@ -942,7 +942,7 @@ window.VEXA.en = {
         "Friday"
        ],
        "a": 1,
-       "w": "The answer is Wednesday. The building blocks you use every day."
+       "w": "The week runs Tuesday, Wednesday, Thursday."
       },
       {
        "q": "Half past six means...",
@@ -952,7 +952,7 @@ window.VEXA.en = {
         "7:30"
        ],
        "a": 1,
-       "w": "The answer is 6:30. one to ten, then eleven, twelve, thirteen. twenty, thirty, forty, fifty"
+       "w": "Half past six is 6:30, not 6:00."
       },
       {
        "q": "Type the number after nineteen.",
@@ -960,14 +960,14 @@ window.VEXA.en = {
         "twenty",
         "20"
        ],
-       "w": "The answer is twenty. Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday"
+       "w": "Twenty follows nineteen; twelve would go backwards."
       },
       {
        "q": "Type the day after Friday.",
        "ans": [
         "saturday"
        ],
-       "w": "The answer is saturday. The building blocks you use every day."
+       "w": "Friday is followed by Saturday."
       }
      ]
     },
@@ -997,7 +997,7 @@ window.VEXA.en = {
         "shoe"
        ],
        "a": 1,
-       "w": "The answer is green. Words you need to describe what you see and wear."
+       "w": "Green is a colour; jacket and shoe are clothes."
       },
       {
        "q": "You wear these on your feet.",
@@ -1007,14 +1007,14 @@ window.VEXA.en = {
         "shirt"
        ],
        "a": 0,
-       "w": "The answer is shoes. red, blue, green, black, white, yellow, brown, grey."
+       "w": "Shoes go on your feet; a hat and a shirt do not."
       },
       {
        "q": "Type the colour of the sky on a clear day.",
        "ans": [
         "blue"
        ],
-       "w": "The answer is blue. shirt, trousers, shoes, jacket, dress, hat."
+       "w": "A clear sky is blue."
       },
       {
        "q": "Trousers cover your...",
@@ -1024,7 +1024,7 @@ window.VEXA.en = {
         "hands"
        ],
        "a": 0,
-       "w": "The answer is legs. Words you need to describe what you see and wear."
+       "w": "Trousers cover the legs; a hat covers the head."
       }
      ]
     }
@@ -1058,7 +1058,7 @@ window.VEXA.en = {
         "I am at home"
        ],
        "a": 0,
-       "w": "The answer is I am travelling now. Messages leave words out. Learn to rebuild the full sentence."
+       "w": "On my way means already moving towards you."
       },
       {
        "q": "Can't make it means...",
@@ -1068,21 +1068,21 @@ window.VEXA.en = {
         "I am late"
        ],
        "a": 1,
-       "w": "The answer is I cannot come. See you at 8 = I will see you at 8."
+       "w": "Can't make it means you are unable to come, not late."
       },
       {
        "q": "Type the missing word: See you ___ eight.",
        "ans": [
         "at"
        ],
-       "w": "The answer is at. Running late = I am running late."
+       "w": "Clock times take at: at eight."
       },
       {
        "q": "Type the word missing in: See you ___ the morning.",
        "ans": [
         "in"
        ],
-       "w": "The answer is in. Messages leave words out. Learn to rebuild the full sentence."
+       "w": "Parts of the day take in: in the morning."
       }
      ]
     },
@@ -1112,7 +1112,7 @@ window.VEXA.en = {
         "the price"
        ],
        "a": 0,
-       "w": "The answer is the time it leaves. Timetables put times first and names second. Read across, not down."
+       "w": "Departure is leaving; arrival is arriving."
       },
       {
        "q": "Mon to Fri only means it does not run on...",
@@ -1122,14 +1122,14 @@ window.VEXA.en = {
         "Friday"
        ],
        "a": 1,
-       "w": "The answer is Sunday. Departure is when it leaves, arrival is when it gets there."
+       "w": "The range stops at Friday, so the weekend is excluded."
       },
       {
        "q": "Type the word for the place where you get on the train.",
        "ans": [
         "platform"
        ],
-       "w": "The answer is platform. Look for the platform number in the last column."
+       "w": "You board from the platform; the gate is at the airport."
       },
       {
        "q": "Arrival is when it...",
@@ -1139,7 +1139,7 @@ window.VEXA.en = {
         "stops for fuel"
        ],
        "a": 1,
-       "w": "The answer is gets there. Timetables put times first and names second. Read across, not down."
+       "w": "Arrival is reaching the place, not leaving it."
       }
      ]
     },
@@ -1169,7 +1169,7 @@ window.VEXA.en = {
         "a drink"
        ],
        "a": 0,
-       "w": "The answer is the first small dish. Menus group dishes and mark what is included."
+       "w": "A starter opens the meal; the main dish follows."
       },
       {
        "q": "Served with rice means...",
@@ -1179,14 +1179,14 @@ window.VEXA.en = {
         "no rice"
        ],
        "a": 1,
-       "w": "The answer is rice is included. Starters come first, mains after, desserts last."
+       "w": "Served with means the rice comes with the dish."
       },
       {
        "q": "Type the word for the sweet dish at the end of a meal.",
        "ans": [
         "dessert"
        ],
-       "w": "The answer is dessert. Served with means the price includes it."
+       "w": "Dessert is the sweet course at the end."
       },
       {
        "q": "Mains are...",
@@ -1196,7 +1196,7 @@ window.VEXA.en = {
         "snacks"
        ],
        "a": 0,
-       "w": "The answer is the main dishes. Menus group dishes and mark what is included."
+       "w": "Mains are the main dishes, not drinks or snacks."
       }
      ]
     }
@@ -1228,7 +1228,7 @@ window.VEXA.en = {
         "Yo"
        ],
        "a": 1,
-       "w": "The answer is Dear Sir,. Three lines are enough: greeting, reason, closing."
+       "w": "Dear Sir is formal; Hey and Yo are casual."
       },
       {
        "q": "A short email should have...",
@@ -1238,7 +1238,7 @@ window.VEXA.en = {
         "no greeting"
        ],
        "a": 0,
-       "w": "The answer is one clear reason. Hi Sara, I need the file today. Thanks, Ahmed."
+       "w": "A short email carries one purpose, not five paragraphs."
       },
       {
        "q": "Type the word that usually closes a friendly email.",
@@ -1246,7 +1246,7 @@ window.VEXA.en = {
         "thanks",
         "regards"
        ],
-       "w": "The answer is thanks. Keep one idea per line."
+       "w": "Thanks closes a friendly email; Dear Sir opens a formal one."
       },
       {
        "q": "A formal email usually starts with...",
@@ -1256,7 +1256,7 @@ window.VEXA.en = {
         "Yo"
        ],
        "a": 0,
-       "w": "The answer is Dear Sir,. Three lines are enough: greeting, reason, closing."
+       "w": "Formal emails open with Dear Sir or Dear Madam."
       }
      ]
     },
@@ -1286,7 +1286,7 @@ window.VEXA.en = {
         "no name"
        ],
        "a": 0,
-       "w": "The answer is one clear message. A note is one or two lines with a clear purpose."
+       "w": "One message keeps a note readable at a glance."
       },
       {
        "q": "Please call me back is...",
@@ -1296,7 +1296,7 @@ window.VEXA.en = {
         "a greeting"
        ],
        "a": 0,
-       "w": "The answer is a request. Hi Sara, the key is under the mat. Ahmed."
+       "w": "Please call me back asks for something, so it is a request."
       },
       {
        "q": "Type the word that starts a friendly note.",
@@ -1304,7 +1304,7 @@ window.VEXA.en = {
         "hi",
         "hello"
        ],
-       "w": "The answer is hi. Put the person first, then the message."
+       "w": "Hi opens a friendly note; Dear Sir is formal."
       },
       {
        "q": "Where does the writer's name go?",
@@ -1314,7 +1314,7 @@ window.VEXA.en = {
         "Nowhere"
        ],
        "a": 0,
-       "w": "The answer is At the end. A note is one or two lines with a clear purpose."
+       "w": "The name signs off at the end, not in the middle."
       }
      ]
     },
@@ -1344,7 +1344,7 @@ window.VEXA.en = {
         "meets"
        ],
        "a": 0,
-       "w": "The answer is met. Use the past simple to tell someone what happened."
+       "w": "Meet is irregular: meet, met, met."
       },
       {
        "q": "Which word moves a story forward?",
@@ -1354,14 +1354,14 @@ window.VEXA.en = {
         "Although"
        ],
        "a": 0,
-       "w": "The answer is After that. I woke up at seven. I worked until four. I met a friend."
+       "w": "After that orders events; because gives a reason."
       },
       {
        "q": "Type the past of go.",
        "ans": [
         "went"
        ],
-       "w": "The answer is went. First, then, after that order the day."
+       "w": "Go is irregular: go, went, gone."
       },
       {
        "q": "I ___ up at seven.",
@@ -1371,7 +1371,7 @@ window.VEXA.en = {
         "waking"
        ],
        "a": 0,
-       "w": "The answer is woke. Use the past simple to tell someone what happened."
+       "w": "The past of wake is woke, not wake."
       }
      ]
     }
@@ -1403,7 +1403,7 @@ window.VEXA.en = {
         "I want to"
        ],
        "a": 0,
-       "w": "The answer is I am going to. Native speakers join words. What you hear is not what is written."
+       "w": "Gonna is fast speech for going to."
       },
       {
        "q": "Whaddya want is the fast form of...",
@@ -1413,7 +1413,7 @@ window.VEXA.en = {
         "Who are you"
        ],
        "a": 1,
-       "w": "The answer is What do you want. What do you want becomes whaddya want."
+       "w": "Whaddya blends what do you."
       },
       {
        "q": "Type the full form of I'd: I ___ .",
@@ -1421,7 +1421,7 @@ window.VEXA.en = {
         "would",
         "i would"
        ],
-       "w": "The answer is would. I am going to becomes I'm gonna."
+       "w": "I'd is short for I would or I had; here it is would."
       },
       {
        "q": "gonna is short for...",
@@ -1431,7 +1431,7 @@ window.VEXA.en = {
         "gone to"
        ],
        "a": 0,
-       "w": "The answer is going to. Native speakers join words. What you hear is not what is written."
+       "w": "Gonna shortens going to, not got to."
       }
      ]
     },
@@ -1461,7 +1461,7 @@ window.VEXA.en = {
         "84"
        ],
        "a": 0,
-       "w": "The answer is 44. Numbers are read in groups. Names are often spelled out."
+       "w": "Double four repeats the digit: 44."
       },
       {
        "q": "Zero can also be said as...",
@@ -1471,14 +1471,14 @@ window.VEXA.en = {
         "nil only"
        ],
        "a": 0,
-       "w": "The answer is oh. 0 can be said as oh or zero."
+       "w": "Phone numbers say oh for zero."
       },
       {
        "q": "Type the digits you hear: oh seven nine.",
        "ans": [
         "079"
        ],
-       "w": "The answer is 079. That is B for Bravo is how people spell a name."
+       "w": "Oh seven nine is 079."
       },
       {
        "q": "When someone spells a name, they say...",
@@ -1488,7 +1488,7 @@ window.VEXA.en = {
         "a number"
        ],
        "a": 0,
-       "w": "The answer is each letter. Numbers are read in groups. Names are often spelled out."
+       "w": "Spelling a name means naming each letter."
       }
      ]
     },
@@ -1518,7 +1518,7 @@ window.VEXA.en = {
         "it is raining now"
        ],
        "a": 0,
-       "w": "The answer is it will rain soon. Weather words decide plans. Listen for the condition, not every word."
+       "w": "Going to rain predicts rain shortly."
       },
       {
        "q": "If it is sunny means...",
@@ -1528,14 +1528,14 @@ window.VEXA.en = {
         "if it rains"
        ],
        "a": 0,
-       "w": "The answer is when the weather is good. It will rain. It is going to be hot. There may be wind."
+       "w": "Sunny describes good weather, not night."
       },
       {
        "q": "Type the word for water falling from the sky.",
        "ans": [
         "rain"
        ],
-       "w": "The answer is rain. If it rains, we will stay in."
+       "w": "Water falling from the sky is rain."
       },
       {
        "q": "There may be wind means wind is...",
@@ -1545,7 +1545,7 @@ window.VEXA.en = {
         "impossible"
        ],
        "a": 0,
-       "w": "The answer is possible. Weather words decide plans. Listen for the condition, not every word."
+       "w": "May be means possible, not certain."
       }
      ]
     }
@@ -1577,7 +1577,7 @@ window.VEXA.en = {
         "What is this?"
        ],
        "a": 0,
-       "w": "The answer is How much is this?. A short script you can reuse in any shop."
+       "w": "Price takes how much; how many counts."
       },
       {
        "q": "I will take it means...",
@@ -1587,21 +1587,21 @@ window.VEXA.en = {
         "I will return it"
        ],
        "a": 0,
-       "w": "The answer is I will buy it. How much is this? Do you have it in a larger size?"
+       "w": "I'll take it means you are buying it."
       },
       {
        "q": "Type the word for asking about size: Do you have a larger ___?",
        "ans": [
         "size"
        ],
-       "w": "The answer is size. I will take it."
+       "w": "Size is the word for how big something is."
       },
       {
        "q": "Type the word: Do you have this in a smaller ___?",
        "ans": [
         "size"
        ],
-       "w": "The answer is size. A short script you can reuse in any shop."
+       "w": "A smaller size is asked for with size."
       }
      ]
     },
@@ -1631,7 +1631,7 @@ window.VEXA.en = {
         "Move"
        ],
        "a": 0,
-       "w": "The answer is Excuse me. Two questions cover almost every situation."
+       "w": "Excuse me opens politely; Hey you is rude."
       },
       {
        "q": "Go straight means...",
@@ -1641,14 +1641,14 @@ window.VEXA.en = {
         "stop"
        ],
        "a": 0,
-       "w": "The answer is continue forward. Excuse me, where is the station?"
+       "w": "Straight means forward, not back."
       },
       {
        "q": "Type the word for the opposite of left.",
        "ans": [
         "right"
        ],
-       "w": "The answer is right. Is it far? Turn left, turn right, go straight."
+       "w": "The opposite of left is right."
       },
       {
        "q": "Is it far? asks about...",
@@ -1658,7 +1658,7 @@ window.VEXA.en = {
         "time only"
        ],
        "a": 0,
-       "w": "The answer is distance. Two questions cover almost every situation."
+       "w": "Far asks about distance, not price."
       }
      ]
     },
@@ -1688,7 +1688,7 @@ window.VEXA.en = {
         "now"
        ],
        "a": 0,
-       "w": "The answer is the past. Past simple plus a time phrase tells a short story."
+       "w": "Last night points to the past."
       },
       {
        "q": "The past of visit is...",
@@ -1698,14 +1698,14 @@ window.VEXA.en = {
         "visits"
        ],
        "a": 0,
-       "w": "The answer is visited. Yesterday I visited my family."
+       "w": "Regular verbs add ed: visit, visited."
       },
       {
        "q": "Type the past of watch.",
        "ans": [
         "watched"
        ],
-       "w": "The answer is watched. Last week we travelled to Alexandria."
+       "w": "Regular verbs add ed: watch, watched."
       },
       {
        "q": "We ___ to Alexandria last week.",
@@ -1715,7 +1715,7 @@ window.VEXA.en = {
         "travelling"
        ],
        "a": 0,
-       "w": "The answer is travelled. Past simple plus a time phrase tells a short story."
+       "w": "Last week needs the past: travelled."
       }
      ]
     }
@@ -1747,7 +1747,7 @@ window.VEXA.en = {
         "plays"
        ],
        "a": 0,
-       "w": "The answer is played. Add ed to most verbs for the past. The form is the same for every subject."
+       "w": "Regular verbs add ed: play, played."
       },
       {
        "q": "___ you call him?",
@@ -1757,14 +1757,14 @@ window.VEXA.en = {
         "Are"
        ],
        "a": 0,
-       "w": "The answer is Did. work becomes worked, live becomes lived, study becomes studied."
+       "w": "Past questions start with did, then the base verb."
       },
       {
        "q": "Type the past of watch.",
        "ans": [
         "watched"
        ],
-       "w": "The answer is watched. Questions use did: Did you work yesterday?"
+       "w": "Regular verbs add ed: watch, watched."
       },
       {
        "q": "The past of study is...",
@@ -1774,7 +1774,7 @@ window.VEXA.en = {
         "studies"
        ],
        "a": 1,
-       "w": "The answer is studied. Add ed to most verbs for the past. The form is the same for every subject."
+       "w": "A consonant plus y becomes ied: studied."
       }
      ]
     },
@@ -1804,7 +1804,7 @@ window.VEXA.en = {
         "biggest"
        ],
        "a": 0,
-       "w": "The answer is bigger. Compare two things with er or more."
+       "w": "Short adjectives double the consonant and add er."
       },
       {
        "q": "The comparative of expensive is...",
@@ -1814,14 +1814,14 @@ window.VEXA.en = {
         "most expensive"
        ],
        "a": 1,
-       "w": "The answer is more expensive. cheap becomes cheaper, expensive becomes more expensive."
+       "w": "Long adjectives take more, not er."
       },
       {
        "q": "Type the word that follows a comparative.",
        "ans": [
         "than"
        ],
-       "w": "The answer is than. Use than after the comparison."
+       "w": "Than follows the comparison: bigger than."
       },
       {
        "q": "The comparative of easy is...",
@@ -1831,7 +1831,7 @@ window.VEXA.en = {
         "easiest"
        ],
        "a": 0,
-       "w": "The answer is easier. Compare two things with er or more."
+       "w": "y becomes i before er: easier."
       }
      ]
     },
@@ -1861,7 +1861,7 @@ window.VEXA.en = {
         "are"
        ],
        "a": 0,
-       "w": "The answer is am. Use going to for a plan you already made."
+       "w": "I takes am with going to."
       },
       {
        "q": "going to is used for...",
@@ -1871,14 +1871,14 @@ window.VEXA.en = {
         "habits only"
        ],
        "a": 0,
-       "w": "The answer is plans. I am going to study tonight."
+       "w": "Going to states a plan, not a past event."
       },
       {
        "q": "Type the missing word: She is going ___ visit.",
        "ans": [
         "to"
        ],
-       "w": "The answer is to. She is going to visit her sister."
+       "w": "The form is going to plus the base verb."
       },
       {
        "q": "They ___ going to move house.",
@@ -1888,7 +1888,7 @@ window.VEXA.en = {
         "am"
        ],
        "a": 0,
-       "w": "The answer is are. Use going to for a plan you already made."
+       "w": "They takes are."
       }
      ]
     }
@@ -1919,7 +1919,7 @@ window.VEXA.en = {
         "a salary"
        ],
        "a": 0,
-       "w": "The answer is the last day to finish. Words you meet in an office or a classroom."
+       "w": "A deadline is the final date, not a room."
       },
       {
        "q": "A person you work with is a...",
@@ -1929,14 +1929,14 @@ window.VEXA.en = {
         "cousin"
        ],
        "a": 1,
-       "w": "The answer is colleague. meeting, deadline, salary, colleague, application, interview, exam, notes, revision, degree"
+       "w": "A colleague works with you; a client buys from you."
       },
       {
        "q": "Type the word for a talk with an employer about a job.",
        "ans": [
         "interview"
        ],
-       "w": "The answer is interview. Words you meet in an office or a classroom."
+       "w": "An interview is the talk about a job."
       },
       {
        "q": "A salary is paid...",
@@ -1946,7 +1946,7 @@ window.VEXA.en = {
         "only to students"
        ],
        "a": 1,
-       "w": "The answer is for work done. meeting, deadline, salary, colleague, application, interview, exam, notes, revision, degree"
+       "w": "A salary is pay for work done, not a weekly right."
       }
      ]
     },
@@ -1975,7 +1975,7 @@ window.VEXA.en = {
         "your seat"
        ],
        "a": 0,
-       "w": "The answer is your bags. Words for moving from one place to another."
+       "w": "Luggage is the bags you travel with."
       },
       {
        "q": "A booking is...",
@@ -1985,14 +1985,14 @@ window.VEXA.en = {
         "a passport"
        ],
        "a": 0,
-       "w": "The answer is a reservation. ticket, passport, luggage, departure, arrival, booking, platform, gate."
+       "w": "A booking is a reservation, not a receipt."
       },
       {
        "q": "Type the document you need to cross a border.",
        "ans": [
         "passport"
        ],
-       "w": "The answer is passport. Words for moving from one place to another."
+       "w": "A passport is the document for crossing borders."
       },
       {
        "q": "A gate is found in...",
@@ -2002,7 +2002,7 @@ window.VEXA.en = {
         "a classroom"
        ],
        "a": 0,
-       "w": "The answer is an airport. ticket, passport, luggage, departure, arrival, booking, platform, gate."
+       "w": "Gates for flights are at an airport."
       }
      ]
     },
@@ -2032,7 +2032,7 @@ window.VEXA.en = {
         "lunch"
        ],
        "a": 0,
-       "w": "The answer is dinner. The words you need in a restaurant or a shop."
+       "w": "The evening meal is dinner."
       },
       {
        "q": "Spicy food is...",
@@ -2042,14 +2042,14 @@ window.VEXA.en = {
         "cold"
        ],
        "a": 0,
-       "w": "The answer is hot and strong. breakfast, lunch, dinner, snack."
+       "w": "Spicy means hot and strong, not sweet."
       },
       {
        "q": "Type the meal you eat at midday.",
        "ans": [
         "lunch"
        ],
-       "w": "The answer is lunch. boiled, fried, grilled, sweet, salty, spicy."
+       "w": "The midday meal is lunch."
       },
       {
        "q": "Grilled food is cooked...",
@@ -2059,7 +2059,7 @@ window.VEXA.en = {
         "in the fridge"
        ],
        "a": 0,
-       "w": "The answer is over heat. The words you need in a restaurant or a shop."
+       "w": "Grilling cooks food over direct heat."
       }
      ]
     }
@@ -2093,7 +2093,7 @@ window.VEXA.en = {
         "reading aloud"
        ],
        "a": 1,
-       "w": "The answer is looking for specific facts. At B1 you read to find specific facts inside longer text."
+       "w": "Scanning hunts for one fact; reading every word is careful reading."
       },
       {
        "q": "Although introduces...",
@@ -2103,7 +2103,7 @@ window.VEXA.en = {
         "an example"
        ],
        "a": 1,
-       "w": "The answer is a contrast. Scan for names, numbers and dates first."
+       "w": "Although sets up a contrast; a result would be so."
       },
       {
        "q": "Type the word that introduces a reason.",
@@ -2111,7 +2111,7 @@ window.VEXA.en = {
         "because",
         "since"
        ],
-       "w": "The answer is because. Then read the sentence around them."
+       "w": "Because introduces a reason; although would introduce a contrast."
       },
       {
        "q": "Type the word that introduces a contrast.",
@@ -2119,7 +2119,7 @@ window.VEXA.en = {
         "although",
         "however"
        ],
-       "w": "The answer is although. At B1 you read to find specific facts inside longer text."
+       "w": "Although marks a contrast; because gives the reason."
       }
      ]
     },
@@ -2149,7 +2149,7 @@ window.VEXA.en = {
         "aloud"
        ],
        "a": 0,
-       "w": "The answer is for a specific fact. Scanning is reading with a question, not from the top."
+       "w": "Scanning skips text until the fact you need appears."
       },
       {
        "q": "Late entries are refused means...",
@@ -2159,14 +2159,14 @@ window.VEXA.en = {
         "late entries are free"
        ],
        "a": 0,
-       "w": "The answer is no late entries. Decide what you need: a date, a name, a number."
+       "w": "Refused means not accepted at all, not charged more."
       },
       {
        "q": "Type the word for the last day to submit.",
        "ans": [
         "deadline"
        ],
-       "w": "The answer is deadline. Move your eye fast until the shape matches, then read the sentence."
+       "w": "The deadline is the last day to submit."
       },
       {
        "q": "Student tickets cost...",
@@ -2176,7 +2176,7 @@ window.VEXA.en = {
         "nothing"
        ],
        "a": 1,
-       "w": "The answer is 20. Scanning is reading with a question, not from the top."
+       "w": "The notice gives 40 for adults and 20 for students."
       }
      ]
     }
@@ -2208,7 +2208,7 @@ window.VEXA.en = {
         "Although"
        ],
        "a": 1,
-       "w": "The answer is Therefore. A paragraph needs a topic sentence and support."
+       "w": "Therefore marks the result; however contrasts and although concedes."
       },
       {
        "q": "A topic sentence...",
@@ -2218,7 +2218,7 @@ window.VEXA.en = {
         "gives an example"
        ],
        "a": 0,
-       "w": "The answer is states the paragraph idea. First, second, finally order your points."
+       "w": "A topic sentence announces the point the paragraph will prove."
       },
       {
        "q": "Type the linker that shows contrast.",
@@ -2226,7 +2226,7 @@ window.VEXA.en = {
         "however",
         "but"
        ],
-       "w": "The answer is however. However and therefore connect contrast and result."
+       "w": "However turns to the opposite side; therefore gives a result."
       },
       {
        "q": "Finally signals...",
@@ -2236,7 +2236,7 @@ window.VEXA.en = {
         "an example"
        ],
        "a": 0,
-       "w": "The answer is the last point. A paragraph needs a topic sentence and support."
+       "w": "Finally closes the list; it does not give a reason."
       }
      ]
     },
@@ -2266,7 +2266,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is a consequence. One paragraph, one claim, one reason, one example."
+       "w": "Therefore names what follows from the claim."
       },
       {
        "q": "A paragraph should carry...",
@@ -2276,14 +2276,14 @@ window.VEXA.en = {
         "no claim"
        ],
        "a": 0,
-       "w": "The answer is one claim. State the claim, support it, then close with the consequence."
+       "w": "One claim per paragraph keeps the reasoning visible."
       },
       {
        "q": "Type the word that introduces a reason.",
        "ans": [
         "because"
        ],
-       "w": "The answer is because. Use because and therefore rather than and so."
+       "w": "Because introduces the reason behind the claim."
       },
       {
        "q": "Staff start the day fresher is...",
@@ -2293,7 +2293,7 @@ window.VEXA.en = {
         "a quotation"
        ],
        "a": 0,
-       "w": "The answer is a consequence. One paragraph, one claim, one reason, one example."
+       "w": "It is the result that follows from saving commuting time."
       }
      ]
     }
@@ -2325,7 +2325,7 @@ window.VEXA.en = {
         "agree"
        ],
        "a": 1,
-       "w": "The answer is ask for repetition. Two speakers interrupt and repeat. Track the topic, not every word."
+       "w": "Could you repeat that asks the speaker to say it again."
       },
       {
        "q": "In a conversation, the answer usually follows...",
@@ -2335,21 +2335,21 @@ window.VEXA.en = {
         "the name"
        ],
        "a": 0,
-       "w": "The answer is the question. Listen for the question, the answer comes right after."
+       "w": "Answers follow the question; the pair sits next to each other."
       },
       {
        "q": "Type the phrase for checking you understood: So you are ___.",
        "ans": [
         "saying"
        ],
-       "w": "The answer is saying. Speakers repeat key words, use that as a signal."
+       "w": "So you are saying checks your understanding of their point."
       },
       {
        "q": "Type the word: Could you ___ that, please?",
        "ans": [
         "repeat"
        ],
-       "w": "The answer is repeat. Two speakers interrupt and repeat. Track the topic, not every word."
+       "w": "Could you repeat that is the standard repair phrase."
       }
      ]
     },
@@ -2379,7 +2379,7 @@ window.VEXA.en = {
         "never"
        ],
        "a": 0,
-       "w": "The answer is approximately. Spoken numbers are fast and often rounded. Catch the order of magnitude first."
+       "w": "Roughly means about, not exactly."
       },
       {
        "q": "Which is bigger?",
@@ -2389,7 +2389,7 @@ window.VEXA.en = {
         "they are equal"
        ],
        "a": 1,
-       "w": "The answer is fifty. about three hundred, roughly two thousand."
+       "w": "Fifty is 50, fifteen is 15."
       },
       {
        "q": "Type the word that means about or nearly.",
@@ -2397,7 +2397,7 @@ window.VEXA.en = {
         "approximately",
         "about"
        ],
-       "w": "The answer is approximately. Fifteen and fifty differ in stress."
+       "w": "Approximately means about or nearly."
       },
       {
        "q": "In fast speech, exact numbers are often...",
@@ -2407,7 +2407,7 @@ window.VEXA.en = {
         "repeated"
        ],
        "a": 0,
-       "w": "The answer is rounded. Spoken numbers are fast and often rounded. Catch the order of magnitude first."
+       "w": "Speakers round numbers in fast speech; listen for about."
       }
      ]
     }
@@ -2439,7 +2439,7 @@ window.VEXA.en = {
         "At nine"
        ],
        "a": 0,
-       "w": "The answer is In my opinion. Signpost your opinion so the listener can follow."
+       "w": "In my opinion announces a view; the others give times."
       },
       {
        "q": "Polite disagreement starts with...",
@@ -2449,14 +2449,14 @@ window.VEXA.en = {
         "No"
        ],
        "a": 1,
-       "w": "The answer is I see your point, but. In my opinion. I would say. The way I see it."
+       "w": "Conceding first keeps the disagreement polite."
       },
       {
        "q": "Type the phrase: The way I ___ it.",
        "ans": [
         "see"
        ],
-       "w": "The answer is see. Support it with one reason."
+       "w": "The fixed phrase is the way I see it."
       },
       {
        "q": "I see your ___ , but I disagree.",
@@ -2466,7 +2466,7 @@ window.VEXA.en = {
         "mind"
        ],
        "a": 0,
-       "w": "The answer is point. Signpost your opinion so the listener can follow."
+       "w": "The fixed phrase is I see your point."
       }
      ]
     },
@@ -2496,7 +2496,7 @@ window.VEXA.en = {
         "an apology"
        ],
        "a": 0,
-       "w": "The answer is what happened. Three moves: what happened, what it affects, what you need."
+       "w": "Starting with blame makes the other side defensive."
       },
       {
        "q": "so introduces...",
@@ -2506,14 +2506,14 @@ window.VEXA.en = {
         "a contrast"
        ],
        "a": 0,
-       "w": "The answer is an effect. The file did not arrive, so the report is late. I need it by noon."
+       "w": "So introduces the result, not the cause."
       },
       {
        "q": "Type the word that introduces the cause.",
        "ans": [
         "because"
        ],
-       "w": "The answer is because. Stay factual, avoid blame."
+       "w": "Because introduces the cause; so gives the effect."
       },
       {
        "q": "Before noon is...",
@@ -2523,7 +2523,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is a deadline. Three moves: what happened, what it affects, what you need."
+       "w": "Before noon sets the latest time, so it is a deadline."
       }
      ]
     }
@@ -2555,7 +2555,7 @@ window.VEXA.en = {
         "lived"
        ],
        "a": 1,
-       "w": "The answer is have lived. Have or has plus the past participle connects past to now."
+       "w": "Since 2020 runs to now, which needs the present perfect."
       },
       {
        "q": "Which word goes with the present perfect?",
@@ -2565,14 +2565,14 @@ window.VEXA.en = {
         "last week"
        ],
        "a": 1,
-       "w": "The answer is already. I have lived here for three years. (still true)"
+       "w": "Already fits the present perfect; yesterday needs the past simple."
       },
       {
        "q": "Type the past participle of eat.",
        "ans": [
         "eaten"
        ],
-       "w": "The answer is eaten. She has finished. (result now)"
+       "w": "Eat, ate, eaten: the participle is eaten."
       },
       {
        "q": "She has ___ finished.",
@@ -2582,7 +2582,7 @@ window.VEXA.en = {
         "ago"
        ],
        "a": 1,
-       "w": "The answer is already. Have or has plus the past participle connects past to now."
+       "w": "Already goes with has finished; yet is for negatives and questions."
       }
      ]
     },
@@ -2612,7 +2612,7 @@ window.VEXA.en = {
         "advised"
        ],
        "a": 0,
-       "w": "The answer is forbidden. must, have to, should and must not express different strengths."
+       "w": "Must not forbids; do not have to only says it is optional."
       },
       {
        "q": "should expresses...",
@@ -2622,14 +2622,14 @@ window.VEXA.en = {
         "a past action"
        ],
        "a": 0,
-       "w": "The answer is advice. must and have to are strong. should is advice. must not is a prohibition."
+       "w": "Should recommends; it does not forbid."
       },
       {
        "q": "Type the modal that means it is optional: do not ___ to.",
        "ans": [
         "have"
        ],
-       "w": "The answer is have. do not have to means it is optional."
+       "w": "Do not have to means optional; must not would forbid."
       },
       {
        "q": "have to is...",
@@ -2639,7 +2639,7 @@ window.VEXA.en = {
         "optional"
        ],
        "a": 0,
-       "w": "The answer is strong obligation. must, have to, should and must not express different strengths."
+       "w": "Have to states an obligation, stronger than advice."
       }
      ]
     }
@@ -2670,7 +2670,7 @@ window.VEXA.en = {
         "a decision"
        ],
        "a": 1,
-       "w": "The answer is a disadvantage. Words that make an argument precise."
+       "w": "A drawback is a bad point, the opposite of a benefit."
       },
       {
        "q": "Evidence means...",
@@ -2680,21 +2680,21 @@ window.VEXA.en = {
         "excuse"
        ],
        "a": 0,
-       "w": "The answer is proof. evidence, argue, agree, disagree, advantage, drawback, however, therefore"
+       "w": "Evidence supports a claim; opinion alone does not."
       },
       {
        "q": "Type the opposite of agree.",
        "ans": [
         "disagree"
        ],
-       "w": "The answer is disagree. Words that make an argument precise."
+       "w": "Disagree is the direct opposite of agree."
       },
       {
        "q": "Type the word for a good point of a plan.",
        "ans": [
         "advantage"
        ],
-       "w": "The answer is advantage. evidence, argue, agree, disagree, advantage, drawback, however, therefore"
+       "w": "An advantage is a good point of a plan."
       }
      ]
     },
@@ -2723,7 +2723,7 @@ window.VEXA.en = {
         "fall"
        ],
        "a": 0,
-       "w": "The answer is stay the same. Words that describe change over time."
+       "w": "Stable means unchanged, neither up nor down."
       },
       {
        "q": "peak means...",
@@ -2733,7 +2733,7 @@ window.VEXA.en = {
         "stay flat"
        ],
        "a": 0,
-       "w": "The answer is reach the highest point. rise, fall, increase, decrease, remain stable, peak, drop sharply."
+       "w": "A peak is the top of the curve."
       },
       {
        "q": "Type the opposite of increase.",
@@ -2741,7 +2741,7 @@ window.VEXA.en = {
         "decrease",
         "fall"
        ],
-       "w": "The answer is decrease. Words that describe change over time."
+       "w": "Decrease is the opposite of increase."
       },
       {
        "q": "Sales rose by ten percent means...",
@@ -2751,7 +2751,7 @@ window.VEXA.en = {
         "no change"
        ],
        "a": 0,
-       "w": "The answer is an increase of ten. rise, fall, increase, decrease, remain stable, peak, drop sharply."
+       "w": "Rose by ten percent means it went up ten."
       }
      ]
     }
@@ -2785,7 +2785,7 @@ window.VEXA.en = {
         "a title"
        ],
        "a": 0,
-       "w": "The answer is an argument. At B2, separate the claim from the support and spot the weak step."
+       "w": "A claim plus a reason is an argument; a summary only restates."
       },
       {
        "q": "The phrase since introduces...",
@@ -2795,14 +2795,14 @@ window.VEXA.en = {
         "a time only"
        ],
        "a": 0,
-       "w": "The answer is a reason. Find the claim, then the reasons."
+       "w": "Since here gives the reason, as because does."
       },
       {
        "q": "Type the word for a careful statement that avoids certainty.",
        "ans": [
         "hedge"
        ],
-       "w": "The answer is hedge. Ask what evidence would change the writer's mind."
+       "w": "A hedge softens a claim to avoid overstating it."
       },
       {
        "q": "Evidence is...",
@@ -2812,7 +2812,7 @@ window.VEXA.en = {
         "a title"
        ],
        "a": 0,
-       "w": "The answer is proof. At B2, separate the claim from the support and spot the weak step."
+       "w": "Evidence is what backs a claim; opinion is not evidence."
       }
      ]
     },
@@ -2842,7 +2842,7 @@ window.VEXA.en = {
         "a statistic"
        ],
        "a": 0,
-       "w": "The answer is an assertion, not evidence. A weak argument slides from one claim to another without support."
+       "w": "Everyone knows asserts; it gives no data."
       },
       {
        "q": "One event after another is...",
@@ -2852,7 +2852,7 @@ window.VEXA.en = {
         "a definition"
        ],
        "a": 0,
-       "w": "The answer is not proof of cause. Check whether the evidence is about the same thing as the claim."
+       "w": "One event following another does not show cause."
       },
       {
        "q": "Type the word for a claim without support.",
@@ -2860,7 +2860,7 @@ window.VEXA.en = {
         "assertion",
         "assumption"
        ],
-       "w": "The answer is assertion. Beware of everyone knows and it is obvious."
+       "w": "An assertion is a claim offered without support."
       },
       {
        "q": "Weak arguments often...",
@@ -2870,7 +2870,7 @@ window.VEXA.en = {
         "cite sources"
        ],
        "a": 0,
-       "w": "The answer is change subject quietly. A weak argument slides from one claim to another without support."
+       "w": "Sliding to a new claim hides the missing evidence."
       }
      ]
     }
@@ -2902,7 +2902,7 @@ window.VEXA.en = {
         "repeating"
        ],
        "a": 0,
-       "w": "The answer is admitting a valid point. Strong writing gives the other side and answers it."
+       "w": "Conceding grants the other side a fair point."
       },
       {
        "q": "Which word answers a concession?",
@@ -2912,7 +2912,7 @@ window.VEXA.en = {
         "first"
        ],
        "a": 0,
-       "w": "The answer is however. Concede with although or while, then answer with however."
+       "w": "However turns back to your side after the concession."
       },
       {
        "q": "Type the word for the opposite side of an argument.",
@@ -2920,7 +2920,7 @@ window.VEXA.en = {
         "counterargument",
         "counter"
        ],
-       "w": "The answer is counterargument. Keep one claim per paragraph."
+       "w": "The counterargument is the opposing case."
       },
       {
        "q": "Type the word for the other side of an argument.",
@@ -2928,7 +2928,7 @@ window.VEXA.en = {
         "counterargument",
         "opposite"
        ],
-       "w": "The answer is counterargument. Strong writing gives the other side and answers it."
+       "w": "Same word: the case against your claim."
       }
      ]
     },
@@ -2958,7 +2958,7 @@ window.VEXA.en = {
         "the quotations"
        ],
        "a": 0,
-       "w": "The answer is the main claims. A summary keeps the claims and drops the examples."
+       "w": "A summary keeps claims and drops examples and quotations."
       },
       {
        "q": "suggests is...",
@@ -2968,7 +2968,7 @@ window.VEXA.en = {
         "hostile"
        ],
        "a": 0,
-       "w": "The answer is cautious. One sentence per main point."
+       "w": "Suggests hints; it does not assert."
       },
       {
        "q": "Type the reporting verb for a claim you doubt.",
@@ -2976,7 +2976,7 @@ window.VEXA.en = {
         "claims",
         "alleges"
        ],
-       "w": "The answer is claims. Use reporting verbs: argues, shows, claims, suggests."
+       "w": "Claims reports a view you do not endorse."
       },
       {
        "q": "Which belongs in a summary?",
@@ -2986,7 +2986,7 @@ window.VEXA.en = {
         "A joke"
        ],
        "a": 0,
-       "w": "The answer is The main point. A summary keeps the claims and drops the examples."
+       "w": "Only the main point survives compression."
       }
      ]
     }
@@ -3018,7 +3018,7 @@ window.VEXA.en = {
         "anger"
        ],
        "a": 1,
-       "w": "The answer is mild doubt. Tone carries meaning: a flat really can mean doubt."
+       "w": "I suppose signals an unenthusiastic, doubtful view."
       },
       {
        "q": "A hedge is used to...",
@@ -3028,14 +3028,14 @@ window.VEXA.en = {
         "repeat"
        ],
        "a": 0,
-       "w": "The answer is soften a claim. Rising intonation can signal uncertainty."
+       "w": "Hedges reduce the force of a statement."
       },
       {
        "q": "Type the hedge word in: It is sort of working.",
        "ans": [
         "sort of"
        ],
-       "w": "The answer is sort of. Listen for hedges: sort of, I suppose, maybe."
+       "w": "Sort of softens working into an approximate claim."
       },
       {
        "q": "I suppose often shows...",
@@ -3045,7 +3045,7 @@ window.VEXA.en = {
         "anger"
        ],
        "a": 0,
-       "w": "The answer is doubt. Tone carries meaning: a flat really can mean doubt."
+       "w": "The same hedge again: it marks doubt, not certainty."
       }
      ]
     },
@@ -3075,7 +3075,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is the main point. Fast speakers compress grammar, not content. Track the nouns and verbs."
+       "w": "Basically announces the summary line."
       },
       {
        "q": "it is not that it failed, exactly is...",
@@ -3085,7 +3085,7 @@ window.VEXA.en = {
         "a threat"
        ],
        "a": 0,
-       "w": "The answer is a hedge. Catch the subject and the main verb, skip the filler."
+       "w": "Not exactly softens the statement instead of denying it."
       },
       {
        "q": "Type the word that introduces a reformulation.",
@@ -3093,7 +3093,7 @@ window.VEXA.en = {
         "basically",
         "mean"
        ],
-       "w": "The answer is basically. If you miss a number, keep listening, the speaker often repeats it."
+       "w": "Basically signals a reformulation of the point."
       },
       {
        "q": "When you miss a number, you should...",
@@ -3103,7 +3103,7 @@ window.VEXA.en = {
         "guess"
        ],
        "a": 0,
-       "w": "The answer is keep listening. Fast speakers compress grammar, not content. Track the nouns and verbs."
+       "w": "Numbers often repeat later; stopping loses the thread."
       }
      ]
     }
@@ -3135,7 +3135,7 @@ window.VEXA.en = {
         "You must send it."
        ],
        "a": 1,
-       "w": "The answer is I was wondering if you could send it. Soften a request so it can be refused without friction."
+       "w": "The longer indirect form is the softest of the three."
       },
       {
        "q": "Offering an alternative makes a request...",
@@ -3145,14 +3145,14 @@ window.VEXA.en = {
         "longer only"
        ],
        "a": 0,
-       "w": "The answer is easier to accept. Would you be able to.? I was wondering if."
+       "w": "A second option gives the other side a way to say yes."
       },
       {
        "q": "Type the polite opener: Would you ___ able to help?",
        "ans": [
         "be"
        ],
-       "w": "The answer is be. Give a reason and offer an alternative."
+       "w": "The phrase is would you be able to help."
       },
       {
        "q": "I was wondering if you ___ help.",
@@ -3162,7 +3162,7 @@ window.VEXA.en = {
         "must"
        ],
        "a": 0,
-       "w": "The answer is could. Soften a request so it can be refused without friction."
+       "w": "I was wondering if you could keeps the request tentative."
       }
      ]
     },
@@ -3192,7 +3192,7 @@ window.VEXA.en = {
         "an apology"
        ],
        "a": 0,
-       "w": "The answer is a condition. Separate the person from the point and name the interest."
+       "w": "The question asks what condition would make the deal acceptable."
       },
       {
        "q": "Naming the interest means...",
@@ -3202,7 +3202,7 @@ window.VEXA.en = {
         "repeating yourself"
        ],
        "a": 0,
-       "w": "The answer is saying what matters to them. I see the risk you are describing. What would make it acceptable?"
+       "w": "Naming the interest puts the real need on the table."
       },
       {
        "q": "Type the word for giving way on a small point.",
@@ -3210,7 +3210,7 @@ window.VEXA.en = {
         "concede",
         "concession"
        ],
-       "w": "The answer is concede. Ask what would change their mind."
+       "w": "To concede is to give way on a point."
       },
       {
        "q": "A good disagreement ends with...",
@@ -3220,7 +3220,7 @@ window.VEXA.en = {
         "silence"
        ],
        "a": 0,
-       "w": "The answer is a next step. Separate the person from the point and name the interest."
+       "w": "A disagreement that ends in a next step keeps the work moving."
       }
      ]
     }
@@ -3252,7 +3252,7 @@ window.VEXA.en = {
         "will be"
        ],
        "a": 1,
-       "w": "The answer is were. The first conditional is real and possible. The second is imagined."
+       "w": "The unreal condition takes were for every subject."
       },
       {
        "q": "Unless means...",
@@ -3262,14 +3262,14 @@ window.VEXA.en = {
         "always"
        ],
        "a": 0,
-       "w": "The answer is if not. If it rains, we will stay. (real)"
+       "w": "Unless means if not: unless it rains = if it does not rain."
       },
       {
        "q": "Type the missing word: If it rains, we ___ stay.",
        "ans": [
         "will"
        ],
-       "w": "The answer is will. If I had time, I would learn German. (imagined)"
+       "w": "The first conditional pairs the present with will."
       },
       {
        "q": "Unless means...",
@@ -3279,7 +3279,7 @@ window.VEXA.en = {
         "because"
        ],
        "a": 0,
-       "w": "The answer is if not. The first conditional is real and possible. The second is imagined."
+       "w": "Unless is the negative form of if."
       }
      ]
     },
@@ -3309,7 +3309,7 @@ window.VEXA.en = {
         "a place"
        ],
        "a": 0,
-       "w": "The answer is a person. who, which and that add information about a noun."
+       "w": "Who refers to people; which refers to things."
       },
       {
        "q": "The file ___ I sent was too large.",
@@ -3319,14 +3319,14 @@ window.VEXA.en = {
         "whose"
        ],
        "a": 1,
-       "w": "The answer is that. The man who called is my boss."
+       "w": "For a thing use that or which, not who."
       },
       {
        "q": "Type the relative pronoun for a place.",
        "ans": [
         "where"
        ],
-       "w": "The answer is where. The file that I sent was too large."
+       "w": "Where refers to a place."
       },
       {
        "q": "which refers to...",
@@ -3336,7 +3336,7 @@ window.VEXA.en = {
         "a time"
        ],
        "a": 0,
-       "w": "The answer is a thing. who, which and that add information about a noun."
+       "w": "Which refers to things, not people."
       }
      ]
     }
@@ -3367,7 +3367,7 @@ window.VEXA.en = {
         "a salary"
        ],
        "a": 0,
-       "w": "The answer is a bill. Precise words for professional situations."
+       "w": "An invoice is the bill you are sent for goods."
       },
       {
        "q": "Revenue means...",
@@ -3377,14 +3377,14 @@ window.VEXA.en = {
         "tax only"
        ],
        "a": 0,
-       "w": "The answer is money coming in. negotiate, budget, revenue, expense, deadline, stakeholder, forecast, invoice"
+       "w": "Revenue is income; profit is what remains."
       },
       {
        "q": "Type the word for a plan of money.",
        "ans": [
         "budget"
        ],
-       "w": "The answer is budget. Precise words for professional situations."
+       "w": "A budget is the plan for money."
       },
       {
        "q": "A forecast is a...",
@@ -3394,7 +3394,7 @@ window.VEXA.en = {
         "contract"
        ],
        "a": 0,
-       "w": "The answer is prediction. negotiate, budget, revenue, expense, deadline, stakeholder, forecast, invoice"
+       "w": "A forecast predicts; it is not a receipt."
       }
      ]
     },
@@ -3423,7 +3423,7 @@ window.VEXA.en = {
         "a loan"
        ],
        "a": 0,
-       "w": "The answer is what is left after costs. Words that make a business statement exact."
+       "w": "Profit is revenue minus costs."
       },
       {
        "q": "A forecast is...",
@@ -3433,7 +3433,7 @@ window.VEXA.en = {
         "a salary"
        ],
        "a": 0,
-       "w": "The answer is a prediction. revenue, profit, margin, forecast, overheads, turnover, stakeholder, deliverable."
+       "w": "A forecast predicts future figures."
       },
       {
        "q": "Type the word for total sales income.",
@@ -3441,7 +3441,7 @@ window.VEXA.en = {
         "revenue",
         "turnover"
        ],
-       "w": "The answer is revenue. Words that make a business statement exact."
+       "w": "Revenue is total sales income."
       },
       {
        "q": "Overheads are...",
@@ -3451,7 +3451,7 @@ window.VEXA.en = {
         "customers"
        ],
        "a": 0,
-       "w": "The answer is fixed running costs. revenue, profit, margin, forecast, overheads, turnover, stakeholder, deliverable."
+       "w": "Overheads are the costs of running the business."
       }
      ]
     }
@@ -3485,7 +3485,7 @@ window.VEXA.en = {
         "it failed"
        ],
        "a": 1,
-       "w": "The answer is it is unproven. Advanced reading means noticing what the writer does not say."
+       "w": "Has yet to be tested means not yet tested, so unproven."
       },
       {
        "q": "Few would deny is...",
@@ -3495,7 +3495,7 @@ window.VEXA.en = {
         "a quotation"
        ],
        "a": 0,
-       "w": "The answer is a rhetorical claim. Track the writer's stance through adjectives and hedges."
+       "w": "Few would deny assumes agreement; it gives no number."
       },
       {
        "q": "Type the word for the writer's attitude toward a topic.",
@@ -3503,7 +3503,7 @@ window.VEXA.en = {
         "stance",
         "tone"
        ],
-       "w": "The answer is stance. Separate reported claims from the writer's own view."
+       "w": "Stance is the writer's attitude to the topic."
       },
       {
        "q": "Type the word for the writer's attitude.",
@@ -3511,7 +3511,7 @@ window.VEXA.en = {
         "stance",
         "tone"
        ],
-       "w": "The answer is stance. Advanced reading means noticing what the writer does not say."
+       "w": "Same term: the writer's position on the subject."
       }
      ]
     },
@@ -3541,7 +3541,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is a concession. Reviews mix fact, taste and interest. Separate them before you trust a verdict."
+       "w": "Admittedly grants a point before the criticism."
       },
       {
        "q": "A review verdict is safest when...",
@@ -3551,7 +3551,7 @@ window.VEXA.en = {
         "it is emotional"
        ],
        "a": 0,
-       "w": "The answer is facts and taste are separated. Fact: the room is 20 square metres. Taste: it feels cramped. Interest: the owner is a friend."
+       "w": "Separating what is measurable from what is preference keeps a verdict fair."
       },
       {
        "q": "Type the word for the writer's underlying interest.",
@@ -3559,7 +3559,7 @@ window.VEXA.en = {
         "interest",
         "bias"
        ],
-       "w": "The answer is interest. Look for who benefits from the conclusion."
+       "w": "The writer's interest is what they stand to gain."
       },
       {
        "q": "though the price reflects it limits...",
@@ -3569,7 +3569,7 @@ window.VEXA.en = {
         "the facts"
        ],
        "a": 0,
-       "w": "The answer is the complaint. Reviews mix fact, taste and interest. Separate them before you trust a verdict."
+       "w": "The clause limits the praise, so it belongs to the complaint."
       }
      ]
     }
@@ -3601,7 +3601,7 @@ window.VEXA.en = {
         "drop a line"
        ],
        "a": 1,
-       "w": "The answer is contact us regarding. At C1 the same idea has a formal and an informal version. Choose deliberately."
+       "w": "Regarding is formal; get in touch and drop a line are casual."
       },
       {
        "q": "Cutting in order to down to to makes writing...",
@@ -3611,7 +3611,7 @@ window.VEXA.en = {
         "less accurate"
        ],
        "a": 0,
-       "w": "The answer is clearer. Informal: get in touch. Formal: contact us regarding."
+       "w": "Cutting in order to down to to removes empty words."
       },
       {
        "q": "Type the formal word for ask.",
@@ -3620,7 +3620,7 @@ window.VEXA.en = {
         "inquire",
         "enquire"
        ],
-       "w": "The answer is request. Cut empty phrases: in order to becomes to."
+       "w": "Request is the formal equivalent of ask."
       },
       {
        "q": "We regret to inform you is...",
@@ -3630,7 +3630,7 @@ window.VEXA.en = {
         "slang"
        ],
        "a": 0,
-       "w": "The answer is formal. At C1 the same idea has a formal and an informal version. Choose deliberately."
+       "w": "We regret to inform you is the standard formal formula."
       }
      ]
     },
@@ -3660,7 +3660,7 @@ window.VEXA.en = {
         "certain"
        ],
        "a": 0,
-       "w": "The answer is calibrated. Hedging is not vagueness. It states exactly how sure you are."
+       "w": "Points to states a measured degree of certainty."
       },
       {
        "q": "Hedging states...",
@@ -3670,14 +3670,14 @@ window.VEXA.en = {
         "the opposite"
        ],
        "a": 0,
-       "w": "The answer is how sure you are. The data suggests, the evidence points to, it is likely that."
+       "w": "A hedge states confidence, not the opposite."
       },
       {
        "q": "Type the word for the link between cause and effect.",
        "ans": [
         "causation"
        ],
-       "w": "The answer is causation. Avoid both it is certain and it might maybe possibly."
+       "w": "Causation is the link between cause and effect."
       },
       {
        "q": "unproven means...",
@@ -3687,7 +3687,7 @@ window.VEXA.en = {
         "obvious"
        ],
        "a": 0,
-       "w": "The answer is not yet shown. Hedging is not vagueness. It states exactly how sure you are."
+       "w": "Unproven means not demonstrated, not disproved."
       }
      ]
     }
@@ -3719,7 +3719,7 @@ window.VEXA.en = {
         "the end"
        ],
        "a": 0,
-       "w": "The answer is a qualification. Lectures are structured by signposts. Catch them and you can reconstruct the argument."
+       "w": "Having said that adds a limit to what came before."
       },
       {
        "q": "To sum up introduces...",
@@ -3729,7 +3729,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 1,
-       "w": "The answer is a conclusion. Signposts: firstly, having said that, to sum up."
+       "w": "To sum up announces the closing summary."
       },
       {
        "q": "Type the signpost word for the first point.",
@@ -3737,7 +3737,7 @@ window.VEXA.en = {
         "firstly",
         "first"
        ],
-       "w": "The answer is firstly. Speakers slow down before the key point."
+       "w": "Firstly marks the opening point."
       },
       {
        "q": "To sum up signals...",
@@ -3747,7 +3747,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is the conclusion. Lectures are structured by signposts. Catch them and you can reconstruct the argument."
+       "w": "Same signal: it opens the summary."
       }
      ]
     },
@@ -3777,7 +3777,7 @@ window.VEXA.en = {
         "I am leaving"
        ],
        "a": 0,
-       "w": "The answer is I object. Meetings have a rhythm: proposal, objection, decision."
+       "w": "Push back means resist or object, not agree."
       },
       {
        "q": "A decision in a meeting is usually...",
@@ -3787,14 +3787,14 @@ window.VEXA.en = {
         "written later only"
        ],
        "a": 0,
-       "w": "The answer is stated aloud. Listen for shall we and I would push back."
+       "w": "Meetings confirm decisions out loud so everyone hears them."
       },
       {
        "q": "Type the word for a formal disagreement.",
        "ans": [
         "objection"
        ],
-       "w": "The answer is objection. The decision often comes after a pause and a name."
+       "w": "An objection is the formal form of disagreement."
       },
       {
        "q": "we are agreed signals...",
@@ -3804,7 +3804,7 @@ window.VEXA.en = {
         "a break"
        ],
        "a": 0,
-       "w": "The answer is consensus. Meetings have a rhythm: proposal, objection, decision."
+       "w": "We are agreed means everyone accepts it."
       }
      ]
     }
@@ -3836,7 +3836,7 @@ window.VEXA.en = {
         "So yeah"
        ],
        "a": 0,
-       "w": "The answer is That brings me to my second point. A short talk needs three moves: signpost, develop, close."
+       "w": "It names the next point; Anyway and So yeah signal drift."
       },
       {
        "q": "Pausing after a claim...",
@@ -3846,7 +3846,7 @@ window.VEXA.en = {
         "confuses"
        ],
        "a": 0,
-       "w": "The answer is lets it land. Tell them what you will say, say it, say what you said."
+       "w": "A pause gives the audience time to take in the claim."
       },
       {
        "q": "Type the word for telling the audience the plan.",
@@ -3854,14 +3854,14 @@ window.VEXA.en = {
         "signposting",
         "signpost"
        ],
-       "w": "The answer is signposting. Pause after each key claim."
+       "w": "Signposting tells the audience where the talk is going."
       },
       {
        "q": "Type the phrase: That brings me to my second ___.",
        "ans": [
         "point"
        ],
-       "w": "The answer is point. A short talk needs three moves: signpost, develop, close."
+       "w": "The phrase ends with point."
       }
      ]
     },
@@ -3891,7 +3891,7 @@ window.VEXA.en = {
         "apologise"
        ],
        "a": 0,
-       "w": "The answer is set the aim. A chair controls time, turns and the close."
+       "w": "A chair states the aim first so the meeting has a target."
       },
       {
        "q": "To summarise signals...",
@@ -3901,7 +3901,7 @@ window.VEXA.en = {
         "a question"
        ],
        "a": 0,
-       "w": "The answer is the close. Set the aim, take items in order, summarise decisions."
+       "w": "To summarise begins the wrap-up."
       },
       {
        "q": "Type the word for the person leading a meeting.",
@@ -3909,7 +3909,7 @@ window.VEXA.en = {
         "chair",
         "chairperson"
        ],
-       "w": "The answer is chair. Ask the quiet person directly, once."
+       "w": "The chair leads the meeting."
       },
       {
        "q": "Taking items in order means...",
@@ -3919,7 +3919,7 @@ window.VEXA.en = {
         "skipping"
        ],
        "a": 0,
-       "w": "The answer is following the agenda. A chair controls time, turns and the close."
+       "w": "Agenda order keeps items from being skipped."
       }
      ]
     }
@@ -3951,7 +3951,7 @@ window.VEXA.en = {
         "imperative"
        ],
        "a": 0,
-       "w": "The answer is passive. The passive hides the doer; reported speech shifts the tense back."
+       "w": "The flight was cancelled hides who cancelled it, so it is passive."
       },
       {
        "q": "She said she ___ tired.",
@@ -3961,21 +3961,21 @@ window.VEXA.en = {
         "be"
        ],
        "a": 1,
-       "w": "The answer is was. They cancelled the flight becomes The flight was cancelled."
+       "w": "Reported speech shifts is back to was."
       },
       {
        "q": "Type the past participle of write.",
        "ans": [
         "written"
        ],
-       "w": "The answer is written. She said she was tired."
+       "w": "Write, wrote, written."
       },
       {
        "q": "Type the past participle of see.",
        "ans": [
         "seen"
        ],
-       "w": "The answer is seen. The passive hides the doer; reported speech shifts the tense back."
+       "w": "See, saw, seen."
       }
      ]
     },
@@ -4005,7 +4005,7 @@ window.VEXA.en = {
         "a present state"
        ],
        "a": 0,
-       "w": "The answer is criticism of the past. must have, could have and should have talk about the past with judgement."
+       "w": "Should have blames a past action."
       },
       {
        "q": "must have expresses...",
@@ -4015,14 +4015,14 @@ window.VEXA.en = {
         "permission"
        ],
        "a": 0,
-       "w": "The answer is a confident deduction. She must have left already. (certain about the past)"
+       "w": "Must have states a conclusion you are sure of."
       },
       {
        "q": "Type the missing word: They could ___ warned us.",
        "ans": [
         "have"
        ],
-       "w": "The answer is have. You should have called. (criticism of the past)"
+       "w": "Perfect modals use could have plus the participle."
       },
       {
        "q": "must have left means she...",
@@ -4032,7 +4032,7 @@ window.VEXA.en = {
         "will leave"
        ],
        "a": 0,
-       "w": "The answer is probably left. must have, could have and should have talk about the past with judgement."
+       "w": "Must have left means the speaker is sure she left."
       }
      ]
     }
@@ -4063,7 +4063,7 @@ window.VEXA.en = {
         "rarely"
        ],
        "a": 0,
-       "w": "The answer is as it appears. Words that let you be exact about degree and certainty."
+       "w": "Ostensibly means as it seems, which hints it may not be so."
       },
       {
        "q": "Conversely introduces...",
@@ -4073,7 +4073,7 @@ window.VEXA.en = {
         "a cause"
        ],
        "a": 0,
-       "w": "The answer is the opposite case. arguably, ostensibly, marginally, substantially, inevitably, conversely"
+       "w": "Conversely introduces the reverse case."
       },
       {
        "q": "Type the word meaning slightly.",
@@ -4081,7 +4081,7 @@ window.VEXA.en = {
         "marginally",
         "slightly"
        ],
-       "w": "The answer is marginally. Words that let you be exact about degree and certainty."
+       "w": "Marginally means slightly."
       },
       {
        "q": "Arguably means...",
@@ -4091,7 +4091,7 @@ window.VEXA.en = {
         "never"
        ],
        "a": 0,
-       "w": "The answer is it can be argued. arguably, ostensibly, marginally, substantially, inevitably, conversely"
+       "w": "Arguably signals a defensible but not certain view."
       }
      ]
     },
@@ -4120,7 +4120,7 @@ window.VEXA.en = {
         "because"
        ],
        "a": 0,
-       "w": "The answer is despite that. Connectors that carry weight in written English."
+       "w": "Nevertheless means in spite of that, not therefore."
       },
       {
        "q": "whereas...",
@@ -4130,7 +4130,7 @@ window.VEXA.en = {
         "ends a sentence"
        ],
        "a": 0,
-       "w": "The answer is contrasts two facts. nevertheless, notwithstanding, consequently, insofar as, whereas."
+       "w": "Whereas sets two facts against each other."
       },
       {
        "q": "Type the connector meaning as a result.",
@@ -4138,7 +4138,7 @@ window.VEXA.en = {
         "consequently",
         "therefore"
        ],
-       "w": "The answer is consequently. Connectors that carry weight in written English."
+       "w": "Consequently marks the result."
       },
       {
        "q": "notwithstanding means...",
@@ -4148,7 +4148,7 @@ window.VEXA.en = {
         "instead of"
        ],
        "a": 0,
-       "w": "The answer is in spite of. nevertheless, notwithstanding, consequently, insofar as, whereas."
+       "w": "Notwithstanding means in spite of."
       }
      ]
     }
@@ -4182,7 +4182,7 @@ window.VEXA.en = {
         "formal"
        ],
        "a": 0,
-       "w": "The answer is ironic. At C2 meaning can invert. Irony says the opposite of what it means."
+       "w": "A fine mess means the opposite of fine."
       },
       {
        "q": "An allusion relies on...",
@@ -4192,7 +4192,7 @@ window.VEXA.en = {
         "numbers"
        ],
        "a": 0,
-       "w": "The answer is shared knowledge. Look for mismatch between words and facts."
+       "w": "An allusion only works if the reader knows the reference."
       },
       {
        "q": "Type the word for saying the opposite of what you mean.",
@@ -4200,14 +4200,14 @@ window.VEXA.en = {
         "irony",
         "sarcasm"
        ],
-       "w": "The answer is irony. Allusion expects shared cultural knowledge."
+       "w": "Irony says the opposite of the intended meaning."
       },
       {
        "q": "Type the word for saying the opposite of what you mean.",
        "ans": [
         "irony"
        ],
-       "w": "The answer is irony. At C2 meaning can invert. Irony says the opposite of what it means."
+       "w": "Same term, same meaning."
       }
      ]
     },
@@ -4237,7 +4237,7 @@ window.VEXA.en = {
         "a definition"
        ],
        "a": 0,
-       "w": "The answer is a condition. Clauses hide conditions inside conditions. Find the subject, the verb and the exception."
+       "w": "Provided that attaches a requirement."
       },
       {
        "q": "subject to means...",
@@ -4247,7 +4247,7 @@ window.VEXA.en = {
         "equal to"
        ],
        "a": 0,
-       "w": "The answer is conditional on. Look for provided that, subject to, save as."
+       "w": "Subject to means it depends on that condition."
       },
       {
        "q": "Type the word for a condition added to an agreement.",
@@ -4255,7 +4255,7 @@ window.VEXA.en = {
         "clause",
         "condition"
        ],
-       "w": "The answer is clause. One clause, one obligation."
+       "w": "A clause is one provision inside an agreement."
       },
       {
        "q": "due within 30 days means...",
@@ -4265,7 +4265,7 @@ window.VEXA.en = {
         "already paid"
        ],
        "a": 0,
-       "w": "The answer is must be paid in 30 days. Clauses hide conditions inside conditions. Find the subject, the verb and the exception."
+       "w": "Due within 30 days sets a payment deadline."
       }
      ]
     }
@@ -4297,7 +4297,7 @@ window.VEXA.en = {
         "decisioning"
        ],
        "a": 0,
-       "w": "The answer is decide. Mature writing removes every word that does no work."
+       "w": "One verb replaces the empty noun phrase."
       },
       {
        "q": "Economy in writing means...",
@@ -4307,7 +4307,7 @@ window.VEXA.en = {
         "more adjectives"
        ],
        "a": 0,
-       "w": "The answer is fewer unnecessary words. Replace nominalisations with verbs: make a decision becomes decide."
+       "w": "Economy means cutting words that do no work."
       },
       {
        "q": "Type the verb form of the noun analysis.",
@@ -4315,7 +4315,7 @@ window.VEXA.en = {
         "analyse",
         "analyze"
        ],
-       "w": "The answer is analyse. One idea, one sentence."
+       "w": "The verb form of analysis is analyse."
       },
       {
        "q": "Make a decision is shorter as...",
@@ -4325,7 +4325,7 @@ window.VEXA.en = {
         "deciding"
        ],
        "a": 0,
-       "w": "The answer is decide. Mature writing removes every word that does no work."
+       "w": "Same rewrite: make a decision becomes decide."
       }
      ]
     },
@@ -4355,7 +4355,7 @@ window.VEXA.en = {
         "the appendix"
        ],
        "a": 0,
-       "w": "The answer is the recommendation. The summary is the document for anyone who reads only one page."
+       "w": "An executive summary leads with what to do."
       },
       {
        "q": "A recommendation should be...",
@@ -4365,14 +4365,14 @@ window.VEXA.en = {
         "emotional"
        ],
        "a": 0,
-       "w": "The answer is specific. Situation, finding, recommendation, risk."
+       "w": "A recommendation needs a concrete action."
       },
       {
        "q": "Type the word for a possible negative outcome.",
        "ans": [
         "risk"
        ],
-       "w": "The answer is risk. No new information after the summary."
+       "w": "A risk is a possible bad outcome."
       },
       {
        "q": "The summary comes...",
@@ -4382,7 +4382,7 @@ window.VEXA.en = {
         "in the appendix"
        ],
        "a": 0,
-       "w": "The answer is first. The summary is the document for anyone who reads only one page."
+       "w": "The summary sits at the front of the document."
       }
      ]
     }
@@ -4414,7 +4414,7 @@ window.VEXA.en = {
         "nobody did"
        ],
        "a": 0,
-       "w": "The answer is most did not. Speakers imply what they do not state. The implication is the message."
+       "w": "Some people liked it damns by faint praise."
       },
       {
        "q": "Implicature is meaning that is...",
@@ -4424,7 +4424,7 @@ window.VEXA.en = {
         "loud"
        ],
        "a": 0,
-       "w": "The answer is implied, not stated. Some people liked it implies most did not."
+       "w": "An implicature is suggested rather than said."
       },
       {
        "q": "Type the word for a meaning that is suggested but not said.",
@@ -4432,7 +4432,7 @@ window.VEXA.en = {
         "implication",
         "implicature"
        ],
-       "w": "The answer is implication. Why are you telling me this now implies suspicion."
+       "w": "An implication is the meaning left unsaid."
       },
       {
        "q": "I would have helped implies...",
@@ -4442,7 +4442,7 @@ window.VEXA.en = {
         "I refused"
        ],
        "a": 0,
-       "w": "The answer is you did not ask. Speakers imply what they do not state. The implication is the message."
+       "w": "I would have helped signals the request never came."
       }
      ]
     },
@@ -4472,7 +4472,7 @@ window.VEXA.en = {
         "a greeting"
        ],
        "a": 0,
-       "w": "The answer is an offer. In negotiation, the conditional carries the offer."
+       "w": "A conditional in a negotiation proposes terms."
       },
       {
        "q": "assuming delivery in May is...",
@@ -4482,7 +4482,7 @@ window.VEXA.en = {
         "a joke"
        ],
        "a": 0,
-       "w": "The answer is a condition. If you can move on price, we can move on volume."
+       "w": "Assuming delivery in May makes the deal depend on it."
       },
       {
        "q": "Type the word for giving something to get something.",
@@ -4490,7 +4490,7 @@ window.VEXA.en = {
         "trade",
         "trade-off"
        ],
-       "w": "The answer is trade. Listen for the trade, not the words."
+       "w": "To trade is to give something to get something."
       },
       {
        "q": "That works for us means...",
@@ -4500,7 +4500,7 @@ window.VEXA.en = {
         "we are unsure"
        ],
        "a": 0,
-       "w": "The answer is we accept. In negotiation, the conditional carries the offer."
+       "w": "That works for us means agreement."
       }
      ]
     }
@@ -4532,7 +4532,7 @@ window.VEXA.en = {
         "is rude"
        ],
        "a": 0,
-       "w": "The answer is defuses it. Concede early, reframe the question, close with a concrete ask."
+       "w": "Naming the objection first takes its force away."
       },
       {
        "q": "A persuasive close ends with...",
@@ -4542,7 +4542,7 @@ window.VEXA.en = {
         "an apology"
        ],
        "a": 0,
-       "w": "The answer is a specific ask. Name the strongest objection before your audience does."
+       "w": "A persuasive close names exactly what you want."
       },
       {
        "q": "Type the word for restating an issue in a new frame.",
@@ -4550,7 +4550,7 @@ window.VEXA.en = {
         "reframe",
         "reframing"
        ],
-       "w": "The answer is reframe. End with one specific action."
+       "w": "To reframe is to restate the issue in new terms."
       },
       {
        "q": "A clear close ends with...",
@@ -4560,7 +4560,7 @@ window.VEXA.en = {
         "a joke"
        ],
        "a": 0,
-       "w": "The answer is one specific ask. Concede early, reframe the question, close with a concrete ask."
+       "w": "The close lands when it asks for one thing."
       }
      ]
     },
@@ -4590,7 +4590,7 @@ window.VEXA.en = {
         "blames someone"
        ],
        "a": 0,
-       "w": "The answer is is clear and offers an alternative. Refuse the request, keep the relationship, offer an alternative."
+       "w": "A clean no plus an option keeps the relationship."
       },
       {
        "q": "A maybe that means no is...",
@@ -4600,7 +4600,7 @@ window.VEXA.en = {
         "clear"
        ],
        "a": 0,
-       "w": "The answer is damaging. Acknowledge, decline clearly, redirect."
+       "w": "A vague maybe leaves the other side planning around a no."
       },
       {
        "q": "Type the word for redirecting a request.",
@@ -4608,7 +4608,7 @@ window.VEXA.en = {
         "redirect",
         "alternative"
        ],
-       "w": "The answer is redirect. Never leave a maybe that is really a no."
+       "w": "To redirect is to point the request elsewhere."
       },
       {
        "q": "I cannot take this on means...",
@@ -4618,7 +4618,7 @@ window.VEXA.en = {
         "I will try"
        ],
        "a": 0,
-       "w": "The answer is I decline. Refuse the request, keep the relationship, offer an alternative."
+       "w": "I cannot take this on is a refusal, politely put."
       }
      ]
     }
@@ -4650,7 +4650,7 @@ window.VEXA.en = {
         "did"
        ],
        "a": 0,
-       "w": "The answer is have. Fronting a negative adverbial inverts the subject and verb."
+       "w": "Never at the front triggers inversion: never have I seen."
       },
       {
        "q": "Inversion usually follows...",
@@ -4660,21 +4660,21 @@ window.VEXA.en = {
         "a noun"
        ],
        "a": 0,
-       "w": "The answer is a fronted negative adverbial. Never have I seen such a thing."
+       "w": "Fronted negatives like never and rarely invert subject and verb."
       },
       {
        "q": "Type the auxiliary in: Not only ___ she win, she broke the record.",
        "ans": [
         "did"
        ],
-       "w": "The answer is did. Not only did she win, she broke the record."
+       "w": "Not only triggers inversion with did."
       },
       {
        "q": "Type the auxiliary: Not only ___ she win.",
        "ans": [
         "did"
        ],
-       "w": "The answer is did. Fronting a negative adverbial inverts the subject and verb."
+       "w": "Same pattern: not only did she win."
       }
      ]
     },
@@ -4704,7 +4704,7 @@ window.VEXA.en = {
         "stopping"
        ],
        "a": 0,
-       "w": "The answer is the price. Clefts move the focus to the part that matters."
+       "w": "The cleft puts the price in focus."
       },
       {
        "q": "What we need is time focuses on...",
@@ -4714,14 +4714,14 @@ window.VEXA.en = {
         "need"
        ],
        "a": 0,
-       "w": "The answer is time. It was the price that stopped us."
+       "w": "What we need is time foregrounds time."
       },
       {
        "q": "Type the pronoun that often starts a cleft: It ___ Sara who called.",
        "ans": [
         "was"
        ],
-       "w": "The answer is was. What we need is time."
+       "w": "It was Sara who called is the cleft form."
       },
       {
        "q": "Cleft sentences are used to...",
@@ -4731,7 +4731,7 @@ window.VEXA.en = {
         "question"
        ],
        "a": 0,
-       "w": "The answer is emphasise. Clefts move the focus to the part that matters."
+       "w": "Clefts move one element into focus."
       }
      ]
     }
@@ -4762,7 +4762,7 @@ window.VEXA.en = {
         "take a decision"
        ],
        "a": 1,
-       "w": "The answer is make a decision. Natural English uses fixed pairs. Change one word and it sounds wrong."
+       "w": "English collocates make with decision."
       },
       {
        "q": "You ___ a deadline.",
@@ -4772,7 +4772,7 @@ window.VEXA.en = {
         "catch"
        ],
        "a": 0,
-       "w": "The answer is meet. make a decision, take a risk, draw a conclusion, raise a concern, meet a deadline"
+       "w": "You meet a deadline; you do not do or catch one."
       },
       {
        "q": "Type the verb that goes with conclusion.",
@@ -4780,7 +4780,7 @@ window.VEXA.en = {
         "draw",
         "reach"
        ],
-       "w": "The answer is draw. Natural English uses fixed pairs. Change one word and it sounds wrong."
+       "w": "You draw a conclusion."
       },
       {
        "q": "You ___ a risk.",
@@ -4790,7 +4790,7 @@ window.VEXA.en = {
         "make"
        ],
        "a": 0,
-       "w": "The answer is take. make a decision, take a risk, draw a conclusion, raise a concern, meet a deadline"
+       "w": "You take a risk."
       }
      ]
     },
@@ -4819,7 +4819,7 @@ window.VEXA.en = {
         "win easily"
        ],
        "a": 0,
-       "w": "The answer is do something cheaply and badly. Idioms that carry an evaluation."
+       "w": "Cutting corners saves cost at the expense of quality."
       },
       {
        "q": "the elephant in the room is...",
@@ -4829,14 +4829,14 @@ window.VEXA.en = {
         "a good idea"
        ],
        "a": 0,
-       "w": "The answer is an obvious unmentioned problem. a blessing in disguise, cut corners, the elephant in the room, move the goalposts."
+       "w": "The elephant in the room is the thing nobody names."
       },
       {
        "q": "Type the phrase for something bad that turns out well.",
        "ans": [
         "a blessing in disguise"
        ],
-       "w": "The answer is a blessing in disguise. Idioms that carry an evaluation."
+       "w": "Something bad that turns out well."
       },
       {
        "q": "move the goalposts means...",
@@ -4846,7 +4846,7 @@ window.VEXA.en = {
         "give up"
        ],
        "a": 0,
-       "w": "The answer is change the rules unfairly. a blessing in disguise, cut corners, the elephant in the room, move the goalposts."
+       "w": "Moving the goalposts shifts the target after the fact."
       }
      ]
     }

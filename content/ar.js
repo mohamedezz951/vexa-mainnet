@@ -1398,7 +1398,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "ايش تبي؟",
-       "What do you want? (fast speech)"
+       "What do you want?"
       ],
       [
        "راح أتصل بك.",
