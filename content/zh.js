@@ -29,7 +29,8 @@ window.VEXA.zh = {
         "Two",
         "Three"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Two. Chinese characters each carry one syllable and one meaning. Start with the simplest shapes: 人 person, 大 big, 山 mountain."
       },
       {
        "q": "大 means...",
@@ -38,21 +39,24 @@ window.VEXA.zh = {
         "big",
         "person"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is big. A character is not a letter. 你好 is two characters, two syllables: nǐ hǎo."
       },
       {
        "q": "Type the pinyin for 人 (person).",
        "ans": [
         "ren",
         "rén"
-       ]
+       ],
+       "w": "The answer is ren. Read left to right, top to bottom, like English."
       },
       {
        "q": "Type the pinyin for 大 (big).",
        "ans": [
         "da",
         "dà"
-       ]
+       ],
+       "w": "The answer is da. Chinese characters each carry one syllable and one meaning. Start with the simplest shapes: 人 person, 大 big, 山 mountain."
       }
      ]
     },
@@ -81,7 +85,8 @@ window.VEXA.zh = {
         "I eat rice",
         "You drink tea"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I drink water. Chinese sentences do not need spaces between words, but the order is strict: who, then what they do."
       },
       {
        "q": "Chinese has no word for...",
@@ -90,14 +95,16 @@ window.VEXA.zh = {
         "a or the",
         "I"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is a or the. 我喝水 wǒ hē shuǐ = I drink water."
       },
       {
        "q": "Type the pinyin for 水 (water).",
        "ans": [
         "shui",
         "shuǐ"
-       ]
+       ],
+       "w": "The answer is shui. No articles: there is no a or the."
       },
       {
        "q": "他很好 means...",
@@ -106,7 +113,8 @@ window.VEXA.zh = {
         "he is busy",
         "he is tall"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is he is very well. Chinese sentences do not need spaces between words, but the order is strict: who, then what they do."
       }
      ]
     }
@@ -137,7 +145,8 @@ window.VEXA.zh = {
         "Vertical",
         "Both together"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Horizontal. Every character is written in a fixed order: left to right, top to bottom, inside before closing."
       },
       {
        "q": "口 means...",
@@ -146,14 +155,16 @@ window.VEXA.zh = {
         "ten",
         "sun"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is mouth. 十 first horizontal, then vertical."
       },
       {
        "q": "Type the pinyin for 十 (ten).",
        "ans": [
         "shi",
         "shí"
-       ]
+       ],
+       "w": "The answer is shi. 口 is written in three strokes and closes last."
       },
       {
        "q": "口 has how many strokes?",
@@ -162,7 +173,8 @@ window.VEXA.zh = {
         "Three",
         "Four"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Three. Every character is written in a fixed order: left to right, top to bottom, inside before closing."
       }
      ]
     },
@@ -191,7 +203,8 @@ window.VEXA.zh = {
         "A small circle",
         "Nothing"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is A small circle. A Chinese sentence ends with a small circle, not a dot."
       },
       {
        "q": "吗 turns a sentence into...",
@@ -200,20 +213,23 @@ window.VEXA.zh = {
         "a command",
         "a past tense"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a question. 。 is the full stop. ？ is the question mark."
       },
       {
        "q": "Type the pinyin for 我 (I).",
        "ans": [
         "wo",
         "wǒ"
-       ]
+       ],
+       "w": "The answer is wo. 我是学生 wǒ shì xuéshēng = I am a student."
       },
       {
        "q": "Type the pinyin for 吗 (question particle).",
        "ans": [
         "ma"
-       ]
+       ],
+       "w": "The answer is ma. A Chinese sentence ends with a small circle, not a dot."
       }
      ]
     }
@@ -244,7 +260,8 @@ window.VEXA.zh = {
         "horse",
         "hemp"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is mother. Chinese meaning depends on tone. The same syllable with a different tone is a different word."
       },
       {
        "q": "The dipping tone is written...",
@@ -253,14 +270,16 @@ window.VEXA.zh = {
         "á",
         "ǎ"
        ],
-       "a": 2
+       "a": 2,
+       "w": "The answer is ǎ. mā mother, má hemp, mǎ horse, mà scold."
       },
       {
        "q": "Type the tone number of mǎ (horse).",
        "ans": [
         "3",
         "third"
-       ]
+       ],
+       "w": "The answer is 3. Listen for the shape: flat, rising, dipping, falling."
       },
       {
        "q": "mà (falling tone) means...",
@@ -269,7 +288,8 @@ window.VEXA.zh = {
         "to scold",
         "horse"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is to scold. Chinese meaning depends on tone. The same syllable with a different tone is a different word."
       }
      ]
     },
@@ -298,7 +318,8 @@ window.VEXA.zh = {
         "五十",
         "五十五"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 十五. Numbers come up constantly: prices, times, phone numbers."
       },
       {
        "q": "四 means...",
@@ -307,21 +328,24 @@ window.VEXA.zh = {
         "ten",
         "death"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is four. 一 yī 1, 二 èr 2, 三 sān 3, 四 sì 4, 五 wǔ 5."
       },
       {
        "q": "Type the pinyin for 三 (three).",
        "ans": [
         "san",
         "sān"
-       ]
+       ],
+       "w": "The answer is san. 十五 shíwǔ 15, 五十 wǔshí 50. Order matters."
       },
       {
        "q": "Type the pinyin for 五 (five).",
        "ans": [
         "wu",
         "wǔ"
-       ]
+       ],
+       "w": "The answer is wu. Numbers come up constantly: prices, times, phone numbers."
       }
      ]
     }
@@ -352,7 +376,8 @@ window.VEXA.zh = {
         "我很好",
         "再见"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is 我很好. The first exchange is fixed. Learn it as one block and say it out loud."
       },
       {
        "q": "再见 means...",
@@ -361,21 +386,24 @@ window.VEXA.zh = {
         "goodbye",
         "thanks"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is goodbye. 你好 nǐ hǎo, 你好吗 nǐ hǎo ma, 我很好 wǒ hěn hǎo."
       },
       {
        "q": "Type the pinyin for 谢谢 (thanks).",
        "ans": [
         "xiexie",
         "xièxie"
-       ]
+       ],
+       "w": "The answer is xiexie. 谢谢 xièxie thanks, 再见 zàijiàn goodbye."
       },
       {
        "q": "Type the pinyin for 再见 (goodbye).",
        "ans": [
         "zaijian",
         "zàijiàn"
-       ]
+       ],
+       "w": "The answer is zaijian. The first exchange is fixed. Learn it as one block and say it out loud."
       }
      ]
     },
@@ -404,7 +432,8 @@ window.VEXA.zh = {
         "a past tense",
         "a plural"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a question. Questions can keep the same word order and simply add 吗."
       },
       {
        "q": "什么 means...",
@@ -413,14 +442,16 @@ window.VEXA.zh = {
         "what",
         "where"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is what. 你是老师吗？nǐ shì lǎoshī ma — are you a teacher?"
       },
       {
        "q": "Type the pinyin for 谁 (who).",
        "ans": [
         "shei",
         "shéi"
-       ]
+       ],
+       "w": "The answer is shei. Question words replace the answer: 谁 shéi who, 什么 shénme what."
       },
       {
        "q": "谁 means...",
@@ -429,7 +460,8 @@ window.VEXA.zh = {
         "what",
         "where"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is who. Questions can keep the same word order and simply add 吗."
       }
      ]
     }
@@ -460,7 +492,8 @@ window.VEXA.zh = {
         "to have",
         "to go"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is to be. 是 shì links two nouns. 的 de marks possession."
       },
       {
        "q": "的 marks...",
@@ -469,14 +502,16 @@ window.VEXA.zh = {
         "past",
         "plural"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is possession. 我是学生 wǒ shì xuéshēng — I am a student."
       },
       {
        "q": "Type the pinyin for 是.",
        "ans": [
         "shi",
         "shì"
-       ]
+       ],
+       "w": "The answer is shi. 我的书 wǒ de shū — my book."
       },
       {
        "q": "我的书 means...",
@@ -485,7 +520,8 @@ window.VEXA.zh = {
         "your book",
         "a book"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is my book. 是 shì links two nouns. 的 de marks possession."
       }
      ]
     },
@@ -514,7 +550,8 @@ window.VEXA.zh = {
         "个",
         "只"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is 个. You cannot say two book. You need a measure word: 两本书 liǎng běn shū."
       },
       {
        "q": "两本书 means...",
@@ -523,21 +560,24 @@ window.VEXA.zh = {
         "two people",
         "two pens"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is two books. 个 gè is the general one: 一个人 yí gè rén."
       },
       {
        "q": "Type the pinyin for 个.",
        "ans": [
         "ge",
         "gè"
-       ]
+       ],
+       "w": "The answer is ge. 本 běn for books, 只 zhī for animals."
       },
       {
        "q": "Type the pinyin for 本 (measure word for books).",
        "ans": [
         "ben",
         "běn"
-       ]
+       ],
+       "w": "The answer is ben. You cannot say two book. You need a measure word: 两本书 liǎng běn shū."
       }
      ]
     }
@@ -568,7 +608,8 @@ window.VEXA.zh = {
         "mother",
         "sister"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is mother. The people closest to you."
       },
       {
        "q": "朋友 means...",
@@ -577,14 +618,16 @@ window.VEXA.zh = {
         "family",
         "teacher"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is friend. 妈妈 māma mother, 爸爸 bàba father, 哥哥 gēge older brother, 姐姐 jiějie older sister."
       },
       {
        "q": "Type the pinyin for 哥哥 (older brother).",
        "ans": [
         "gege",
         "gēge"
-       ]
+       ],
+       "w": "The answer is gege. 儿子 érzi son, 女儿 nǚ'ér daughter, 朋友 péngyou friend."
       },
       {
        "q": "女儿 means...",
@@ -593,7 +636,8 @@ window.VEXA.zh = {
         "son",
         "sister"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is daughter. The people closest to you."
       }
      ]
     },
@@ -622,7 +666,8 @@ window.VEXA.zh = {
         "nine",
         "seven"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is eight. The basics you use every day."
       },
       {
        "q": "几点 asks...",
@@ -631,21 +676,24 @@ window.VEXA.zh = {
         "how many people",
         "how much money"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is what time. 六 liù 6, 七 qī 7, 八 bā 8, 九 jiǔ 9, 十 shí 10."
       },
       {
        "q": "Type the pinyin for 十 (ten).",
        "ans": [
         "shi",
         "shí"
-       ]
+       ],
+       "w": "The answer is shi. 现在几点？xiànzài jǐ diǎn — what time is it now?"
       },
       {
        "q": "Type the pinyin for 九 (nine).",
        "ans": [
         "jiu",
         "jiǔ"
-       ]
+       ],
+       "w": "The answer is jiu. The basics you use every day."
       }
      ]
     }
@@ -678,7 +726,8 @@ window.VEXA.zh = {
         "I forgot",
         "I am home"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is arriving right away. Messages drop words. Rebuild the full sentence."
       },
       {
        "q": "等一下 means...",
@@ -687,14 +736,16 @@ window.VEXA.zh = {
         "go away",
         "thank you"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is wait a moment. 马上到 mǎshàng dào = I will arrive right away."
       },
       {
        "q": "Type the pinyin for 忙 (busy).",
        "ans": [
         "mang",
         "máng"
-       ]
+       ],
+       "w": "The answer is mang. 在忙 zài máng = I am busy right now."
       },
       {
        "q": "等一下 means...",
@@ -703,7 +754,8 @@ window.VEXA.zh = {
         "go away",
         "well done"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is wait a moment. Messages drop words. Rebuild the full sentence."
       }
      ]
     },
@@ -750,7 +802,8 @@ window.VEXA.zh = {
        "ans": [
         "daoda",
         "dàodá"
-       ]
+       ],
+       "w": "The answer is daoda. The platform number is usually the last column."
       },
       {
        "q": "七点四十 means...",
@@ -807,7 +860,8 @@ window.VEXA.zh = {
        "ans": [
         "mifan",
         "mǐfàn"
-       ]
+       ],
+       "w": "The answer is mifan. 配 pèi means served with, so it is included."
       },
       {
        "q": "含 means...",
@@ -848,7 +902,8 @@ window.VEXA.zh = {
         "什么",
         "多少"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 谢谢. Three lines are enough: greeting, reason, closing."
       },
       {
        "q": "明天见 means...",
@@ -857,21 +912,24 @@ window.VEXA.zh = {
         "good morning",
         "no problem"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is see you tomorrow. 你好 nǐ hǎo opens, 谢谢 xièxie closes."
       },
       {
        "q": "Type the pinyin for 文件 (file).",
        "ans": [
         "wenjian",
         "wénjiàn"
-       ]
+       ],
+       "w": "The answer is wenjian. One idea per line."
       },
       {
        "q": "Type the pinyin for 明天 (tomorrow).",
        "ans": [
         "mingtian",
         "míngtiān"
-       ]
+       ],
+       "w": "The answer is mingtian. Three lines are enough: greeting, reason, closing."
       }
      ]
     },
@@ -918,7 +976,8 @@ window.VEXA.zh = {
        "ans": [
         "yaoshi",
         "yàoshi"
-       ]
+       ],
+       "w": "The answer is yaoshi. Please call me: 请给我打电话."
       },
       {
        "q": "请 makes a request...",
@@ -975,7 +1034,8 @@ window.VEXA.zh = {
        "ans": [
         "zuihou",
         "zuìhòu"
-       ]
+       ],
+       "w": "The answer is zuihou. 先 xiān first, 然后 ránhòu then, 最后 zuìhòu finally."
       },
       {
        "q": "结束了 means...",
@@ -1016,7 +1076,8 @@ window.VEXA.zh = {
         "I want it",
         "too late"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is no need. Speakers join syllables. 不用 bú yòng becomes 甭 béng in the north."
       },
       {
        "q": "In fast speech 什么 can sound like...",
@@ -1025,21 +1086,24 @@ window.VEXA.zh = {
         "shì",
         "shuǐ"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is shá. 什么 shénme often sounds like shá."
       },
       {
        "q": "Type the pinyin for 说 (to say).",
        "ans": [
         "shuo",
         "shuō"
-       ]
+       ],
+       "w": "The answer is shuo. Listen for the verb, the rest is usually filler."
       },
       {
        "q": "Type the pinyin for 什么 (what).",
        "ans": [
         "shenme",
         "shénme"
-       ]
+       ],
+       "w": "The answer is shenme. Speakers join syllables. 不用 bú yòng becomes 甭 béng in the north."
       }
      ]
     },
@@ -1086,7 +1150,8 @@ window.VEXA.zh = {
        "ans": [
         "ling",
         "líng"
-       ]
+       ],
+       "w": "The answer is ling. 双 shuāng means the digit is repeated."
       },
       {
        "q": "姓 means...",
@@ -1143,7 +1208,8 @@ window.VEXA.zh = {
        "ans": [
         "qingtian",
         "qíngtiān"
-       ]
+       ],
+       "w": "The answer is qingtian. 如果 rúguǒ if, 就 jiù then."
       },
       {
        "q": "下午 means...",
@@ -1184,7 +1250,8 @@ window.VEXA.zh = {
         "the size",
         "the time"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the price. A short script for any shop."
       },
       {
        "q": "太贵了 means...",
@@ -1193,14 +1260,16 @@ window.VEXA.zh = {
         "very good",
         "too small"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is too expensive. 多少钱？duōshao qián — how much?"
       },
       {
        "q": "Type the pinyin for 贵 (expensive).",
        "ans": [
         "gui",
         "guì"
-       ]
+       ],
+       "w": "The answer is gui. 太贵了 tài guì le — too expensive. 我要这个 wǒ yào zhège — I want this one."
       },
       {
        "q": "便宜 means...",
@@ -1209,7 +1278,8 @@ window.VEXA.zh = {
         "expensive",
         "new"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is cheap. A short script for any shop."
       }
      ]
     },
@@ -1256,7 +1326,8 @@ window.VEXA.zh = {
        "ans": [
         "chezhan",
         "chēzhàn"
-       ]
+       ],
+       "w": "The answer is chezhan. 一直走 yìzhí zǒu go straight, 左转 zuǒ zhuǎn turn left."
       },
       {
        "q": "一直走 means...",
@@ -1313,7 +1384,8 @@ window.VEXA.zh = {
        "ans": [
         "dianying",
         "diànyǐng"
-       ]
+       ],
+       "w": "The answer is dianying. 我看了 wǒ kàn le I watched."
       },
       {
        "q": "上个月 means...",
@@ -1354,7 +1426,8 @@ window.VEXA.zh = {
         "before the subject",
         "at the very start"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is after the verb. 了 le marks a completed action, not a past tense exactly."
       },
       {
        "q": "我吃了 means...",
@@ -1363,20 +1436,23 @@ window.VEXA.zh = {
         "I will eat",
         "I am eating"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I have eaten. 我吃了 wǒ chī le — I have eaten."
       },
       {
        "q": "Type the pinyin for 买 (to buy).",
        "ans": [
         "mai",
         "mǎi"
-       ]
+       ],
+       "w": "The answer is mai. 了 goes right after the verb."
       },
       {
        "q": "Type the pinyin for 了.",
        "ans": [
         "le"
-       ]
+       ],
+       "w": "The answer is le. 了 le marks a completed action, not a past tense exactly."
       }
      ]
     },
@@ -1423,7 +1499,8 @@ window.VEXA.zh = {
        "ans": [
         "pianyi",
         "piányi"
-       ]
+       ],
+       "w": "The answer is pianyi. 更 gèng more, 最 zuì most."
       },
       {
        "q": "更 means...",
@@ -1480,7 +1557,8 @@ window.VEXA.zh = {
        "ans": [
         "lvxing",
         "lǚxíng"
-       ]
+       ],
+       "w": "The answer is lvxing. 我会去 wǒ huì qù — I will go."
       },
       {
        "q": "明天 means...",
@@ -1521,7 +1599,8 @@ window.VEXA.zh = {
         "holiday",
         "salary"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is meeting. Words you meet in an office or classroom."
       },
       {
        "q": "同事 is...",
@@ -1530,14 +1609,16 @@ window.VEXA.zh = {
         "a boss",
         "a client"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a colleague. 工作 gōngzuò work, 会议 huìyì meeting, 老板 lǎobǎn boss, 同事 tóngshì colleague."
       },
       {
        "q": "Type the pinyin for 工作 (work).",
        "ans": [
         "gongzuo",
         "gōngzuò"
-       ]
+       ],
+       "w": "The answer is gongzuo. 考试 kǎoshì exam, 作业 zuòyè homework."
       },
       {
        "q": "考试 means...",
@@ -1546,7 +1627,8 @@ window.VEXA.zh = {
         "holiday",
         "homework"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is exam. Words you meet in an office or classroom."
       }
      ]
     },
@@ -1593,7 +1675,8 @@ window.VEXA.zh = {
        "ans": [
         "piao",
         "piào"
-       ]
+       ],
+       "w": "The answer is piao. 出发 chūfā departure, 到达 dàodá arrival."
       },
       {
        "q": "重 means...",
@@ -1650,7 +1733,8 @@ window.VEXA.zh = {
        "ans": [
         "tang",
         "tāng"
-       ]
+       ],
+       "w": "The answer is tang. 甜 tián sweet, 咸 xián salty, 辣 là spicy."
       },
       {
        "q": "太 ... 了 means...",
@@ -1693,7 +1777,8 @@ window.VEXA.zh = {
         "because",
         "therefore"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is although. At B1 you read to find specific facts inside longer text."
       },
       {
        "q": "To find a time in a text, scan for...",
@@ -1702,21 +1787,24 @@ window.VEXA.zh = {
         "adjectives",
         "questions"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is numbers. Scan for numbers and names first."
       },
       {
        "q": "Type the pinyin for 火车 (train).",
        "ans": [
         "huoche",
         "huǒchē"
-       ]
+       ],
+       "w": "The answer is huoche. Then read the sentence around them."
       },
       {
        "q": "Type the pinyin for 三号 (number three / the 3rd).",
        "ans": [
         "sanhao",
         "sān hào"
-       ]
+       ],
+       "w": "The answer is sanhao. At B1 you read to find specific facts inside longer text."
       }
      ]
     },
@@ -1763,7 +1851,8 @@ window.VEXA.zh = {
        "ans": [
         "chengren",
         "chéngrén"
-       ]
+       ],
+       "w": "The answer is chengren. Move fast until the shape matches, then read the sentence."
       },
       {
        "q": "Scanning means reading...",
@@ -1804,7 +1893,8 @@ window.VEXA.zh = {
         "although",
         "because"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is therefore. Connectors turn short sentences into a paragraph."
       },
       {
        "q": "但是 shows...",
@@ -1813,14 +1903,16 @@ window.VEXA.zh = {
         "a reason",
         "a time"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is contrast. 因为 yīnwèi because, 所以 suǒyǐ therefore, 但是 dànshì but."
       },
       {
        "q": "Type the pinyin for 因为 (because).",
        "ans": [
         "yinwei",
         "yīnwèi"
-       ]
+       ],
+       "w": "The answer is yinwei. 首先 shǒuxiān first, 然后 ránhòu then, 最后 zuìhòu finally."
       },
       {
        "q": "然后 means...",
@@ -1829,7 +1921,8 @@ window.VEXA.zh = {
         "because",
         "but"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is then. Connectors turn short sentences into a paragraph."
       }
      ]
     },
@@ -1876,7 +1969,8 @@ window.VEXA.zh = {
        "ans": [
         "yinwei",
         "yīnwèi"
-       ]
+       ],
+       "w": "The answer is yinwei. Use 因为 and 所以 rather than only 和."
       },
       {
        "q": "因此 means...",
@@ -1917,7 +2011,8 @@ window.VEXA.zh = {
         "please sit",
         "goodbye"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is please repeat. Two speakers interrupt. Track the topic, not every syllable."
       },
       {
        "q": "你是说... is used to...",
@@ -1926,21 +2021,24 @@ window.VEXA.zh = {
         "end a call",
         "order food"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is check understanding. Listen for the question, the answer follows."
       },
       {
        "q": "Type the pinyin for 价格 (price).",
        "ans": [
         "jiage",
         "jiàgé"
-       ]
+       ],
+       "w": "The answer is jiage. 请再说一遍 qǐng zài shuō yí biàn means please say it again."
       },
       {
        "q": "Type the pinyin for 一遍 (one time).",
        "ans": [
         "yibian",
         "yí biàn"
-       ]
+       ],
+       "w": "The answer is yibian. Two speakers interrupt. Track the topic, not every syllable."
       }
      ]
     },
@@ -1987,7 +2085,8 @@ window.VEXA.zh = {
        "ans": [
         "sanbai",
         "sānbǎi"
-       ]
+       ],
+       "w": "The answer is sanbai. Catch the order of magnitude before the exact digit."
       },
       {
        "q": "Which is bigger?",
@@ -2028,7 +2127,8 @@ window.VEXA.zh = {
         "I know",
         "I want"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I think. Signpost the opinion so the listener can follow."
       },
       {
        "q": "不同意 means...",
@@ -2037,14 +2137,16 @@ window.VEXA.zh = {
         "agree",
         "not sure"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is disagree. 我觉得 wǒ juéde — I think."
       },
       {
        "q": "Type the pinyin for 同意 (agree).",
        "ans": [
         "tongyi",
         "tóngyì"
-       ]
+       ],
+       "w": "The answer is tongyi. 我同意 wǒ tóngyì agree, 我不同意 wǒ bù tóngyì disagree."
       },
       {
        "q": "我明白你的意思 means...",
@@ -2053,7 +2155,8 @@ window.VEXA.zh = {
         "I disagree",
         "I am busy"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I understand what you mean. Signpost the opinion so the listener can follow."
       }
      ]
     },
@@ -2100,7 +2203,8 @@ window.VEXA.zh = {
        "ans": [
         "dingdan",
         "dìngdān"
-       ]
+       ],
+       "w": "The answer is dingdan. Three moves: what happened, what it affects, what you need."
       },
       {
        "q": "以前 means...",
@@ -2141,7 +2245,8 @@ window.VEXA.zh = {
         "negate",
         "ask a question"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is compare. 比 bǐ compares two things: A 比 B adjective."
       },
       {
        "q": "最 means...",
@@ -2150,21 +2255,24 @@ window.VEXA.zh = {
         "less",
         "equal"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the most. 他比我高 tā bǐ wǒ gāo — he is taller than me."
       },
       {
        "q": "Type the pinyin for 高 (tall).",
        "ans": [
         "gao",
         "gāo"
-       ]
+       ],
+       "w": "The answer is gao. Add 更 gèng for even more, 最 zuì for the most."
       },
       {
        "q": "Type the pinyin for 最 (most).",
        "ans": [
         "zui",
         "zuì"
-       ]
+       ],
+       "w": "The answer is zui. 比 bǐ compares two things: A 比 B adjective."
       }
      ]
     },
@@ -2211,7 +2319,8 @@ window.VEXA.zh = {
        "ans": [
         "kuai",
         "kuài"
-       ]
+       ],
+       "w": "The answer is kuai. The 得 phrase describes the verb."
       },
       {
        "q": "Which word marks the complement?",
@@ -2252,7 +2361,8 @@ window.VEXA.zh = {
         "drawback",
         "evidence"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is advantage. Words that make an argument precise."
       },
       {
        "q": "证据 means...",
@@ -2261,14 +2371,16 @@ window.VEXA.zh = {
         "opinion",
         "excuse"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is evidence. 同意 tóngyì agree, 反对 fǎnduì oppose, 优点 yōudiǎn advantage, 缺点 quēdiǎn drawback."
       },
       {
        "q": "Type the pinyin for 缺点 (drawback).",
        "ans": [
         "quedian",
         "quēdiǎn"
-       ]
+       ],
+       "w": "The answer is quedian. 证据 zhèngjù evidence, 原因 yuányīn reason."
       },
       {
        "q": "反对 means...",
@@ -2277,7 +2389,8 @@ window.VEXA.zh = {
         "to agree",
         "to ask"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is to oppose. Words that make an argument precise."
       }
      ]
     },
@@ -2324,7 +2437,8 @@ window.VEXA.zh = {
        "ans": [
         "zengjia",
         "zēngjiā"
-       ]
+       ],
+       "w": "The answer is zengjia. 稳定 wěndìng stable, 最高 zuìgāo the peak."
       },
       {
        "q": "百分之十 means...",
@@ -2367,7 +2481,8 @@ window.VEXA.zh = {
         "a summary",
         "a title"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is an argument. Separate the claim from the support, then look for the weak step."
       },
       {
        "q": "因为 introduces...",
@@ -2376,14 +2491,16 @@ window.VEXA.zh = {
         "a contrast",
         "a time"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a reason. Find the claim, then the reasons."
       },
       {
        "q": "Type the pinyin for 结论 (conclusion).",
        "ans": [
         "jielun",
         "jiélùn"
-       ]
+       ],
+       "w": "The answer is jielun. 因为 marks the reason, 所以 the conclusion."
       },
       {
        "q": "数据 means...",
@@ -2392,7 +2509,8 @@ window.VEXA.zh = {
         "date",
         "detail"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is data. Separate the claim from the support, then look for the weak step."
       }
      ]
     },
@@ -2439,7 +2557,8 @@ window.VEXA.zh = {
        "ans": [
         "zhengju",
         "zhèngjù"
-       ]
+       ],
+       "w": "The answer is zhengju. Beware of 大家都知道 and 很明显."
       },
       {
        "q": "Weak arguments often...",
@@ -2480,7 +2599,8 @@ window.VEXA.zh = {
         "a conclusion",
         "a question"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a concession. Strong writing gives the other side and answers it."
       },
       {
        "q": "Which answers a concession?",
@@ -2489,21 +2609,24 @@ window.VEXA.zh = {
         "因为",
         "首先"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 但是. Concede with 虽然 suīrán, answer with 但是 dànshì."
       },
       {
        "q": "Type the pinyin for 虽然 (although).",
        "ans": [
         "suiran",
         "suīrán"
-       ]
+       ],
+       "w": "The answer is suiran. One claim per paragraph."
       },
       {
        "q": "Type the pinyin for 批评者 (critics).",
        "ans": [
         "pipingzhe",
         "pīpíngzhě"
-       ]
+       ],
+       "w": "The answer is pipingzhe. Strong writing gives the other side and answers it."
       }
      ]
     },
@@ -2550,7 +2673,8 @@ window.VEXA.zh = {
        "ans": [
         "zhaiyao",
         "zhāiyào"
-       ]
+       ],
+       "w": "The answer is zhaiyao. Reporting verbs: 认为, 表明, 声称, 显示."
       },
       {
        "q": "Which belongs in a summary?",
@@ -2591,7 +2715,8 @@ window.VEXA.zh = {
         "strong approval",
         "anger"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is mild doubt. Tone carries meaning: a flat 还行 can mean it is not good."
       },
       {
        "q": "好像 means...",
@@ -2600,14 +2725,16 @@ window.VEXA.zh = {
         "certainly",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is seems. Hedges: 可能 kěnéng maybe, 好像 hǎoxiàng seems."
       },
       {
        "q": "Type the pinyin for 可能 (maybe).",
        "ans": [
         "keneng",
         "kěnéng"
-       ]
+       ],
+       "w": "The answer is keneng. Listen for hesitation before the real opinion."
       },
       {
        "q": "好像 means...",
@@ -2616,7 +2743,8 @@ window.VEXA.zh = {
         "certainly",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is seems. Tone carries meaning: a flat 还行 can mean it is not good."
       }
      ]
     },
@@ -2663,7 +2791,8 @@ window.VEXA.zh = {
        "ans": [
         "keneng",
         "kěnéng"
-       ]
+       ],
+       "w": "The answer is keneng. Hesitation before an opinion often signals doubt."
       },
       {
        "q": "A hedge is used to...",
@@ -2704,7 +2833,8 @@ window.VEXA.zh = {
         "rude",
         "longer only"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is softer. Soften the request so it can be refused politely."
       },
       {
        "q": "方便的话 means...",
@@ -2713,14 +2843,16 @@ window.VEXA.zh = {
         "right now",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is if convenient. 能不能.？néng bu néng — could you.?"
       },
       {
        "q": "Type the pinyin for 方便 (convenient).",
        "ans": [
         "fangbian",
         "fāngbiàn"
-       ]
+       ],
+       "w": "The answer is fangbian. 方便的话 fāngbiàn de huà — if it is convenient."
       },
       {
        "q": "如果 means...",
@@ -2729,7 +2861,8 @@ window.VEXA.zh = {
         "because",
         "although"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is if. Soften the request so it can be refused politely."
       }
      ]
     },
@@ -2776,7 +2909,8 @@ window.VEXA.zh = {
        "ans": [
         "fangbian",
         "fāngbiàn"
-       ]
+       ],
+       "w": "The answer is fangbian. 方便的话 fāngbiàn de huà if convenient."
       },
       {
        "q": "Offering an alternative makes a request...",
@@ -2817,7 +2951,8 @@ window.VEXA.zh = {
         "a conclusion",
         "an example"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a condition. 如果 rúguǒ. 就 jiù. states a condition and its result."
       },
       {
        "q": "就 goes...",
@@ -2826,21 +2961,24 @@ window.VEXA.zh = {
         "at the end",
         "before the subject"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is before the verb. 如果下雨，我们就不去。rúguǒ xià yǔ, wǒmen jiù bú qù."
       },
       {
        "q": "Type the pinyin for 如果 (if).",
        "ans": [
         "ruguo",
         "rúguǒ"
-       ]
+       ],
+       "w": "The answer is ruguo. 就 comes before the verb."
       },
       {
        "q": "Type the pinyin for 就.",
        "ans": [
         "jiu",
         "jiù"
-       ]
+       ],
+       "w": "The answer is jiu. 如果 rúguǒ. 就 jiù. states a condition and its result."
       }
      ]
     },
@@ -2887,7 +3025,8 @@ window.VEXA.zh = {
        "ans": [
         "zuoye",
         "zuòyè"
-       ]
+       ],
+       "w": "The answer is zuoye. The complement follows the verb."
       },
       {
        "q": "The complement comes...",
@@ -2928,7 +3067,8 @@ window.VEXA.zh = {
         "meeting",
         "salary"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is invoice. Precise words for professional situations."
       },
       {
        "q": "预算 means...",
@@ -2937,14 +3077,16 @@ window.VEXA.zh = {
         "revenue",
         "tax"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is budget. 谈判 tánpàn negotiate, 预算 yùsuàn budget, 收入 shōurù revenue, 发票 fāpiào invoice."
       },
       {
        "q": "Type the pinyin for 谈判 (negotiate).",
        "ans": [
         "tanpan",
         "tánpàn"
-       ]
+       ],
+       "w": "The answer is tanpan. 截止日期 jiézhǐ rìqī deadline, 客户 kèhù client."
       },
       {
        "q": "客户 means...",
@@ -2953,7 +3095,8 @@ window.VEXA.zh = {
         "colleague",
         "boss"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is client. Precise words for professional situations."
       }
      ]
     },
@@ -3000,7 +3143,8 @@ window.VEXA.zh = {
        "ans": [
         "yusuan",
         "yùsuàn"
-       ]
+       ],
+       "w": "The answer is yusuan. 截止日期 jiézhǐ rìqī deadline, 客户 kèhù client."
       },
       {
        "q": "低 means...",
@@ -3043,7 +3187,8 @@ window.VEXA.zh = {
         "a proven fact",
         "the writer's own view"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a reported claim. Advanced reading means noticing what the writer does not say."
       },
       {
        "q": "还没有测试 implies...",
@@ -3052,14 +3197,16 @@ window.VEXA.zh = {
         "tested",
         "failed"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is unproven. Track stance through hedges like 据说 jùshuō reportedly."
       },
       {
        "q": "Type the pinyin for 改革 (reform).",
        "ans": [
         "gaige",
         "gǎigé"
-       ]
+       ],
+       "w": "The answer is gaige. Separate reported claims from the writer's view."
       },
       {
        "q": "据报道 means...",
@@ -3068,7 +3215,8 @@ window.VEXA.zh = {
         "certainly",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is according to reports. Advanced reading means noticing what the writer does not say."
       }
      ]
     },
@@ -3115,7 +3263,8 @@ window.VEXA.zh = {
        "ans": [
         "gaige",
         "gǎigé"
-       ]
+       ],
+       "w": "The answer is gaige. Separate reported claims from the writer's own view."
       },
       {
        "q": "很少有人会否认 is...",
@@ -3156,7 +3305,8 @@ window.VEXA.zh = {
         "请与我们联系",
         "找我"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is 请与我们联系. The same idea has a formal and an informal version. Choose deliberately."
       },
       {
        "q": "您 is the...",
@@ -3165,14 +3315,16 @@ window.VEXA.zh = {
         "plural you",
         "third person"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is polite you. Informal: 联系我 liánxì wǒ. Formal: 请与我们联系 qǐng yǔ wǒmen liánxì."
       },
       {
        "q": "Type the pinyin for 请 (please).",
        "ans": [
         "qing",
         "qǐng"
-       ]
+       ],
+       "w": "The answer is qing. Cut empty phrases."
       },
       {
        "q": "您 is used to...",
@@ -3181,7 +3333,8 @@ window.VEXA.zh = {
         "address a child",
         "address a group"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is show respect. The same idea has a formal and an informal version. Choose deliberately."
       }
      ]
     },
@@ -3228,7 +3381,8 @@ window.VEXA.zh = {
        "ans": [
         "qing",
         "qǐng"
-       ]
+       ],
+       "w": "The answer is qing. Cut empty phrases."
       },
       {
        "q": "Cutting empty phrases makes writing...",
@@ -3269,7 +3423,8 @@ window.VEXA.zh = {
         "a new topic",
         "the end"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a qualification. Lectures are structured by signposts. Catch them and the argument reconstructs itself."
       },
       {
        "q": "总之 introduces...",
@@ -3278,21 +3433,24 @@ window.VEXA.zh = {
         "an example",
         "a question"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a summary. 首先 shǒuxiān firstly, 然而 rán'ér however, 总之 zǒngzhī in short."
       },
       {
        "q": "Type the pinyin for 首先 (firstly).",
        "ans": [
         "shouxian",
         "shǒuxiān"
-       ]
+       ],
+       "w": "The answer is shouxian. Speakers slow before the key point."
       },
       {
        "q": "Type the pinyin for 总之 (in short).",
        "ans": [
         "zongzhi",
         "zǒngzhī"
-       ]
+       ],
+       "w": "The answer is zongzhi. Lectures are structured by signposts. Catch them and the argument reconstructs itself."
       }
      ]
     },
@@ -3339,7 +3497,8 @@ window.VEXA.zh = {
        "ans": [
         "shouxian",
         "shǒuxiān"
-       ]
+       ],
+       "w": "The answer is shouxian. Speakers slow down before the key point."
       },
       {
        "q": "A lecture signpost helps you...",
@@ -3380,7 +3539,8 @@ window.VEXA.zh = {
         "随便",
         "好了"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 这让我进入第二点. A short talk needs three moves: signpost, develop, close."
       },
       {
        "q": "Pausing after a claim...",
@@ -3389,21 +3549,24 @@ window.VEXA.zh = {
         "wastes time",
         "confuses"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is lets it land. Tell them what you will say, say it, say what you said."
       },
       {
        "q": "Type the pinyin for 成本 (cost).",
        "ans": [
         "chengben",
         "chéngběn"
-       ]
+       ],
+       "w": "The answer is chengben. Pause after each key claim."
       },
       {
        "q": "Type the pinyin for 两点 (two points).",
        "ans": [
         "liangdian",
         "liǎng diǎn"
-       ]
+       ],
+       "w": "The answer is liangdian. A short talk needs three moves: signpost, develop, close."
       }
      ]
     },
@@ -3450,7 +3613,8 @@ window.VEXA.zh = {
        "ans": [
         "chengben",
         "chéngběn"
-       ]
+       ],
+       "w": "The answer is chengben. Pause after each key claim."
       },
       {
        "q": "Signposting means...",
@@ -3491,7 +3655,8 @@ window.VEXA.zh = {
         "the past",
         "a question"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the passive. 被 bèi marks the passive and usually carries a sense of something happening to you."
       },
       {
        "q": "被偷了 means...",
@@ -3500,21 +3665,24 @@ window.VEXA.zh = {
         "was found",
         "was bought"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is was stolen. 票被取消了 piào bèi qǔxiāo le — the ticket was cancelled."
       },
       {
        "q": "Type the pinyin for 取消 (cancel).",
        "ans": [
         "quxiao",
         "qǔxiāo"
-       ]
+       ],
+       "w": "The answer is quxiao. The doer can be added with 被 plus the person."
       },
       {
        "q": "Type the pinyin for 被.",
        "ans": [
         "bei",
         "bèi"
-       ]
+       ],
+       "w": "The answer is bei. 被 bèi marks the passive and usually carries a sense of something happening to you."
       }
      ]
     },
@@ -3561,7 +3729,8 @@ window.VEXA.zh = {
        "ans": [
         "quxiao",
         "qǔxiāo"
-       ]
+       ],
+       "w": "The answer is quxiao. The doer can be added after 被."
       },
       {
        "q": "被 sentences often carry...",
@@ -3601,7 +3770,8 @@ window.VEXA.zh = {
         "certainly",
         "rarely"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is seemingly. Words that let you be exact about degree and certainty."
       },
       {
        "q": "略微 means...",
@@ -3610,14 +3780,16 @@ window.VEXA.zh = {
         "greatly",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is slightly. 似乎 sìhū seemingly, 基本上 jīběnshang basically, 略微 lüèwēi slightly, 必然 bìrán inevitably."
       },
       {
        "q": "Type the pinyin for 必然 (inevitably).",
        "ans": [
         "biran",
         "bìrán"
-       ]
+       ],
+       "w": "The answer is biran. Words that let you be exact about degree and certainty."
       },
       {
        "q": "基本上 means...",
@@ -3626,7 +3798,8 @@ window.VEXA.zh = {
         "rarely",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is basically. 似乎 sìhū seemingly, 基本上 jīběnshang basically, 略微 lüèwēi slightly, 必然 bìrán inevitably."
       }
      ]
     },
@@ -3673,7 +3846,8 @@ window.VEXA.zh = {
        "ans": [
         "biran",
         "bìrán"
-       ]
+       ],
+       "w": "The answer is biran. 略微 lüèwēi slightly, 必然 bìrán inevitably."
       },
       {
        "q": "基本上 means...",
@@ -3716,7 +3890,8 @@ window.VEXA.zh = {
         "exactly what it means",
         "nothing"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the opposite of what it means. At C2 meaning can invert. Irony says the opposite of what it means."
       },
       {
        "q": "Allusion relies on...",
@@ -3725,21 +3900,24 @@ window.VEXA.zh = {
         "grammar",
         "numbers"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is shared knowledge. Look for mismatch between words and facts."
       },
       {
        "q": "Type the pinyin for 反讽 (irony).",
        "ans": [
         "fanfeng",
         "fǎnfěng"
-       ]
+       ],
+       "w": "The answer is fanfeng. Allusion expects shared cultural knowledge."
       },
       {
        "q": "Type the pinyin for 滑铁卢 (Waterloo).",
        "ans": [
         "huatielu",
         "Huátiělú"
-       ]
+       ],
+       "w": "The answer is huatielu. At C2 meaning can invert. Irony says the opposite of what it means."
       }
      ]
     },
@@ -3786,7 +3964,8 @@ window.VEXA.zh = {
        "ans": [
         "tiaokuan",
         "tiáokuǎn"
-       ]
+       ],
+       "w": "The answer is tiaokuan. One clause, one obligation."
       },
       {
        "q": "须 means...",
@@ -3827,7 +4006,8 @@ window.VEXA.zh = {
         "进行",
         "谈谈"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 讨论. Mature writing removes every word that does no work."
       },
       {
        "q": "Economy in writing means...",
@@ -3836,14 +4016,16 @@ window.VEXA.zh = {
         "longer sentences",
         "more adjectives"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is fewer unnecessary words. Replace 进行讨论 with 讨论."
       },
       {
        "q": "Type the pinyin for 推迟 (delay).",
        "ans": [
         "tuichi",
         "tuīchí"
-       ]
+       ],
+       "w": "The answer is tuichi. One idea, one sentence."
       },
       {
        "q": "讨论 means...",
@@ -3852,7 +4034,8 @@ window.VEXA.zh = {
         "to delay",
         "to decide"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is to discuss. Mature writing removes every word that does no work."
       }
      ]
     },
@@ -3899,7 +4082,8 @@ window.VEXA.zh = {
        "ans": [
         "fengxian",
         "fēngxiǎn"
-       ]
+       ],
+       "w": "The answer is fengxian. No new information after the summary."
       },
       {
        "q": "A recommendation should be...",
@@ -3940,7 +4124,8 @@ window.VEXA.zh = {
         "everyone did",
         "nobody did"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is most did not. Speakers imply what they do not state."
       },
       {
        "q": "Implicature is meaning that is...",
@@ -3949,21 +4134,24 @@ window.VEXA.zh = {
         "written",
         "loud"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is implied. 有些人喜欢 implies most did not."
       },
       {
        "q": "Type the pinyin for 暗示 (imply).",
        "ans": [
         "anshi",
         "ànshì"
-       ]
+       ],
+       "w": "The answer is anshi. 你为什么现在告诉我 implies suspicion."
       },
       {
        "q": "Type the pinyin for 意思 (meaning).",
        "ans": [
         "yisi",
         "yìsi"
-       ]
+       ],
+       "w": "The answer is yisi. Speakers imply what they do not state."
       }
      ]
     },
@@ -4010,7 +4198,8 @@ window.VEXA.zh = {
        "ans": [
         "jiangjia",
         "jiàngjià"
-       ]
+       ],
+       "w": "The answer is jiangjia. Listen for the trade, not the words."
       },
       {
        "q": "这样可以 means...",
@@ -4051,7 +4240,8 @@ window.VEXA.zh = {
         "weakens you",
         "is rude"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is defuses it. Concede early, reframe the question, close with a concrete ask."
       },
       {
        "q": "A persuasive close ends with...",
@@ -4060,14 +4250,16 @@ window.VEXA.zh = {
         "a joke",
         "an apology"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a specific ask. Name the strongest objection first."
       },
       {
        "q": "Type the pinyin for 请求 (request).",
        "ans": [
         "qingqiu",
         "qǐngqiú"
-       ]
+       ],
+       "w": "The answer is qingqiu. End with one specific action."
       },
       {
        "q": "只有一个请求 means...",
@@ -4076,7 +4268,8 @@ window.VEXA.zh = {
         "no request",
         "a big request"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is only one request. Concede early, reframe the question, close with a concrete ask."
       }
      ]
     },
@@ -4123,7 +4316,8 @@ window.VEXA.zh = {
        "ans": [
         "jujue",
         "jùjué"
-       ]
+       ],
+       "w": "The answer is jujue. Never leave a maybe that is really a no."
       },
       {
        "q": "或者 means...",
@@ -4164,7 +4358,8 @@ window.VEXA.zh = {
         "a question",
         "a plural"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a detail like time or manner. 是.的 highlights the detail you care about: when, where or how."
       },
       {
        "q": "他是坐火车去的 means...",
@@ -4173,21 +4368,24 @@ window.VEXA.zh = {
         "he bought a train",
         "he missed the train"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is he went by train. 我是昨天来的 wǒ shì zuótiān lái de — it was yesterday that I came."
       },
       {
        "q": "Type the pinyin for 强调 (emphasise).",
        "ans": [
         "qiangdiao",
         "qiángdiào"
-       ]
+       ],
+       "w": "The answer is qiangdiao. The detail sits between 是 and 的."
       },
       {
        "q": "Type the pinyin for 昨天 (yesterday).",
        "ans": [
         "zuotian",
         "zuótiān"
-       ]
+       ],
+       "w": "The answer is zuotian. 是.的 highlights the detail you care about: when, where or how."
       }
      ]
     },
@@ -4234,7 +4432,8 @@ window.VEXA.zh = {
        "ans": [
         "qiangdiao",
         "qiángdiào"
-       ]
+       ],
+       "w": "The answer is qiangdiao. The detail sits between 是 and 的."
       },
       {
        "q": "The emphasised detail sits...",
@@ -4275,7 +4474,8 @@ window.VEXA.zh = {
         "two losses",
         "a long journey"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is one move, two gains. Four-character idioms carry a whole story in four syllables."
       },
       {
        "q": "画蛇添足 warns against...",
@@ -4284,14 +4484,16 @@ window.VEXA.zh = {
         "starting late",
         "speaking softly"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is overdoing it. 一举两得 yìjǔ liǎngdé — one move, two gains."
       },
       {
        "q": "Type the pinyin for 成语 (idiom).",
        "ans": [
         "chengyu",
         "chéngyǔ"
-       ]
+       ],
+       "w": "The answer is chengyu. 画蛇添足 huà shé tiān zú — drawing legs on a snake, ruining something by overdoing it."
       },
       {
        "q": "画蛇添足 means...",
@@ -4300,7 +4502,8 @@ window.VEXA.zh = {
         "to draw well",
         "to be quick"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is to ruin something by overdoing it. Four-character idioms carry a whole story in four syllables."
       }
      ]
     },
@@ -4347,7 +4550,8 @@ window.VEXA.zh = {
        "ans": [
         "chengyu",
         "chéngyǔ"
-       ]
+       ],
+       "w": "The answer is chengyu. 画蛇添足 huà shé tiān zú ruining something by overdoing it."
       },
       {
        "q": "Idioms usually carry...",

@@ -29,7 +29,8 @@ window.VEXA.de = {
         "Second",
         "Last"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Second. In a German main clause the verb always sits in second position."
       },
       {
        "q": "Which sentence is correct?",
@@ -38,19 +39,22 @@ window.VEXA.de = {
         "Heute trinke ich Kaffee.",
         "Heute trinke Kaffee ich."
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Heute trinke ich Kaffee. Ich trinke Wasser. Heute trinke ich Wasser. The verb stays second."
       },
       {
        "q": "Type the German word for water.",
        "ans": [
         "wasser"
-       ]
+       ],
+       "w": "The answer is wasser. Nouns are always capitalised: Wasser, Haus, Frau."
       },
       {
        "q": "Type the German word for water.",
        "ans": [
         "wasser"
-       ]
+       ],
+       "w": "The answer is wasser. In a German main clause the verb always sits in second position."
       }
      ]
     },
@@ -79,7 +83,8 @@ window.VEXA.de = {
         "Learning German",
         "Reading books"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Learning German. A short text has one main idea. The other sentences give details."
       },
       {
        "q": "Where is the main idea usually?",
@@ -88,13 +93,15 @@ window.VEXA.de = {
         "Last word",
         "Nowhere"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is First sentence. The first sentence often states the main idea."
       },
       {
        "q": "Type the German word for family.",
        "ans": [
         "familie"
-       ]
+       ],
+       "w": "The answer is familie. Ask: what is this text mostly about?"
       },
       {
        "q": "The main idea is...",
@@ -103,7 +110,8 @@ window.VEXA.de = {
         "a punctuation mark",
         "the longest word"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the point of the text. A short text has one main idea. The other sentences give details."
       }
      ]
     }
@@ -134,7 +142,8 @@ window.VEXA.de = {
         "Mein Name ist Omar.",
         "mein Name ist omar."
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Mein Name ist Omar. German sentences start with a capital letter and end with a full stop."
       },
       {
        "q": "Which words are capitalised in German?",
@@ -143,13 +152,15 @@ window.VEXA.de = {
         "All nouns",
         "Verbs"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is All nouns. All nouns take a capital: der Mann, die Frau, das Kind."
       },
       {
        "q": "Type the German word for house.",
        "ans": [
         "haus"
-       ]
+       ],
+       "w": "The answer is haus. Questions end with a question mark."
       },
       {
        "q": "Which words take a capital letter?",
@@ -158,7 +169,8 @@ window.VEXA.de = {
         "Only the first word",
         "Verbs"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is All nouns. German sentences start with a capital letter and end with a full stop."
       }
      ]
     },
@@ -187,7 +199,8 @@ window.VEXA.de = {
         "weil",
         "und"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is weil. Three small words join ideas: und adds, aber contrasts, weil explains."
       },
       {
        "q": "Choose: Er ist klein, ___ stark.",
@@ -196,19 +209,22 @@ window.VEXA.de = {
         "weil",
         "oder"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is aber. Ich bin müde und hungrig."
       },
       {
        "q": "Type the German word for and.",
        "ans": [
         "und"
-       ]
+       ],
+       "w": "The answer is und. Ich bin müde, aber glücklich. Ich bin glücklich, weil ich bestanden habe."
       },
       {
        "q": "Type the German word for because.",
        "ans": [
         "weil"
-       ]
+       ],
+       "w": "The answer is weil. Three small words join ideas: und adds, aber contrasts, weil explains."
       }
      ]
     }
@@ -239,7 +255,8 @@ window.VEXA.de = {
         "Second syllable",
         "Last"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is First syllable. German stresses the first syllable of most words. Listening for the stress helps you catch the word."
       },
       {
        "q": "Separable verbs stress...",
@@ -248,13 +265,15 @@ window.VEXA.de = {
         "the ending",
         "nothing"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the prefix. ARbeit, FREUNDlich, WASSER."
       },
       {
        "q": "Type the German word for cold.",
        "ans": [
         "kalt"
-       ]
+       ],
+       "w": "The answer is kalt. Separable verbs stress the prefix: AUFstehen."
       },
       {
        "q": "Where is the stress in ARbeit?",
@@ -263,7 +282,8 @@ window.VEXA.de = {
         "Second",
         "Last"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is First syllable. German stresses the first syllable of most words. Listening for the stress helps you catch the word."
       }
      ]
     },
@@ -292,7 +312,8 @@ window.VEXA.de = {
         "21",
         "20"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is 21. German numbers run backwards from twenty: einundzwanzig is one-and-twenty."
       },
       {
        "q": "What is zweiunddreißig?",
@@ -301,20 +322,23 @@ window.VEXA.de = {
         "32",
         "22"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is 32. 21 = einundzwanzig, 32 = zweiunddreißig."
       },
       {
        "q": "Type the German number for 15.",
        "ans": [
         "fünfzehn",
         "funfzehn"
-       ]
+       ],
+       "w": "The answer is fünfzehn. Preise: fünf neunundneunzig means 5.99."
       },
       {
        "q": "Type the German number for 14.",
        "ans": [
         "vierzehn"
-       ]
+       ],
+       "w": "The answer is vierzehn. German numbers run backwards from twenty: einundzwanzig is one-and-twenty."
       }
      ]
     }
@@ -345,7 +369,8 @@ window.VEXA.de = {
         "Ja, bitte.",
         "Danke schön."
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Mich auch. The first exchange is short and fixed. Learn it as one block."
       },
       {
        "q": "Which is a greeting?",
@@ -354,13 +379,15 @@ window.VEXA.de = {
         "Hallo",
         "Entschuldigung"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Hallo. Hallo, ich heiße Ahmed. Freut mich."
       },
       {
        "q": "Type the German word for thanks.",
        "ans": [
         "danke"
-       ]
+       ],
+       "w": "The answer is danke. Wie geht es dir? Mir geht es gut, danke."
       },
       {
        "q": "Ich heiße Ahmed means...",
@@ -369,7 +396,8 @@ window.VEXA.de = {
         "I know Ahmed",
         "I am not Ahmed"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is My name is Ahmed. The first exchange is short and fixed. Learn it as one block."
       }
      ]
     },
@@ -398,7 +426,8 @@ window.VEXA.de = {
         "Sprichst du Deutsch?",
         "Deutsch sprichst du?"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Sprichst du Deutsch?. Yes or no questions start with the verb. Wh questions start with the question word."
       },
       {
        "q": "Woher asks about...",
@@ -407,19 +436,22 @@ window.VEXA.de = {
         "time",
         "reason"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is origin. Sprichst du Deutsch?"
       },
       {
        "q": "Type the German question word for where.",
        "ans": [
         "wo"
-       ]
+       ],
+       "w": "The answer is wo. Woher kommst du? Was machst du?"
       },
       {
        "q": "Type the German word for when.",
        "ans": [
         "wann"
-       ]
+       ],
+       "w": "The answer is wann. Yes or no questions start with the verb. Wh questions start with the question word."
       }
      ]
     }
@@ -450,7 +482,8 @@ window.VEXA.de = {
         "ist",
         "sind"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is ist. Two verbs carry most of everyday German."
       },
       {
        "q": "Wir ___ Zeit.",
@@ -459,19 +492,22 @@ window.VEXA.de = {
         "hat",
         "habe"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is haben. ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
       },
       {
        "q": "Type the correct form: Ich ___ müde.",
        "ans": [
         "bin"
-       ]
+       ],
+       "w": "The answer is bin. ich habe, du hast, er hat, wir haben, ihr habt, sie haben."
       },
       {
        "q": "Type the correct form: Du ___ müde.",
        "ans": [
         "bist"
-       ]
+       ],
+       "w": "The answer is bist. Two verbs carry most of everyday German."
       }
      ]
     },
@@ -500,7 +536,8 @@ window.VEXA.de = {
         "die",
         "das"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is die. Every German noun has a gender. Learn the article with the word."
       },
       {
        "q": "Which article for Kind?",
@@ -509,13 +546,15 @@ window.VEXA.de = {
         "die",
         "das"
        ],
-       "a": 2
+       "a": 2,
+       "w": "The answer is das. der Mann, die Frau, das Kind."
       },
       {
        "q": "Type the plural article for all nouns.",
        "ans": [
         "die"
-       ]
+       ],
+       "w": "The answer is die. Plural is always die: die Männer, die Frauen."
       },
       {
        "q": "Which article for Tisch?",
@@ -524,7 +563,8 @@ window.VEXA.de = {
         "die",
         "das"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is der. Every German noun has a gender. Learn the article with the word."
       }
      ]
     }
@@ -554,7 +594,8 @@ window.VEXA.de = {
         "Großmutter",
         "Tochter"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Großmutter. The people closest to you."
       },
       {
        "q": "Which word means neighbour?",
@@ -563,13 +604,15 @@ window.VEXA.de = {
         "Nachbar",
         "Arzt"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Nachbar. Mutter, Vater, Bruder, Schwester, Sohn, Tochter, Freund, Nachbar."
       },
       {
        "q": "Type the German word for brother.",
        "ans": [
         "bruder"
-       ]
+       ],
+       "w": "The answer is bruder. The people closest to you."
       },
       {
        "q": "Your mother's brother is your...",
@@ -578,7 +621,8 @@ window.VEXA.de = {
         "Cousin",
         "Sohn"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Onkel. Mutter, Vater, Bruder, Schwester, Sohn, Tochter, Freund, Nachbar."
       }
      ]
     },
@@ -607,7 +651,8 @@ window.VEXA.de = {
         "Mittwoch",
         "Freitag"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Mittwoch. The building blocks of every day."
       },
       {
        "q": "halb sieben means...",
@@ -616,19 +661,22 @@ window.VEXA.de = {
         "7:30",
         "7:00"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is 6:30. eins bis zehn, dann elf, zwölf, dreizehn. zwanzig, dreißig."
       },
       {
        "q": "Type the German number for 20.",
        "ans": [
         "zwanzig"
-       ]
+       ],
+       "w": "The answer is zwanzig. Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
       },
       {
        "q": "Type the German word for Monday.",
        "ans": [
         "montag"
-       ]
+       ],
+       "w": "The answer is montag. The building blocks of every day."
       }
      ]
     }
@@ -661,7 +709,8 @@ window.VEXA.de = {
         "I forgot",
         "I am at home"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I am almost there. Messages drop words. Rebuild the full sentence."
       },
       {
        "q": "Kann nicht kommen means...",
@@ -670,13 +719,15 @@ window.VEXA.de = {
         "I cannot come",
         "I am late"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is I cannot come. Bin gleich da = Ich bin gleich da."
       },
       {
        "q": "Type the German word for today.",
        "ans": [
         "heute"
-       ]
+       ],
+       "w": "The answer is heute. Hab keine Zeit = Ich habe keine Zeit."
       },
       {
        "q": "Bin gleich da means...",
@@ -685,7 +736,8 @@ window.VEXA.de = {
         "I am late",
         "I am at home"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I will be right there. Messages drop words. Rebuild the full sentence."
       }
      ]
     },
@@ -731,7 +783,8 @@ window.VEXA.de = {
        "q": "Type the German word for platform.",
        "ans": [
         "gleis"
-       ]
+       ],
+       "w": "The answer is gleis. The platform number is usually the last column."
       },
       {
        "q": "Ankunft is when the train...",
@@ -787,7 +840,8 @@ window.VEXA.de = {
        "q": "Type the German word for dessert.",
        "ans": [
         "nachtisch"
-       ]
+       ],
+       "w": "The answer is nachtisch. Mit means included with the dish."
       },
       {
        "q": "Hauptgericht is...",
@@ -828,7 +882,8 @@ window.VEXA.de = {
         "Sehr geehrte Damen und Herren,",
         "Hallo du"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Sehr geehrte Damen und Herren,. Three lines are enough: greeting, reason, closing."
       },
       {
        "q": "A short email needs...",
@@ -837,19 +892,22 @@ window.VEXA.de = {
         "five paragraphs",
         "no greeting"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is one clear reason. Hallo Sara, ich brauche die Datei heute. Danke, Ahmed."
       },
       {
        "q": "Type the German word for thanks.",
        "ans": [
         "danke"
-       ]
+       ],
+       "w": "The answer is danke. One idea per line."
       },
       {
        "q": "Type the German word for tomorrow.",
        "ans": [
         "morgen"
-       ]
+       ],
+       "w": "The answer is morgen. Three lines are enough: greeting, reason, closing."
       }
      ]
     },
@@ -895,7 +953,8 @@ window.VEXA.de = {
        "q": "Type the German word for please.",
        "ans": [
         "bitte"
-       ]
+       ],
+       "w": "The answer is bitte. Bitte ruf mich zurück."
       },
       {
        "q": "A good note has...",
@@ -951,7 +1010,8 @@ window.VEXA.de = {
        "q": "Type the German word for then.",
        "ans": [
         "dann"
-       ]
+       ],
+       "w": "The answer is dann. zuerst first, dann then, danach after that."
       },
       {
        "q": "Perfekt uses haben or sein plus...",
@@ -992,7 +1052,8 @@ window.VEXA.de = {
         "Ich hatte",
         "Ich haben"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Ich habe. Speakers shorten words. What you hear is shorter than what is written."
       },
       {
        "q": "In fast speech, endings often...",
@@ -1001,13 +1062,15 @@ window.VEXA.de = {
         "double",
         "move"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is disappear. Ich habe becomes ich hab."
       },
       {
        "q": "Type the full form of ich hab.",
        "ans": [
         "ich habe"
-       ]
+       ],
+       "w": "The answer is ich habe. Eine becomes ne in casual speech."
       },
       {
        "q": "hab is short for...",
@@ -1016,7 +1079,8 @@ window.VEXA.de = {
         "hatte",
         "haben"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is habe. Speakers shorten words. What you hear is shorter than what is written."
       }
      ]
     },
@@ -1062,7 +1126,8 @@ window.VEXA.de = {
        "q": "Type the German word for number.",
        "ans": [
         "nummer"
-       ]
+       ],
+       "w": "The answer is nummer. Doppelt vier means 44."
       },
       {
        "q": "When spelling a name, speakers say...",
@@ -1118,7 +1183,8 @@ window.VEXA.de = {
        "q": "Type the German word for rain.",
        "ans": [
         "regen"
-       ]
+       ],
+       "w": "The answer is regen. Wenn es regnet, bleiben wir zu Hause."
       },
       {
        "q": "Nachmittag means...",
@@ -1159,7 +1225,8 @@ window.VEXA.de = {
         "Wo ist das?",
         "Was ist das?"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Wie viel kostet das?. A short script for any shop."
       },
       {
        "q": "Ich nehme das means...",
@@ -1168,14 +1235,16 @@ window.VEXA.de = {
         "I will leave it",
         "I will return it"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is I will take it. Wie viel kostet das? Was kostet das?"
       },
       {
        "q": "Type the German word for size.",
        "ans": [
         "größe",
         "grosse"
-       ]
+       ],
+       "w": "The answer is größe. Ich nehme das. Haben Sie das in größer?"
       },
       {
        "q": "Was kostet das? asks...",
@@ -1184,7 +1253,8 @@ window.VEXA.de = {
         "the size",
         "the colour"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the price. A short script for any shop."
       }
      ]
     },
@@ -1230,7 +1300,8 @@ window.VEXA.de = {
        "q": "Type the German word for station.",
        "ans": [
         "bahnhof"
-       ]
+       ],
+       "w": "The answer is bahnhof. Geradeaus, links, rechts."
       },
       {
        "q": "Entschuldigung is used to...",
@@ -1286,7 +1357,8 @@ window.VEXA.de = {
        "q": "Type the German word for yesterday.",
        "ans": [
         "gestern"
-       ]
+       ],
+       "w": "The answer is gestern. Ich habe einen Film gesehen."
       },
       {
        "q": "Movement verbs take...",
@@ -1327,7 +1399,8 @@ window.VEXA.de = {
         "habe",
         "hat"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is habe. German uses haben or sein plus the past participle for the spoken past."
       },
       {
        "q": "Movement verbs take...",
@@ -1336,19 +1409,22 @@ window.VEXA.de = {
         "haben",
         "werden"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is sein. Ich habe gearbeitet. Ich bin gefahren."
       },
       {
        "q": "Type the past participle of machen.",
        "ans": [
         "gemacht"
-       ]
+       ],
+       "w": "The answer is gemacht. Movement and change of state take sein."
       },
       {
        "q": "Type the past participle of lernen.",
        "ans": [
         "gelernt"
-       ]
+       ],
+       "w": "The answer is gelernt. German uses haben or sein plus the past participle for the spoken past."
       }
      ]
     },
@@ -1394,7 +1470,8 @@ window.VEXA.de = {
        "q": "Type the comparative of gut.",
        "ans": [
         "besser"
-       ]
+       ],
+       "w": "The answer is besser. Use als after the comparison."
       },
       {
        "q": "teuer becomes...",
@@ -1450,7 +1527,8 @@ window.VEXA.de = {
        "q": "Type the German word for July.",
        "ans": [
         "juli"
-       ]
+       ],
+       "w": "The answer is juli. The verb goes to the end."
       },
       {
        "q": "Wir werden reisen means...",
@@ -1490,7 +1568,8 @@ window.VEXA.de = {
         "holiday",
         "salary"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is meeting. Words you meet in an office or classroom."
       },
       {
        "q": "Kollege is...",
@@ -1499,14 +1578,16 @@ window.VEXA.de = {
         "a boss",
         "a client"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is a boss. Arbeit, Besprechung, Gehalt, Kollege, Bewerbung, Vorstellungsgespräch, Prüfung, Hausaufgabe."
       },
       {
        "q": "Type the German word for exam.",
        "ans": [
         "prüfung",
         "prufung"
-       ]
+       ],
+       "w": "The answer is prüfung. Words you meet in an office or classroom."
       },
       {
        "q": "Prüfung means...",
@@ -1515,7 +1596,8 @@ window.VEXA.de = {
         "holiday",
         "salary"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is exam. Arbeit, Besprechung, Gehalt, Kollege, Bewerbung, Vorstellungsgespräch, Prüfung, Hausaufgabe."
       }
      ]
     },
@@ -1561,7 +1643,8 @@ window.VEXA.de = {
        "q": "Type the German word for passport.",
        "ans": [
         "pass"
-       ]
+       ],
+       "w": "The answer is pass. Abfahrt, Ankunft, Gleis, Buchung."
       },
       {
        "q": "Buchung means...",
@@ -1617,7 +1700,8 @@ window.VEXA.de = {
        "q": "Type the German word for soup.",
        "ans": [
         "suppe"
-       ]
+       ],
+       "w": "The answer is suppe. süß sweet, salzig salty, scharf spicy."
       },
       {
        "q": "zu salzig means...",
@@ -1660,7 +1744,8 @@ window.VEXA.de = {
         "looking for specific facts",
         "reading aloud"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is looking for specific facts. At B1 you read to find specific facts inside longer text."
       },
       {
        "q": "Obwohl introduces...",
@@ -1669,19 +1754,22 @@ window.VEXA.de = {
         "a contrast",
         "an example"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is a contrast. Scan for numbers and names first."
       },
       {
        "q": "Type the German word for because.",
        "ans": [
         "weil"
-       ]
+       ],
+       "w": "The answer is weil. Then read the sentence around them."
       },
       {
        "q": "Type the German word for train.",
        "ans": [
         "zug"
-       ]
+       ],
+       "w": "The answer is zug. At B1 you read to find specific facts inside longer text."
       }
      ]
     },
@@ -1727,7 +1815,8 @@ window.VEXA.de = {
        "q": "Type the German word for adult (plural).",
        "ans": [
         "erwachsene"
-       ]
+       ],
+       "w": "The answer is erwachsene. Move fast until the shape matches, then read the sentence."
       },
       {
        "q": "Gezielt lesen means reading...",
@@ -1768,7 +1857,8 @@ window.VEXA.de = {
         "Deshalb",
         "Obwohl"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Deshalb. A paragraph needs a topic sentence and support."
       },
       {
        "q": "A topic sentence...",
@@ -1777,14 +1867,16 @@ window.VEXA.de = {
         "ends the text",
         "gives an example"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is states the paragraph idea. Erstens, zweitens, schließlich order your points."
       },
       {
        "q": "Type the German word for however.",
        "ans": [
         "trotzdem",
         "jedoch"
-       ]
+       ],
+       "w": "The answer is trotzdem. Trotzdem and deshalb connect contrast and result."
       },
       {
        "q": "Deshalb shows...",
@@ -1793,7 +1885,8 @@ window.VEXA.de = {
         "a contrast",
         "an example"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a result. A paragraph needs a topic sentence and support."
       }
      ]
     },
@@ -1839,7 +1932,8 @@ window.VEXA.de = {
        "q": "Type the German word for because.",
        "ans": [
         "weil"
-       ]
+       ],
+       "w": "The answer is weil. Use weil and deshalb rather than only und."
       },
       {
        "q": "In a weil clause the verb goes...",
@@ -1880,7 +1974,8 @@ window.VEXA.de = {
         "ask for repetition",
         "agree"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is ask for repetition. Two speakers interrupt. Track the topic, not every word."
       },
       {
        "q": "The answer usually follows...",
@@ -1889,19 +1984,22 @@ window.VEXA.de = {
         "the goodbye",
         "the name"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the question. Listen for the question, the answer follows."
       },
       {
        "q": "Type the German phrase for please.",
        "ans": [
         "bitte"
-       ]
+       ],
+       "w": "The answer is bitte. Können Sie das wiederholen? asks for repetition."
       },
       {
        "q": "Type the German word for please.",
        "ans": [
         "bitte"
-       ]
+       ],
+       "w": "The answer is bitte. Two speakers interrupt. Track the topic, not every word."
       }
      ]
     },
@@ -1947,7 +2045,8 @@ window.VEXA.de = {
        "q": "Type the German word for three hundred.",
        "ans": [
         "dreihundert"
-       ]
+       ],
+       "w": "The answer is dreihundert. Catch the magnitude before the exact digit."
       },
       {
        "q": "Which is bigger?",
@@ -1988,7 +2087,8 @@ window.VEXA.de = {
         "Am Dienstag",
         "Um neun"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Meiner Meinung nach. Signpost your opinion so the listener can follow."
       },
       {
        "q": "Polite disagreement starts with...",
@@ -1997,13 +2097,15 @@ window.VEXA.de = {
         "Ich verstehe dich, aber",
         "Nein"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Ich verstehe dich, aber. Meiner Meinung nach. Ich würde sagen."
       },
       {
        "q": "Type the German word for opinion.",
        "ans": [
         "meinung"
-       ]
+       ],
+       "w": "The answer is meinung. Support it with one reason."
       },
       {
        "q": "Meiner Meinung nach means...",
@@ -2012,7 +2114,8 @@ window.VEXA.de = {
         "in my house",
         "by my hand"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is in my opinion. Signpost your opinion so the listener can follow."
       }
      ]
     },
@@ -2058,7 +2161,8 @@ window.VEXA.de = {
        "q": "Type the German word for order (purchase).",
        "ans": [
         "bestellung"
-       ]
+       ],
+       "w": "The answer is bestellung. Ich brauche sie bis Mittag."
       },
       {
        "q": "vor Mittag means...",
@@ -2099,7 +2203,8 @@ window.VEXA.de = {
         "second",
         "last"
        ],
-       "a": 2
+       "a": 2,
+       "w": "The answer is last. In a subordinate clause the verb moves to the end."
       },
       {
        "q": "Ich glaube, ___ er recht hat.",
@@ -2108,13 +2213,15 @@ window.VEXA.de = {
         "dass",
         "aber"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is dass. Ich bleibe zu Hause, weil ich krank bin."
       },
       {
        "q": "Type the German word for that (conjunction).",
        "ans": [
         "dass"
-       ]
+       ],
+       "w": "The answer is dass. Ich glaube, dass er recht hat."
       },
       {
        "q": "In a dass clause the verb goes...",
@@ -2123,7 +2230,8 @@ window.VEXA.de = {
         "second",
         "last"
        ],
-       "a": 2
+       "a": 2,
+       "w": "The answer is last. In a subordinate clause the verb moves to the end."
       }
      ]
     },
@@ -2169,7 +2277,8 @@ window.VEXA.de = {
        "q": "Type the German word for that (conjunction).",
        "ans": [
         "dass"
-       ]
+       ],
+       "w": "The answer is dass. Obwohl es regnete, gingen wir spazieren."
       },
       {
        "q": "Which word order is correct in a subordinate clause?",
@@ -2209,7 +2318,8 @@ window.VEXA.de = {
         "drawback",
         "decision"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is drawback. Words that make an argument precise."
       },
       {
        "q": "Beweis means...",
@@ -2218,19 +2328,22 @@ window.VEXA.de = {
         "opinion",
         "excuse"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is proof. zustimmen, widersprechen, Vorteil, Nachteil, Beweis, Grund, jedoch, deshalb."
       },
       {
        "q": "Type the German word for advantage.",
        "ans": [
         "vorteil"
-       ]
+       ],
+       "w": "The answer is vorteil. Words that make an argument precise."
       },
       {
        "q": "Type the German word for reason.",
        "ans": [
         "grund"
-       ]
+       ],
+       "w": "The answer is grund. zustimmen, widersprechen, Vorteil, Nachteil, Beweis, Grund, jedoch, deshalb."
       }
      ]
     },
@@ -2276,7 +2389,8 @@ window.VEXA.de = {
        "q": "Type the German word for fall (verb).",
        "ans": [
         "fallen"
-       ]
+       ],
+       "w": "The answer is fallen. stabil bleiben, den Höhepunkt erreichen."
       },
       {
        "q": "gestiegen means...",
@@ -2319,7 +2433,8 @@ window.VEXA.de = {
         "a summary",
         "a title"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is an argument. Separate the claim from the support and spot the weak step."
       },
       {
        "q": "weil introduces...",
@@ -2328,19 +2443,22 @@ window.VEXA.de = {
         "a contrast",
         "a time"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a reason. Find the claim, then the reasons."
       },
       {
        "q": "Type the German word for conclusion.",
        "ans": [
         "schlussfolgerung"
-       ]
+       ],
+       "w": "The answer is schlussfolgerung. Ask what evidence would change the writer's mind."
       },
       {
        "q": "Type the German word for data.",
        "ans": [
         "daten"
-       ]
+       ],
+       "w": "The answer is daten. Separate the claim from the support and spot the weak step."
       }
      ]
     },
@@ -2386,7 +2504,8 @@ window.VEXA.de = {
        "q": "Type the German word for evidence.",
        "ans": [
         "beweis"
-       ]
+       ],
+       "w": "The answer is beweis. Beware of alle wissen and es ist offensichtlich."
       },
       {
        "q": "Weak arguments often...",
@@ -2427,7 +2546,8 @@ window.VEXA.de = {
         "refusing to answer",
         "repeating"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is admitting a valid point. Strong writing gives the other side and answers it."
       },
       {
        "q": "Which word answers a concession?",
@@ -2436,20 +2556,23 @@ window.VEXA.de = {
         "weil",
         "erstens"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is jedoch. Concede with obwohl, answer with jedoch."
       },
       {
        "q": "Type the German word for although.",
        "ans": [
         "obwohl"
-       ]
+       ],
+       "w": "The answer is obwohl. Keep one claim per paragraph."
       },
       {
        "q": "Type the German word for however.",
        "ans": [
         "jedoch",
         "trotzdem"
-       ]
+       ],
+       "w": "The answer is jedoch. Strong writing gives the other side and answers it."
       }
      ]
     },
@@ -2495,7 +2618,8 @@ window.VEXA.de = {
        "q": "Type the German word for summary.",
        "ans": [
         "zusammenfassung"
-       ]
+       ],
+       "w": "The answer is zusammenfassung. Reporting verbs: argumentiert, zeigt, behauptet, deutet an."
       },
       {
        "q": "Which belongs in a summary?",
@@ -2536,7 +2660,8 @@ window.VEXA.de = {
         "mild doubt",
         "anger"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is mild doubt. Tone carries meaning: a flat ganz gut can mean it is not good."
       },
       {
        "q": "A hedge is used to...",
@@ -2545,13 +2670,15 @@ window.VEXA.de = {
         "shout",
         "repeat"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is soften a claim. Hedges: vielleicht, sozusagen, ich glaube."
       },
       {
        "q": "Type the German word for maybe.",
        "ans": [
         "vielleicht"
-       ]
+       ],
+       "w": "The answer is vielleicht. Listen for hesitation before the real opinion."
       },
       {
        "q": "ganz gut can mean...",
@@ -2560,7 +2687,8 @@ window.VEXA.de = {
         "excellent",
         "certain"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is not good at all. Tone carries meaning: a flat ganz gut can mean it is not good."
       }
      ]
     },
@@ -2606,7 +2734,8 @@ window.VEXA.de = {
        "q": "Type the German word for maybe.",
        "ans": [
         "vielleicht"
-       ]
+       ],
+       "w": "The answer is vielleicht. Hesitation before an opinion often signals doubt."
       },
       {
        "q": "ganz gut can mean...",
@@ -2647,7 +2776,8 @@ window.VEXA.de = {
         "Könnten Sie es schicken?",
         "Du musst es schicken."
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is Könnten Sie es schicken?. Soften the request so it can be refused without friction."
       },
       {
        "q": "Offering an alternative makes a request...",
@@ -2656,14 +2786,16 @@ window.VEXA.de = {
         "rude",
         "longer only"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is easier to accept. Könnten Sie.? Ich würde gern."
       },
       {
        "q": "Type the polite opener: ___ Sie mir helfen?",
        "ans": [
         "könnten",
         "konnten"
-       ]
+       ],
+       "w": "The answer is könnten. Give a reason and offer an alternative."
       },
       {
        "q": "Könnten Sie...? is...",
@@ -2672,7 +2804,8 @@ window.VEXA.de = {
         "rude",
         "a command"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is polite. Soften the request so it can be refused without friction."
       }
      ]
     },
@@ -2718,7 +2851,8 @@ window.VEXA.de = {
        "q": "Type the German word for Thursday.",
        "ans": [
         "donnerstag"
-       ]
+       ],
+       "w": "The answer is donnerstag. Give a reason and offer an alternative."
       },
       {
        "q": "Wenn das nicht geht means...",
@@ -2759,7 +2893,8 @@ window.VEXA.de = {
         "wäre",
         "war"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is wäre. The Konjunktiv II expresses wishes and imagined situations."
       },
       {
        "q": "würde is used with...",
@@ -2768,21 +2903,24 @@ window.VEXA.de = {
         "a noun",
         "a preposition"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is an infinitive. Wenn ich Zeit hätte, würde ich Deutsch lernen."
       },
       {
        "q": "Type the Konjunktiv II of haben (ich).",
        "ans": [
         "hätte",
         "hatte"
-       ]
+       ],
+       "w": "The answer is hätte. würde plus infinitive is the common form."
       },
       {
        "q": "Type the Konjunktiv II of sein (ich).",
        "ans": [
         "wäre",
         "ware"
-       ]
+       ],
+       "w": "The answer is wäre. The Konjunktiv II expresses wishes and imagined situations."
       }
      ]
     },
@@ -2829,7 +2967,8 @@ window.VEXA.de = {
        "ans": [
         "hätte",
         "hatte"
-       ]
+       ],
+       "w": "The answer is hätte. würde plus infinitive is the common form."
       },
       {
        "q": "Konjunktiv II expresses...",
@@ -2869,7 +3008,8 @@ window.VEXA.de = {
         "meeting",
         "salary"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is invoice. Precise words for professional situations."
       },
       {
        "q": "Umsatz means...",
@@ -2878,13 +3018,15 @@ window.VEXA.de = {
         "expense",
         "tax only"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is revenue. verhandeln, Budget, Umsatz, Ausgabe, Frist, Kunde, Rechnung, Prognose."
       },
       {
        "q": "Type the German word for budget.",
        "ans": [
         "budget"
-       ]
+       ],
+       "w": "The answer is budget. Precise words for professional situations."
       },
       {
        "q": "Frist means...",
@@ -2893,7 +3035,8 @@ window.VEXA.de = {
         "salary",
         "meeting"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is deadline. verhandeln, Budget, Umsatz, Ausgabe, Frist, Kunde, Rechnung, Prognose."
       }
      ]
     },
@@ -2939,7 +3082,8 @@ window.VEXA.de = {
        "q": "Type the German word for deadline.",
        "ans": [
         "frist"
-       ]
+       ],
+       "w": "The answer is frist. Gewinn is profit, Umsatz is revenue."
       },
       {
        "q": "fällig means...",
@@ -2982,7 +3126,8 @@ window.VEXA.de = {
         "it is unproven",
         "it failed"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is it is unproven. Advanced reading means noticing what the writer does not say."
       },
       {
        "q": "Kaum jemand würde bestreiten is...",
@@ -2991,19 +3136,22 @@ window.VEXA.de = {
         "a statistic",
         "a quotation"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a rhetorical claim. Track stance through hedges like angeblich reportedly."
       },
       {
        "q": "Type the German word for stance.",
        "ans": [
         "haltung"
-       ]
+       ],
+       "w": "The answer is haltung. Separate reported claims from the writer's view."
       },
       {
        "q": "Type the German word for allegedly.",
        "ans": [
         "angeblich"
-       ]
+       ],
+       "w": "The answer is angeblich. Advanced reading means noticing what the writer does not say."
       }
      ]
     },
@@ -3049,7 +3197,8 @@ window.VEXA.de = {
        "q": "Type the German word for nevertheless.",
        "ans": [
         "dennoch"
-       ]
+       ],
+       "w": "The answer is dennoch. Watch for concession: zwar. aber, allerdings, dennoch."
       },
       {
        "q": "Man kann es so sehen is...",
@@ -3090,7 +3239,8 @@ window.VEXA.de = {
         "kontaktieren Sie uns",
         "sag Bescheid"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is kontaktieren Sie uns. The same idea has a formal and an informal version. Choose deliberately."
       },
       {
        "q": "Cutting empty phrases makes writing...",
@@ -3099,14 +3249,16 @@ window.VEXA.de = {
         "ruder",
         "less accurate"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is clearer. Informal: melde dich. Formal: bitte kontaktieren Sie uns."
       },
       {
        "q": "Type the German word for request.",
        "ans": [
         "anfrage",
         "bitte"
-       ]
+       ],
+       "w": "The answer is anfrage. Cut empty phrases: um zu becomes zu."
       },
       {
        "q": "Wir bedauern is...",
@@ -3115,7 +3267,8 @@ window.VEXA.de = {
         "informal",
         "slang"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is formal. The same idea has a formal and an informal version. Choose deliberately."
       }
      ]
     },
@@ -3161,7 +3314,8 @@ window.VEXA.de = {
        "q": "Type the German word for regarding.",
        "ans": [
         "bezüglich"
-       ]
+       ],
+       "w": "The answer is bezüglich. Informal: Hi, kurz gesagt, wegen."
       },
       {
        "q": "Shorter sentences usually read as...",
@@ -3202,7 +3356,8 @@ window.VEXA.de = {
         "a new topic",
         "the end"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a qualification. Lectures are structured by signposts. Catch them and the argument reconstructs itself."
       },
       {
        "q": "Zusammenfassend introduces...",
@@ -3211,14 +3366,16 @@ window.VEXA.de = {
         "a conclusion",
         "a question"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is a conclusion. Signposts: zunächst, davon abgesehen, zusammenfassend."
       },
       {
        "q": "Type the German word for firstly.",
        "ans": [
         "zunächst",
         "zuerst"
-       ]
+       ],
+       "w": "The answer is zunächst. Speakers slow down before the key point."
       },
       {
        "q": "Zusammenfassend signals...",
@@ -3227,7 +3384,8 @@ window.VEXA.de = {
         "an example",
         "a question"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the conclusion. Lectures are structured by signposts. Catch them and the argument reconstructs itself."
       }
      ]
     },
@@ -3273,7 +3431,8 @@ window.VEXA.de = {
        "q": "Type the German word for problem.",
        "ans": [
         "problem"
-       ]
+       ],
+       "w": "The answer is problem. Note names and numbers on the second pass."
       },
       {
        "q": "When you lose the thread you should...",
@@ -3314,7 +3473,8 @@ window.VEXA.de = {
         "Wie auch immer",
         "Ja"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is Damit komme ich zu meinem zweiten Punkt. A short talk needs three moves: signpost, develop, close."
       },
       {
        "q": "Pausing after a claim...",
@@ -3323,19 +3483,22 @@ window.VEXA.de = {
         "wastes time",
         "confuses"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is lets it land. Tell them what you will say, say it, say what you said."
       },
       {
        "q": "Type the German word for structure.",
        "ans": [
         "struktur"
-       ]
+       ],
+       "w": "The answer is struktur. Pause after each key claim."
       },
       {
        "q": "Type the German word for point (of an argument).",
        "ans": [
         "punkt"
-       ]
+       ],
+       "w": "The answer is punkt. A short talk needs three moves: signpost, develop, close."
       }
      ]
     },
@@ -3381,7 +3544,8 @@ window.VEXA.de = {
        "q": "Type the German word for reason.",
        "ans": [
         "grund"
-       ]
+       ],
+       "w": "The answer is grund. Da stimme ich zu, aber."
       },
       {
        "q": "Disagreeing with a reason is...",
@@ -3422,7 +3586,8 @@ window.VEXA.de = {
         "active",
         "imperative"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is passive. The passive hides the doer and shifts focus to the action."
       },
       {
        "q": "Passive uses werden plus...",
@@ -3431,19 +3596,22 @@ window.VEXA.de = {
         "the infinitive",
         "a noun"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the past participle. Man hat den Flug gestrichen becomes Der Flug wurde gestrichen."
       },
       {
        "q": "Type the past participle of schreiben.",
        "ans": [
         "geschrieben"
-       ]
+       ],
+       "w": "The answer is geschrieben. Passive uses werden plus the past participle."
       },
       {
        "q": "Type the past participle of lesen.",
        "ans": [
         "gelesen"
-       ]
+       ],
+       "w": "The answer is gelesen. The passive hides the doer and shifts focus to the action."
       }
      ]
     },
@@ -3489,7 +3657,8 @@ window.VEXA.de = {
        "q": "Type the German word for decision.",
        "ans": [
         "entscheidung"
-       ]
+       ],
+       "w": "The answer is entscheidung. Die Durchführung erfolgt nächste Woche."
       },
       {
        "q": "Nominalstil makes a text...",
@@ -3529,7 +3698,8 @@ window.VEXA.de = {
         "certainly",
         "rarely"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is as claimed. Words that let you be exact about degree and certainty."
       },
       {
        "q": "umgekehrt introduces...",
@@ -3538,14 +3708,16 @@ window.VEXA.de = {
         "an example",
         "a cause"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is the opposite case. angeblich, scheinbar, geringfügig, erheblich, zwangsläufig, umgekehrt."
       },
       {
        "q": "Type the German word for slightly.",
        "ans": [
         "geringfügig",
         "geringfugig"
-       ]
+       ],
+       "w": "The answer is geringfügig. Words that let you be exact about degree and certainty."
       },
       {
        "q": "geringfügig means...",
@@ -3554,7 +3726,8 @@ window.VEXA.de = {
         "greatly",
         "never"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is slightly. angeblich, scheinbar, geringfügig, erheblich, zwangsläufig, umgekehrt."
       }
      ]
     },
@@ -3600,7 +3773,8 @@ window.VEXA.de = {
        "q": "Type the German word for contradiction.",
        "ans": [
         "widerspruch"
-       ]
+       ],
+       "w": "The answer is widerspruch. These nouns pair with von and zwischen."
       },
       {
        "q": "Auswirkung means...",
@@ -3643,7 +3817,8 @@ window.VEXA.de = {
         "literal",
         "formal"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is ironic. At C2 meaning can invert. Irony says the opposite of what it means."
       },
       {
        "q": "An allusion relies on...",
@@ -3652,19 +3827,22 @@ window.VEXA.de = {
         "grammar",
         "numbers"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is shared knowledge. Look for mismatch between words and facts."
       },
       {
        "q": "Type the German word for irony.",
        "ans": [
         "ironie"
-       ]
+       ],
+       "w": "The answer is ironie. Allusion expects shared cultural knowledge."
       },
       {
        "q": "Type the German word for irony.",
        "ans": [
         "ironie"
-       ]
+       ],
+       "w": "The answer is ironie. At C2 meaning can invert. Irony says the opposite of what it means."
       }
      ]
     },
@@ -3710,7 +3888,8 @@ window.VEXA.de = {
        "q": "Type the German word for irony.",
        "ans": [
         "ironie"
-       ]
+       ],
+       "w": "The answer is ironie. Exaggeration plus a flat tone is a common marker."
       },
       {
        "q": "Missing irony usually means...",
@@ -3751,7 +3930,8 @@ window.VEXA.de = {
         "Entscheidung",
         "entscheidend"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is entscheiden. Mature writing removes every word that does no work."
       },
       {
        "q": "Economy in writing means...",
@@ -3760,13 +3940,15 @@ window.VEXA.de = {
         "longer sentences",
         "more adjectives"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is fewer unnecessary words. Replace eine Entscheidung treffen with entscheiden."
       },
       {
        "q": "Type the verb form of the noun Analyse.",
        "ans": [
         "analysieren"
-       ]
+       ],
+       "w": "The answer is analysieren. One idea, one sentence."
       },
       {
        "q": "eine Entscheidung treffen is shorter as...",
@@ -3775,7 +3957,8 @@ window.VEXA.de = {
         "Entscheidung",
         "entscheidend"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is entscheiden. Mature writing removes every word that does no work."
       }
      ]
     },
@@ -3822,7 +4005,8 @@ window.VEXA.de = {
        "ans": [
         "präzise",
         "praezise"
-       ]
+       ],
+       "w": "The answer is präzise. Cut doppelte Verneinungen and filler adverbs."
       },
       {
        "q": "The best revision usually...",
@@ -3878,7 +4062,8 @@ window.VEXA.de = {
        "q": "Type the German word for objection.",
        "ans": [
         "einwand"
-       ]
+       ],
+       "w": "The answer is einwand. Name the limits of your own claim."
       },
       {
        "q": "Naming your own limits...",
@@ -3919,7 +4104,8 @@ window.VEXA.de = {
         "everyone did",
         "nobody did"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is most did not. Speakers imply what they do not state."
       },
       {
        "q": "Implicature is meaning that is...",
@@ -3928,19 +4114,22 @@ window.VEXA.de = {
         "written",
         "loud"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is implied, not stated. Einige haben es gemocht implies most did not."
       },
       {
        "q": "Type the German word for implication.",
        "ans": [
         "implikation"
-       ]
+       ],
+       "w": "The answer is implikation. Warum sagst du mir das jetzt implies suspicion."
       },
       {
        "q": "Type the German word for implication.",
        "ans": [
         "implikation"
-       ]
+       ],
+       "w": "The answer is implikation. Speakers imply what they do not state."
       }
      ]
     },
@@ -3986,7 +4175,8 @@ window.VEXA.de = {
        "q": "Type the German word for understatement.",
        "ans": [
         "untertreibung"
-       ]
+       ],
+       "w": "The answer is untertreibung. Understatement: nicht schlecht can mean very good."
       },
       {
        "q": "An implicature is...",
@@ -4027,7 +4217,8 @@ window.VEXA.de = {
         "weakens you",
         "is rude"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is defuses it. Concede early, reframe the question, close with a concrete ask."
       },
       {
        "q": "A persuasive close ends with...",
@@ -4036,14 +4227,16 @@ window.VEXA.de = {
         "a joke",
         "an apology"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a specific ask. Name the strongest objection before your audience does."
       },
       {
        "q": "Type the German word for request (noun).",
        "ans": [
         "bitte",
         "anfrage"
-       ]
+       ],
+       "w": "The answer is bitte. End with one specific action."
       },
       {
        "q": "A clear close ends with...",
@@ -4052,7 +4245,8 @@ window.VEXA.de = {
         "an apology",
         "a joke"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is one specific ask. Concede early, reframe the question, close with a concrete ask."
       }
      ]
     },
@@ -4098,7 +4292,8 @@ window.VEXA.de = {
        "q": "Type the German word for schedule.",
        "ans": [
         "zeitplan"
-       ]
+       ],
+       "w": "The answer is zeitplan. Signal flexibility only where you have it."
       },
       {
        "q": "Signalling flexibility you do not have...",
@@ -4139,7 +4334,8 @@ window.VEXA.de = {
         "hat",
         "bin"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is habe. Fronting a negative adverbial inverts the verb and subject."
       },
       {
        "q": "Inversion usually follows...",
@@ -4148,19 +4344,22 @@ window.VEXA.de = {
         "a question",
         "a noun"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is a fronted negative adverbial. Nie habe ich so etwas gesehen."
       },
       {
        "q": "Type the German word for seldom.",
        "ans": [
         "selten"
-       ]
+       ],
+       "w": "The answer is selten. Selten verpasst er eine Frist."
       },
       {
        "q": "Type the German word for never.",
        "ans": [
         "nie"
-       ]
+       ],
+       "w": "The answer is nie. Fronting a negative adverbial inverts the verb and subject."
       }
      ]
     },
@@ -4206,7 +4405,8 @@ window.VEXA.de = {
        "q": "Type the German word for reform.",
        "ans": [
         "reform"
-       ]
+       ],
+       "w": "The answer is reform. Keep the participle attached to its noun."
       },
       {
        "q": "A participle must agree with...",
@@ -4247,7 +4447,8 @@ window.VEXA.de = {
         "eine Entscheidung treffen",
         "eine Entscheidung nehmen"
        ],
-       "a": 1
+       "a": 1,
+       "w": "The answer is eine Entscheidung treffen. Natural German uses fixed pairs. Change one word and it sounds wrong."
       },
       {
        "q": "You ___ ein Risiko.",
@@ -4256,14 +4457,16 @@ window.VEXA.de = {
         "machen",
         "nehmen"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is eingehen. eine Entscheidung treffen, ein Risiko eingehen, Kritik üben, eine Frist einhalten."
       },
       {
        "q": "Type the verb that goes with Kritik.",
        "ans": [
         "üben",
         "uben"
-       ]
+       ],
+       "w": "The answer is üben. ins Fettnäpfchen treten = to put your foot in it."
       },
       {
        "q": "You ___ ein Risiko.",
@@ -4272,7 +4475,8 @@ window.VEXA.de = {
         "machen",
         "nehmen"
        ],
-       "a": 0
+       "a": 0,
+       "w": "The answer is eingehen. Natural German uses fixed pairs. Change one word and it sounds wrong."
       }
      ]
     },
@@ -4318,7 +4522,8 @@ window.VEXA.de = {
        "q": "Type the German word for conclusion.",
        "ans": [
         "schlussfolgerung"
-       ]
+       ],
+       "w": "The answer is schlussfolgerung. These is a claim; Beleg is support."
       },
       {
        "q": "zwingend means...",
