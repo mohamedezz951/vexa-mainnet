@@ -267,7 +267,7 @@
     var attempt = function () {
       var v = pickVoice(tag);
       if (!v) {
-        sayNotice(btn, 'No ' + name + ' voice on this device. Read the sentence instead:', text);
+        sayNotice(btn, 'No ' + name + ' voice on this device. Read the sentence instead.', text);
         return;
       }
       try {
@@ -279,11 +279,11 @@
         u.onerror = function (ev) {
           var why = (ev && ev.error) ? ev.error : 'failed';
           if (why === 'interrupted' || why === 'canceled') return;
-          sayNotice(btn, 'Speech ' + why + ' on this device. Read the sentence instead:', text);
+          sayNotice(btn, 'Speech ' + why + ' on this device. Read the sentence instead.', text);
         };
         synth.speak(u);
       } catch (e) {
-        sayNotice(btn, 'Speech failed on this device. Read the sentence instead:', text);
+        sayNotice(btn, 'Speech failed on this device. Read the sentence instead.', text);
       }
     };
     if (VOICES.length) { attempt(); return; }
