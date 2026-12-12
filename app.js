@@ -29,13 +29,65 @@
           s.p = s.p || {}; s.recent = s.recent || []; s.days = s.days || []; s.mistakes = s.mistakes || [];
           s.xp = s.xp || 0; s.badges = s.badges || {};
           s.myLang = s.myLang || 'en';
+          s.byUser = s.byUser || {}; s.piUser = s.piUser || null;
+          if (!s.activeKey) s.activeKey = s.piUser ? 'pi:' + s.piUser.uid : 'local:' + (s.name || '');
           return s;
         }
       }
     } catch (e) {}
-    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {}, myLang: 'en' };
+    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {}, myLang: 'en', byUser: {}, piUser: null, activeKey: 'local:' };
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  /* ---------- identity: Pi user when signed in, local name otherwise ---------- */
+  function snapshotProgress() {
+    return { p: store.p || {}, recent: store.recent || [], days: store.days || [],
+             mistakes: store.mistakes || [], xp: store.xp || 0, badges: store.badges || {} };
+  }
+  function restoreProgress(s) {
+    s = s || {};
+    store.p = s.p || {}; store.recent = s.recent || []; store.days = s.days || [];
+    store.mistakes = s.mistakes || []; store.xp = s.xp || 0; store.badges = s.badges || {};
+  }
+  function identityKey() {
+    return (store.piUser && store.piUser.uid) ? 'pi:' + store.piUser.uid : 'local:' + (store.name || '');
+  }
+  function switchIdentity() {
+    var key = identityKey();
+    if (key === store.activeKey) return;
+    store.byUser = store.byUser || {};
+    store.byUser[store.activeKey] = snapshotProgress();
+    restoreProgress(store.byUser[key] || null);
+    store.activeKey = key;
+  }
+  function signedInName() {
+    return (store.piUser && (store.piUser.username || store.piUser.uid)) || store.name || '';
+  }
+  function piVerify(accessToken) {
+    return fetch('/api/pi/me', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ accessToken: accessToken })
+    }).then(function (r) { return r.json().catch(function () { return {}; }); });
+  }
+  function initPi() {
+    if (!window.Pi || typeof window.Pi.authenticate !== 'function') return;
+    try {
+      if (typeof window.Pi.init === 'function') {
+        try { window.Pi.init({ version: '2.0', sandbox: false }); } catch (e) {}
+      }
+      window.Pi.authenticate(['username'], function () {}).then(function (auth) {
+        if (!auth || !auth.accessToken) return;
+        return piVerify(auth.accessToken).then(function (d) {
+          if (!d || !d.uid) return;
+          store.piUser = { uid: String(d.uid), username: d.username || '' };
+          switchIdentity();
+          save();
+          route();
+        });
+      }).catch(function () {});
+    } catch (e) {}
+  }
 
   function data(lang) { return (window.VEXA && window.VEXA[lang]) || null; }
   /* meaning(): the line under an example in the learner's own language, English if the pack has none */
@@ -663,7 +715,7 @@
 
     view.innerHTML = html;
     view.setAttribute('data-lang', parts[1] || 'en');
-    who.textContent = store.name || '';
+    who.textContent = signedInName();
     var xpEl = document.getElementById('xp');
     if (xpEl) xpEl.textContent = (store.xp || 0) + ' XP';
     var s = streak();
@@ -701,12 +753,13 @@
   var gate = document.getElementById('gate');
   var gateForm = document.getElementById('gate-form');
   var gateName = document.getElementById('gate-name');
-  if (!store.name) gate.hidden = false;
+  if (!signedInName()) gate.hidden = false;
   gateForm.addEventListener('submit', function (e) {
     e.preventDefault();
     var n = (gateName.value || '').trim();
     if (!n) return;
     store.name = n.slice(0, 24);
+    switchIdentity();
     save();
     gate.hidden = true;
     route();
@@ -715,4 +768,5 @@
   window.addEventListener('hashchange', route);
   syncBadges();
   route();
+  initPi();
 })();
