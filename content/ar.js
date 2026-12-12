@@ -1807,7 +1807,7 @@ window.VEXA.ar = {
       ],
       [
        "القطار أكثر راحة من الحافلة.",
-       "Use أكثر with long adjectives."
+       "The train is more comfortable than the bus."
       ]
      ],
      "quiz": [
@@ -4309,11 +4309,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "قررنا تأجيل الإطلاق.",
-       "Instead of: تم اتخاذ قرار بتأجيل الإطلاق."
+       "We decided to postpone the launch."
       ],
       [
        "فاجأتنا النتائج.",
-       "Instead of: كانت النتائج مفاجئة لنا."
+       "The results surprised us."
       ]
      ],
      "quiz": [

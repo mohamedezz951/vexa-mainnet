@@ -4281,11 +4281,11 @@ window.VEXA.en = {
      "ex": [
       [
        "We decided to delay the launch.",
-       "Instead of: a decision was made to effect a delay."
+       "We decided to put the launch back."
       ],
       [
        "The results surprised us.",
-       "Instead of: the results were surprising to us."
+       "The results came as a surprise."
       ]
      ],
      "quiz": [

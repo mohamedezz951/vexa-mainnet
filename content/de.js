@@ -3915,11 +3915,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Wir beschlossen, den Start zu verschieben.",
-       "Instead of: Es wurde eine Entscheidung getroffen."
+       "We decided to postpone the start."
       ],
       [
        "Die Ergebnisse überraschten uns.",
-       "The measure will have an effect."
+       "The results surprised us."
       ]
      ],
      "quiz": [
@@ -3972,7 +3972,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Die Maßnahme wird nicht ohne Wirkung bleiben.",
-       "Better: Die Maßnahme wirkt."
+       "The measure will not remain without effect."
       ],
       [
        "Es ist durchaus möglich, dass...",
