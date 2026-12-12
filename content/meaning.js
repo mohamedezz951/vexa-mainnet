@@ -1104,76 +1104,100 @@ window.VEXA_MEANING = {
   "ar": "هذا الحساء مالح جدا."
  },
  "en|B1|reading|0|0": {
-  "en": "The train leaves at 7:40 from platform 3."
+  "en": "The train leaves at 7:40 from platform 3.",
+  "ar": "يغادر القطار الساعة 7:40 من الرصيف 3."
  },
  "en|B1|reading|0|1": {
-  "en": "Although it rained, the match continued."
+  "en": "Although it rained, the match continued.",
+  "ar": "رغم أن المطر نزل، استمرت المباراة."
  },
  "en|B1|reading|1|0": {
-  "en": "The deadline is 14 March, and late entries are refused."
+  "en": "The deadline is 14 March, and late entries are refused.",
+  "ar": "آخر موعد للتسجيل هو 14 مارس، ولا تُقبل الطلبات المتأخرة."
  },
  "en|B1|reading|1|1": {
-  "en": "Tickets cost 40 pounds for adults, 20 for students."
+  "en": "Tickets cost 40 pounds for adults, 20 for students.",
+  "ar": "التذاكر 40 جنيها للبالغين و20 للطلاب."
  },
  "en|B1|writing|0|0": {
-  "en": "First I checked the price. However, the delivery was slow."
+  "en": "First I checked the price. However, the delivery was slow.",
+  "ar": "أولا تحققت من السعر. لكن التوصيل كان بطيئا."
  },
  "en|B1|writing|0|1": {
-  "en": "It rained, therefore we stayed in."
+  "en": "It rained, therefore we stayed in.",
+  "ar": "أمطرت، لذلك بقينا في الداخل."
  },
  "en|B1|writing|1|0": {
-  "en": "Remote work saves commuting time; therefore, staff start the day fresher."
+  "en": "Remote work saves commuting time; therefore, staff start the day fresher.",
+  "ar": "العمل عن بعد يوفر وقت الطريق، لذلك يبدأ الموظفون يومهم أنشط."
  },
  "en|B1|writing|1|1": {
-  "en": "Because the app loads in one second, users stay longer."
+  "en": "Because the app loads in one second, users stay longer.",
+  "ar": "لأن التطبيق يفتح في ثانية، يبقى المستخدمون وقتا أطول."
  },
  "en|B1|listening|0|0": {
-  "en": "So you are saying the price went up?"
+  "en": "So you are saying the price went up?",
+  "ar": "إذن أنت تقول إن السعر ارتفع؟"
  },
  "en|B1|listening|0|1": {
-  "en": "Sorry, could you repeat that?"
+  "en": "Sorry, could you repeat that?",
+  "ar": "آسف، هل يمكنك تكرار ذلك؟"
  },
  "en|B1|listening|1|0": {
-  "en": "We had about three hundred visitors."
+  "en": "We had about three hundred visitors.",
+  "ar": "كان لدينا حوالي ثلاث مئة زائر."
  },
  "en|B1|listening|1|1": {
-  "en": "It costs roughly two thousand pounds."
+  "en": "It costs roughly two thousand pounds.",
+  "ar": "يكلف حوالي ألفي جنيه."
  },
  "en|B1|speaking|0|0": {
-  "en": "In my opinion, the second option is better."
+  "en": "In my opinion, the second option is better.",
+  "ar": "في رأيي الخيار الثاني أفضل."
  },
  "en|B1|speaking|0|1": {
-  "en": "I see your point, but I disagree."
+  "en": "I see your point, but I disagree.",
+  "ar": "أفهم وجهة نظرك، لكني لا أتفق."
  },
  "en|B1|speaking|1|0": {
-  "en": "The payment failed twice, so I cannot confirm the order."
+  "en": "The payment failed twice, so I cannot confirm the order.",
+  "ar": "فشل الدفع مرتين، لذلك لا أستطيع تأكيد الطلب."
  },
  "en|B1|speaking|1|1": {
-  "en": "Could you resend it before noon?"
+  "en": "Could you resend it before noon?",
+  "ar": "هل يمكنك إعادة إرساله قبل الظهر؟"
  },
  "en|B1|grammar|0|0": {
-  "en": "I have lost my keys."
+  "en": "I have lost my keys.",
+  "ar": "لقد فقدت مفاتيحي."
  },
  "en|B1|grammar|0|1": {
-  "en": "Have you ever been to Berlin?"
+  "en": "Have you ever been to Berlin?",
+  "ar": "هل زرت برلين من قبل؟"
  },
  "en|B1|grammar|1|0": {
-  "en": "You must not smoke here."
+  "en": "You must not smoke here.",
+  "ar": "لا يجوز التدخين هنا."
  },
  "en|B1|grammar|1|1": {
-  "en": "You do not have to come early."
+  "en": "You do not have to come early.",
+  "ar": "ليس عليك الحضور مبكرا."
  },
  "en|B1|vocabulary|0|0": {
-  "en": "The main advantage is speed."
+  "en": "The main advantage is speed.",
+  "ar": "الميزة الأساسية هي السرعة."
  },
  "en|B1|vocabulary|0|1": {
-  "en": "The drawback is the cost."
+  "en": "The drawback is the cost.",
+  "ar": "العيب هو التكلفة."
  },
  "en|B1|vocabulary|1|0": {
-  "en": "Sales rose by ten percent last quarter."
+  "en": "Sales rose by ten percent last quarter.",
+  "ar": "ارتفعت المبيعات عشرة بالمئة في الربع الماضي."
  },
  "en|B1|vocabulary|1|1": {
-  "en": "Prices remained stable for a year."
+  "en": "Prices remained stable for a year.",
+  "ar": "بقيت الأسعار مستقرة لمدة سنة."
  },
  "en|B2|reading|0|0": {
   "en": "Remote work raises productivity, since workers lose less time commuting."
@@ -2101,99 +2125,123 @@ window.VEXA_MEANING = {
  },
  "zh|B1|reading|0|0": {
   "zh": "火车七点四十开，三号站台。",
-  "en": "the train leaves at 7:40 from platform 3."
+  "en": "the train leaves at 7:40 from platform 3.",
+  "ar": "يغادر القطار الساعة 7:40 من الرصيف الثالث."
  },
  "zh|B1|reading|0|1": {
   "zh": "虽然下雨，比赛继续。",
-  "en": "although it rained, the match continued."
+  "en": "although it rained, the match continued.",
+  "ar": "رغم المطر استمرت المباراة."
  },
  "zh|B1|reading|1|0": {
   "zh": "报名截止日期是三月十四日。",
-  "en": "the deadline is 14 March."
+  "en": "the deadline is 14 March.",
+  "ar": "آخر موعد للتسجيل هو 14 مارس."
  },
  "zh|B1|reading|1|1": {
   "zh": "成人票四十元，学生票二十元。",
-  "en": "adults 40, students 20."
+  "en": "adults 40, students 20.",
+  "ar": "تذكرة البالغين 40 يوانا والطلاب 20."
  },
  "zh|B1|writing|0|0": {
   "zh": "因为下雨，所以我没去。",
-  "en": "because it rained, I did not go."
+  "en": "because it rained, I did not go.",
+  "ar": "لأنها أمطرت لم أذهب."
  },
  "zh|B1|writing|0|1": {
   "zh": "他很累，但是继续工作。",
-  "en": "he was tired but kept working."
+  "en": "he was tired but kept working.",
+  "ar": "كان متعبا لكنه واصل العمل."
  },
  "zh|B1|writing|1|0": {
   "zh": "因为通勤时间少了，所以员工更有精神。",
-  "en": "because commuting is shorter, staff are fresher."
+  "en": "because commuting is shorter, staff are fresher.",
+  "ar": "لأن وقت الطريق قل، صار الموظفون أنشط."
  },
  "zh|B1|writing|1|1": {
   "zh": "应用打开很快，因此用户停留更久。",
-  "en": "the app opens fast, so users stay longer."
+  "en": "the app opens fast, so users stay longer.",
+  "ar": "التطبيق يفتح بسرعة، لذلك يبقى المستخدمون أطول."
  },
  "zh|B1|listening|0|0": {
   "zh": "请再说一遍。",
-  "en": "please say it again."
+  "en": "please say it again.",
+  "ar": "أعد من فضلك."
  },
  "zh|B1|listening|0|1": {
   "zh": "你是说价格涨了？",
-  "en": "you mean the price went up?"
+  "en": "you mean the price went up?",
+  "ar": "تقصد أن السعر ارتفع؟"
  },
  "zh|B1|listening|1|0": {
   "zh": "大约有三百人来。",
-  "en": "about three hundred people came."
+  "en": "about three hundred people came.",
+  "ar": "جاء حوالي ثلاث مئة شخص."
  },
  "zh|B1|listening|1|1": {
   "zh": "差不多两千块。",
-  "en": "roughly two thousand."
+  "en": "roughly two thousand.",
+  "ar": "حوالي ألفي يوان."
  },
  "zh|B1|speaking|0|0": {
   "zh": "我觉得第二个更好。",
-  "en": "I think the second is better."
+  "en": "I think the second is better.",
+  "ar": "أظن الثاني أفضل."
  },
  "zh|B1|speaking|0|1": {
   "zh": "我明白你的意思，但是我不同意。",
-  "en": "I understand you but I disagree."
+  "en": "I understand you but I disagree.",
+  "ar": "أفهم ما تقصده، لكني لا أوافق."
  },
  "zh|B1|speaking|1|0": {
   "zh": "付款失败了两次，所以我不能确认订单。",
-  "en": "the payment failed twice, so I cannot confirm the order."
+  "en": "the payment failed twice, so I cannot confirm the order.",
+  "ar": "فشل الدفع مرتين، لذلك لا أستطيع تأكيد الطلب."
  },
  "zh|B1|speaking|1|1": {
   "zh": "能不能中午以前发给我？",
-  "en": "could you send it before noon?"
+  "en": "could you send it before noon?",
+  "ar": "هل يمكنك إرساله لي قبل الظهر؟"
  },
  "zh|B1|grammar|0|0": {
   "zh": "今天比昨天冷。",
-  "en": "today is colder than yesterday."
+  "en": "today is colder than yesterday.",
+  "ar": "الجو اليوم أبرد من أمس."
  },
  "zh|B1|grammar|0|1": {
   "zh": "这是最好的。",
-  "en": "this is the best."
+  "en": "this is the best.",
+  "ar": "هذا هو الأفضل."
  },
  "zh|B1|grammar|1|0": {
   "zh": "她跑得很快。",
-  "en": "she runs fast."
+  "en": "she runs fast.",
+  "ar": "هي تجري بسرعة."
  },
  "zh|B1|grammar|1|1": {
   "zh": "你写得很好。",
-  "en": "you write very well."
+  "en": "you write very well.",
+  "ar": "أنت تكتب جيدا."
  },
  "zh|B1|vocabulary|0|0": {
   "zh": "最大的优点是速度。",
-  "en": "the biggest advantage is speed."
+  "en": "the biggest advantage is speed.",
+  "ar": "أكبر ميزة هي السرعة."
  },
  "zh|B1|vocabulary|0|1": {
   "zh": "缺点是太贵。",
-  "en": "the drawback is it is too expensive."
+  "en": "the drawback is it is too expensive.",
+  "ar": "العيب أنه غال جدا."
  },
  "zh|B1|vocabulary|1|0": {
   "zh": "销售增加了百分之十。",
-  "en": "sales rose by ten percent."
+  "en": "sales rose by ten percent.",
+  "ar": "ارتفعت المبيعات عشرة بالمئة."
  },
  "zh|B1|vocabulary|1|1": {
   "zh": "价格稳定了一年。",
-  "en": "prices stayed stable for a year."
+  "en": "prices stayed stable for a year.",
+  "ar": "بقيت الأسعار مستقرة سنة."
  },
  "zh|B2|reading|0|0": {
   "zh": "远程工作提高效率，因为通勤时间少了。",
@@ -2665,99 +2713,123 @@ window.VEXA_MEANING = {
  },
  "de|B1|reading|0|0": {
   "de": "Der Zug fährt um 7:40 von Gleis 3.",
-  "en": "The train leaves at 7:40 from platform 3."
+  "en": "The train leaves at 7:40 from platform 3.",
+  "ar": "يغادر القطار الساعة 7:40 من الرصيف 3."
  },
  "de|B1|reading|0|1": {
   "de": "Obwohl es regnete, ging das Spiel weiter.",
-  "en": "Although it rained, the game went on."
+  "en": "Although it rained, the game went on.",
+  "ar": "رغم أن المطر نزل، استمرت اللعبة."
  },
  "de|B1|reading|1|0": {
   "de": "Anmeldeschluss ist der 14. März.",
-  "en": "The deadline is 14 March."
+  "en": "The deadline is 14 March.",
+  "ar": "آخر موعد للتسجيل هو 14 مارس."
  },
  "de|B1|reading|1|1": {
   "de": "Erwachsene 40 Euro, Studierende 20 Euro.",
-  "en": "Adults 40, students 20."
+  "en": "Adults 40, students 20.",
+  "ar": "البالغون 40 يورو والطلاب 20 يورو."
  },
  "de|B1|writing|0|0": {
   "de": "Erstens prüfte ich den Preis. Trotzdem war die Lieferung langsam.",
-  "en": "First I checked the price. Nevertheless the delivery was slow."
+  "en": "First I checked the price. Nevertheless the delivery was slow.",
+  "ar": "أولا تحققت من السعر. ومع ذلك كان التوصيل بطيئا."
  },
  "de|B1|writing|0|1": {
   "de": "Es regnete, deshalb blieben wir drinnen.",
-  "en": "It rained, so we stayed inside."
+  "en": "It rained, so we stayed inside.",
+  "ar": "أمطرت، لذلك بقينا في الداخل."
  },
  "de|B1|writing|1|0": {
   "de": "Weil die Pendelzeit wegfällt, sind die Mitarbeiter frischer.",
-  "en": "Because commuting is gone, staff are fresher."
+  "en": "Because commuting is gone, staff are fresher.",
+  "ar": "لأن وقت الطريق انتهى، صار الموظفون أنشط."
  },
  "de|B1|writing|1|1": {
   "de": "Die App lädt in einer Sekunde, deshalb bleiben Nutzer länger.",
-  "en": "The app loads in a second, so users stay longer."
+  "en": "The app loads in a second, so users stay longer.",
+  "ar": "التطبيق يفتح في ثانية، لذلك يبقى المستخدمون أطول."
  },
  "de|B1|listening|0|0": {
   "de": "Du meinst, der Preis ist gestiegen?",
-  "en": "You mean the price went up?"
+  "en": "You mean the price went up?",
+  "ar": "تقصد أن السعر ارتفع؟"
  },
  "de|B1|listening|0|1": {
   "de": "Wie bitte? Können Sie das wiederholen?",
-  "en": "Pardon? Could you repeat that?"
+  "en": "Pardon? Could you repeat that?",
+  "ar": "عذرا؟ هل يمكنك تكرار ذلك؟"
  },
  "de|B1|listening|1|0": {
   "de": "Es kamen etwa dreihundert Leute.",
-  "en": "About three hundred people came."
+  "en": "About three hundred people came.",
+  "ar": "جاء حوالي ثلاث مئة شخص."
  },
  "de|B1|listening|1|1": {
   "de": "Das kostet ungefähr zweitausend Euro.",
-  "en": "That costs roughly two thousand euros."
+  "en": "That costs roughly two thousand euros.",
+  "ar": "يكلف حوالي ألفي يورو."
  },
  "de|B1|speaking|0|0": {
   "de": "Meiner Meinung nach ist die zweite Option besser.",
-  "en": "Clear signpost plus claim."
+  "en": "Clear signpost plus claim.",
+  "ar": "في رأيي الخيار الثاني أفضل."
  },
  "de|B1|speaking|0|1": {
   "de": "Ich verstehe dich, aber ich sehe es anders.",
-  "en": "I understand you, but I see it differently."
+  "en": "I understand you, but I see it differently.",
+  "ar": "أفهمك، لكني أراها بشكل مختلف."
  },
  "de|B1|speaking|1|0": {
   "de": "Die Zahlung ist zweimal fehlgeschlagen, deshalb kann ich die Bestellung nicht bestätigen.",
-  "en": "The payment failed twice, so I cannot confirm the order."
+  "en": "The payment failed twice, so I cannot confirm the order.",
+  "ar": "فشل الدفع مرتين، لذلك لا أستطيع تأكيد الطلب."
  },
  "de|B1|speaking|1|1": {
   "de": "Könnten Sie es vor Mittag schicken?",
-  "en": "Could you send it before noon?"
+  "en": "Could you send it before noon?",
+  "ar": "هل يمكنك إرساله قبل الظهر؟"
  },
  "de|B1|grammar|0|0": {
   "de": "Ich lerne Deutsch, weil ich in Berlin arbeite.",
-  "en": "The verb bin/arbeite goes last."
+  "en": "The verb bin/arbeite goes last.",
+  "ar": "أتعلم الألمانية لأني أعمل في برلين."
  },
  "de|B1|grammar|0|1": {
   "de": "Sie sagt, dass sie kommt.",
-  "en": "dass sends the verb to the end."
+  "en": "dass sends the verb to the end.",
+  "ar": "تقول إنها ستأتي."
  },
  "de|B1|grammar|1|0": {
   "de": "Ich lerne Deutsch, weil ich in Berlin arbeite.",
-  "en": "The verb arbeite goes last."
+  "en": "The verb arbeite goes last.",
+  "ar": "أتعلم الألمانية لأني أعمل في برلين."
  },
  "de|B1|grammar|1|1": {
   "de": "Obwohl der Plan teuer ist, sparen wir langfristig.",
-  "en": "The verb ist goes last."
+  "en": "The verb ist goes last.",
+  "ar": "رغم أن الخطة مكلفة، نوفر على المدى الطويل."
  },
  "de|B1|vocabulary|0|0": {
   "de": "Der größte Vorteil ist die Geschwindigkeit.",
-  "en": "Vorteil = a good point."
+  "en": "Vorteil = a good point.",
+  "ar": "أكبر ميزة هي السرعة."
  },
  "de|B1|vocabulary|0|1": {
   "de": "Der Nachteil sind die Kosten.",
-  "en": "Nachteil = a bad point."
+  "en": "Nachteil = a bad point.",
+  "ar": "العيب هو التكلفة."
  },
  "de|B1|vocabulary|1|0": {
   "de": "Der Umsatz ist um zehn Prozent gestiegen.",
-  "en": "Sales rose by ten percent."
+  "en": "Sales rose by ten percent.",
+  "ar": "ارتفعت المبيعات عشرة بالمئة."
  },
  "de|B1|vocabulary|1|1": {
   "de": "Die Preise blieben ein Jahr stabil.",
-  "en": "Prices stayed stable for a year."
+  "en": "Prices stayed stable for a year.",
+  "ar": "بقيت الأسعار مستقرة سنة."
  },
  "de|B2|reading|0|0": {
   "de": "Homeoffice erhöht die Produktivität, weil Pendelzeit wegfällt.",
