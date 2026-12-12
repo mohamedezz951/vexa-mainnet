@@ -706,6 +706,120 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "读时间表 Reading a timetable",
+     "intro": "Timetables put the time first and the name second. Read across the line.",
+     "pts": [
+      "出发 chūfā is leaving, 到达 dàodá is arriving.",
+      "The platform number is usually the last column."
+     ],
+     "ex": [
+      [
+       "七点四十出发，九点零五到达。",
+       "qī diǎn sìshí chūfā, jiǔ diǎn líng wǔ dàodá — leaves at 7:40, arrives at 9:05."
+      ],
+      [
+       "周一到周五。",
+       "zhōuyī dào zhōuwǔ — Monday to Friday."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "出发 means...",
+       "o": [
+        "departure",
+        "arrival",
+        "price"
+       ],
+       "a": 0,
+       "w": "出发 is leaving; arrival is 到达."
+      },
+      {
+       "q": "周一到周五 means it does not run on...",
+       "o": [
+        "Monday",
+        "Sunday",
+        "Friday"
+       ],
+       "a": 1,
+       "w": "The range stops at Friday, so the weekend is excluded."
+      },
+      {
+       "q": "Type the pinyin for 到达 (arrive).",
+       "ans": [
+        "daoda",
+        "dàodá"
+       ]
+      },
+      {
+       "q": "七点四十 means...",
+       "o": [
+        "7:40",
+        "4:07",
+        "7:04"
+       ],
+       "a": 0,
+       "w": "点 is the hour, 四十 the forty minutes."
+      }
+     ]
+    },
+    {
+     "t": "看菜单 Reading a menu",
+     "intro": "Menus group dishes and mark what the price includes.",
+     "pts": [
+      "前菜 qiáncài starters, 主菜 zhǔcài mains, 甜点 tiándiǎn dessert.",
+      "配 pèi means served with, so it is included."
+     ],
+     "ex": [
+      [
+       "烤鸡配米饭。",
+       "kǎo jī pèi mǐfàn — grilled chicken with rice."
+      ],
+      [
+       "主菜含饮料。",
+       "zhǔcài hán yǐnliào — mains include a drink."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "配 means...",
+       "o": [
+        "served with",
+        "costs extra",
+        "no"
+       ],
+       "a": 0,
+       "w": "配 means the item comes with it, at no extra cost."
+      },
+      {
+       "q": "前菜 are...",
+       "o": [
+        "starters",
+        "mains",
+        "drinks"
+       ],
+       "a": 0,
+       "w": "前 means before, so 前菜 come first."
+      },
+      {
+       "q": "Type the pinyin for 米饭 (rice).",
+       "ans": [
+        "mifan",
+        "mǐfàn"
+       ]
+      },
+      {
+       "q": "含 means...",
+       "o": [
+        "includes",
+        "excludes",
+        "extra"
+       ],
+       "a": 0,
+       "w": "含 means to contain, so it is included."
+      }
+     ]
     }
    ],
    "writing": [
@@ -760,6 +874,120 @@ window.VEXA.zh = {
        ]
       }
      ]
+    },
+    {
+     "t": "写留言 Writing a note",
+     "intro": "A note is one or two lines with one clear purpose.",
+     "pts": [
+      "Key under the mat: 钥匙在垫子下面.",
+      "Please call me: 请给我打电话."
+     ],
+     "ex": [
+      [
+       "钥匙在垫子下面。",
+       "yàoshi zài diànzi xiàmian — the key is under the mat."
+      ],
+      [
+       "请给我打电话。",
+       "qǐng gěi wǒ dǎ diànhuà — please call me."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "下面 means...",
+       "o": [
+        "under",
+        "above",
+        "inside"
+       ],
+       "a": 0,
+       "w": "下 is down, so 下面 is under."
+      },
+      {
+       "q": "打电话 means...",
+       "o": [
+        "make a phone call",
+        "send a letter",
+        "go home"
+       ],
+       "a": 0,
+       "w": "打 here means to make, 电话 is telephone."
+      },
+      {
+       "q": "Type the pinyin for 钥匙 (key).",
+       "ans": [
+        "yaoshi",
+        "yàoshi"
+       ]
+      },
+      {
+       "q": "请 makes a request...",
+       "o": [
+        "polite",
+        "rude",
+        "a command"
+       ],
+       "a": 0,
+       "w": "请 softens the request."
+      }
+     ]
+    },
+    {
+     "t": "说我的一天 Describing your day",
+     "intro": "Use 了 for completed actions and time words to order the day.",
+     "pts": [
+      "我七点起床。我工作到四点。",
+      "先 xiān first, 然后 ránhòu then, 最后 zuìhòu finally."
+     ],
+     "ex": [
+      [
+       "我九点开始工作，六点结束。",
+       "wǒ jiǔ diǎn kāishǐ gōngzuò, liù diǎn jiéshù — I start at nine and finish at six."
+      ],
+      [
+       "然后我回家了。",
+       "ránhòu wǒ huí jiā le — then I went home."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "然后 means...",
+       "o": [
+        "then",
+        "because",
+        "but"
+       ],
+       "a": 0,
+       "w": "然后 moves the story to the next step."
+      },
+      {
+       "q": "起床 means...",
+       "o": [
+        "get up",
+        "go to bed",
+        "eat"
+       ],
+       "a": 0,
+       "w": "起 is to rise, 床 is bed."
+      },
+      {
+       "q": "Type the pinyin for 最后 (finally).",
+       "ans": [
+        "zuihou",
+        "zuìhòu"
+       ]
+      },
+      {
+       "q": "结束了 means...",
+       "o": [
+        "it finished",
+        "it started",
+        "it is planned"
+       ],
+       "a": 0,
+       "w": "了 marks the action as completed."
+      }
+     ]
     }
    ],
    "listening": [
@@ -812,6 +1040,120 @@ window.VEXA.zh = {
         "shenme",
         "shénme"
        ]
+      }
+     ]
+    },
+    {
+     "t": "听电话号码 Phone numbers",
+     "intro": "Numbers come in groups and names are often spelled.",
+     "pts": [
+      "0 can be 零 líng or 洞 dòng.",
+      "双 shuāng means the digit is repeated."
+     ],
+     "ex": [
+      [
+       "我的号码是零七九，双四，二一。",
+       "wǒ de hàomǎ shì líng qī jiǔ, shuāng sì, èr yī — 079, 44, 21."
+      ],
+      [
+       "姓王，王。",
+       "xìng Wáng, Wáng — the surname is Wang."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "双四 means...",
+       "o": [
+        "44",
+        "4",
+        "84"
+       ],
+       "a": 0,
+       "w": "双 marks a repeated digit, so 双四 is 44."
+      },
+      {
+       "q": "号码 means...",
+       "o": [
+        "number",
+        "name",
+        "address"
+       ],
+       "a": 0,
+       "w": "号码 is a number such as a phone number."
+      },
+      {
+       "q": "Type the pinyin for 零 (zero).",
+       "ans": [
+        "ling",
+        "líng"
+       ]
+      },
+      {
+       "q": "姓 means...",
+       "o": [
+        "surname",
+        "first name",
+        "nickname"
+       ],
+       "a": 0,
+       "w": "姓 is the family name, given first in Chinese order."
+      }
+     ]
+    },
+    {
+     "t": "天气和计划 Weather and plans",
+     "intro": "Weather words decide plans, so listen for the condition.",
+     "pts": [
+      "会下雨 huì xià yǔ it will rain.",
+      "如果 rúguǒ if, 就 jiù then."
+     ],
+     "ex": [
+      [
+       "下午会下雨。",
+       "xiàwǔ huì xià yǔ — it will rain in the afternoon."
+      ],
+      [
+       "如果晴天，我们就去公园。",
+       "rúguǒ qíngtiān, wǒmen jiù qù gōngyuán — if it is sunny we will go to the park."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "会下雨 means...",
+       "o": [
+        "it will rain",
+        "it rained",
+        "it is snowing"
+       ],
+       "a": 0,
+       "w": "会 marks a future likelihood."
+      },
+      {
+       "q": "如果 introduces...",
+       "o": [
+        "a condition",
+        "a result",
+        "a question"
+       ],
+       "a": 0,
+       "w": "如果 sets the condition; 就 carries the result."
+      },
+      {
+       "q": "Type the pinyin for 晴天 (sunny day).",
+       "ans": [
+        "qingtian",
+        "qíngtiān"
+       ]
+      },
+      {
+       "q": "下午 means...",
+       "o": [
+        "afternoon",
+        "morning",
+        "night"
+       ],
+       "a": 0,
+       "w": "下 is after, 午 is noon, so afternoon."
       }
      ]
     }
@@ -870,6 +1212,120 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "问路 Asking directions",
+     "intro": "Two questions cover almost every situation.",
+     "pts": [
+      "请问，车站在哪里？qǐngwèn, chēzhàn zài nǎlǐ",
+      "一直走 yìzhí zǒu go straight, 左转 zuǒ zhuǎn turn left."
+     ],
+     "ex": [
+      [
+       "请问，车站在哪里？",
+       "qǐngwèn, chēzhàn zài nǎlǐ — excuse me, where is the station?"
+      ],
+      [
+       "一直走，然后左转。",
+       "yìzhí zǒu, ránhòu zuǒ zhuǎn — go straight then turn left."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "请问 is used to...",
+       "o": [
+        "open a polite question",
+        "say goodbye",
+        "thank"
+       ],
+       "a": 0,
+       "w": "请问 politely opens a question to a stranger."
+      },
+      {
+       "q": "左转 means...",
+       "o": [
+        "turn left",
+        "turn right",
+        "stop"
+       ],
+       "a": 0,
+       "w": "左 is left, 转 is to turn."
+      },
+      {
+       "q": "Type the pinyin for 车站 (station).",
+       "ans": [
+        "chezhan",
+        "chēzhàn"
+       ]
+      },
+      {
+       "q": "一直走 means...",
+       "o": [
+        "go straight",
+        "go back",
+        "wait"
+       ],
+       "a": 0,
+       "w": "一直 is continuously, 走 is to walk."
+      }
+     ]
+    },
+    {
+     "t": "说过去 Talking about the past",
+     "intro": "了 plus a time word tells a short story about the past.",
+     "pts": [
+      "昨天 zuótiān yesterday, 上个月 shàng ge yuè last month.",
+      "我看了 wǒ kàn le I watched."
+     ],
+     "ex": [
+      [
+       "昨天晚上我看了一个电影。",
+       "zuótiān wǎnshang wǒ kàn le yí gè diànyǐng — last night I watched a film."
+      ],
+      [
+       "上个月我们去了柏林。",
+       "shàng ge yuè wǒmen qù le Bólín — last month we went to Berlin."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "昨天 means...",
+       "o": [
+        "yesterday",
+        "tomorrow",
+        "today"
+       ],
+       "a": 0,
+       "w": "昨 refers to the day before today."
+      },
+      {
+       "q": "了 marks...",
+       "o": [
+        "a completed action",
+        "a future plan",
+        "a question"
+       ],
+       "a": 0,
+       "w": "了 after the verb marks completion."
+      },
+      {
+       "q": "Type the pinyin for 电影 (film).",
+       "ans": [
+        "dianying",
+        "diànyǐng"
+       ]
+      },
+      {
+       "q": "上个月 means...",
+       "o": [
+        "last month",
+        "next month",
+        "this month"
+       ],
+       "a": 0,
+       "w": "上 is previous, 个月 is month."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -921,6 +1377,120 @@ window.VEXA.zh = {
        "ans": [
         "le"
        ]
+      }
+     ]
+    },
+    {
+     "t": "比较 Comparison",
+     "intro": "比 bǐ compares two things: A 比 B adjective.",
+     "pts": [
+      "这个比那个便宜。zhège bǐ nàge piányi",
+      "更 gèng more, 最 zuì most."
+     ],
+     "ex": [
+      [
+       "火车比飞机便宜。",
+       "huǒchē bǐ fēijī piányi — the train is cheaper than the plane."
+      ],
+      [
+       "这是最好的。",
+       "zhè shì zuì hǎo de — this is the best."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "比 is used to...",
+       "o": [
+        "compare",
+        "negate",
+        "ask"
+       ],
+       "a": 0,
+       "w": "比 places two things side by side."
+      },
+      {
+       "q": "最 means...",
+       "o": [
+        "the most",
+        "less",
+        "equal"
+       ],
+       "a": 0,
+       "w": "最 marks the superlative, the top of the range."
+      },
+      {
+       "q": "Type the pinyin for 便宜 (cheap).",
+       "ans": [
+        "pianyi",
+        "piányi"
+       ]
+      },
+      {
+       "q": "更 means...",
+       "o": [
+        "more",
+        "less",
+        "the same"
+       ],
+       "a": 0,
+       "w": "更 intensifies the comparison."
+      }
+     ]
+    },
+    {
+     "t": "计划 Plans with 要",
+     "intro": "要 yào and 会 huì both point forward, with different force.",
+     "pts": [
+      "我要学中文 wǒ yào xué Zhōngwén — I want to learn Chinese.",
+      "我会去 wǒ huì qù — I will go."
+     ],
+     "ex": [
+      [
+       "我们要去旅行。",
+       "wǒmen yào qù lǚxíng — we are going to travel."
+      ],
+      [
+       "明天会更好。",
+       "míngtiān huì gèng hǎo — tomorrow will be better."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "要 expresses...",
+       "o": [
+        "want or intention",
+        "the past",
+        "a question"
+       ],
+       "a": 0,
+       "w": "要 carries intention or desire."
+      },
+      {
+       "q": "会 expresses...",
+       "o": [
+        "future or ability",
+        "the past",
+        "a negative"
+       ],
+       "a": 0,
+       "w": "会 can mean will, or to be able to."
+      },
+      {
+       "q": "Type the pinyin for 旅行 (travel).",
+       "ans": [
+        "lvxing",
+        "lǚxíng"
+       ]
+      },
+      {
+       "q": "明天 means...",
+       "o": [
+        "tomorrow",
+        "yesterday",
+        "today"
+       ],
+       "a": 0,
+       "w": "明 is the next day, 天 is day."
       }
      ]
     }
@@ -979,6 +1549,120 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "旅行的词 Travel words",
+     "intro": "The words you need when moving from place to place.",
+     "pts": [
+      "票 piào ticket, 护照 hùzhào passport, 行李 xíngli luggage.",
+      "出发 chūfā departure, 到达 dàodá arrival."
+     ],
+     "ex": [
+      [
+       "我的行李很重。",
+       "wǒ de xíngli hěn zhòng — my luggage is heavy."
+      ],
+      [
+       "我买了票。",
+       "wǒ mǎi le piào — I bought a ticket."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "护照 means...",
+       "o": [
+        "passport",
+        "ticket",
+        "luggage"
+       ],
+       "a": 0,
+       "w": "护照 is the document for crossing borders."
+      },
+      {
+       "q": "行李 means...",
+       "o": [
+        "luggage",
+        "seat",
+        "gate"
+       ],
+       "a": 0,
+       "w": "行李 is the bags you carry when travelling."
+      },
+      {
+       "q": "Type the pinyin for 票 (ticket).",
+       "ans": [
+        "piao",
+        "piào"
+       ]
+      },
+      {
+       "q": "重 means...",
+       "o": [
+        "heavy",
+        "light",
+        "new"
+       ],
+       "a": 0,
+       "w": "重 is heavy; light is 轻."
+      }
+     ]
+    },
+    {
+     "t": "吃喝 Food and drink",
+     "intro": "Words for a restaurant or a shop.",
+     "pts": [
+      "早饭 zǎofàn breakfast, 午饭 wǔfàn lunch, 晚饭 wǎnfàn dinner.",
+      "甜 tián sweet, 咸 xián salty, 辣 là spicy."
+     ],
+     "ex": [
+      [
+       "我喜欢辣的菜。",
+       "wǒ xǐhuan là de cài — I like spicy food."
+      ],
+      [
+       "这个汤太咸了。",
+       "zhège tāng tài xián le — this soup is too salty."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "午饭 is...",
+       "o": [
+        "lunch",
+        "breakfast",
+        "dinner"
+       ],
+       "a": 0,
+       "w": "午 is noon, so 午饭 is the midday meal."
+      },
+      {
+       "q": "辣 means...",
+       "o": [
+        "spicy",
+        "sweet",
+        "salty"
+       ],
+       "a": 0,
+       "w": "辣 describes hot, peppery food."
+      },
+      {
+       "q": "Type the pinyin for 汤 (soup).",
+       "ans": [
+        "tang",
+        "tāng"
+       ]
+      },
+      {
+       "q": "太 ... 了 means...",
+       "o": [
+        "too much",
+        "a little",
+        "not enough"
+       ],
+       "a": 0,
+       "w": "太 with 了 marks an excess."
+      }
+     ]
     }
    ]
   },
@@ -1033,6 +1717,63 @@ window.VEXA.zh = {
         "sanhao",
         "sān hào"
        ]
+      }
+     ]
+    },
+    {
+     "t": "找细节 Scanning for detail",
+     "intro": "At B1 you read with a question, not from the top.",
+     "pts": [
+      "Decide what you need first: a date, a name, a number.",
+      "Move fast until the shape matches, then read the sentence."
+     ],
+     "ex": [
+      [
+       "报名截止日期是三月十四日。",
+       "bàomíng jiézhiǐ rìqī shì sān yuè shísì rì — the deadline is 14 March."
+      ],
+      [
+       "成人票四十元，学生票二十元。",
+       "chéngrén piào sìshí yuán, xuésheng piào èrshí yuán — adults 40, students 20."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "截止日期 means...",
+       "o": [
+        "deadline",
+        "start date",
+        "price"
+       ],
+       "a": 0,
+       "w": "截止 is to cut off, so it is the last day."
+      },
+      {
+       "q": "学生票 costs...",
+       "o": [
+        "40",
+        "20",
+        "nothing"
+       ],
+       "a": 1,
+       "w": "The sentence gives 20 for students and 40 for adults."
+      },
+      {
+       "q": "Type the pinyin for 成人 (adult).",
+       "ans": [
+        "chengren",
+        "chéngrén"
+       ]
+      },
+      {
+       "q": "Scanning means reading...",
+       "o": [
+        "for a specific fact",
+        "every word",
+        "aloud"
+       ],
+       "a": 0,
+       "w": "Scanning looks for one fact, not the whole text."
       }
      ]
     }
@@ -1091,6 +1832,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "写一段有观点的文字 Writing an argument paragraph",
+     "intro": "One paragraph, one claim, one reason, one example.",
+     "pts": [
+      "State the claim, support it, close with the consequence.",
+      "Use 因为 and 所以 rather than only 和."
+     ],
+     "ex": [
+      [
+       "因为通勤时间少了，所以员工更有精神。",
+       "yīnwèi tōngqín shíjiān shǎo le, suǒyǐ yuángōng gèng yǒu jīngshén — because commuting is shorter, staff are fresher."
+      ],
+      [
+       "应用打开很快，因此用户停留更久。",
+       "yìngyòng dǎkāi hěn kuài, yīncǐ yònghù tíngliú gèng jiǔ — the app opens fast, so users stay longer."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "所以 introduces...",
+       "o": [
+        "a result",
+        "a contrast",
+        "a question"
+       ],
+       "a": 0,
+       "w": "所以 carries the consequence of the reason."
+      },
+      {
+       "q": "A paragraph should carry...",
+       "o": [
+        "one claim",
+        "five claims",
+        "none"
+       ],
+       "a": 0,
+       "w": "Several claims in one paragraph blur the point."
+      },
+      {
+       "q": "Type the pinyin for 因为 (because).",
+       "ans": [
+        "yinwei",
+        "yīnwèi"
+       ]
+      },
+      {
+       "q": "因此 means...",
+       "o": [
+        "therefore",
+        "although",
+        "if"
+       ],
+       "a": 0,
+       "w": "因此 marks a conclusion drawn from what came before."
+      }
+     ]
     }
    ],
    "listening": [
@@ -1143,6 +1941,63 @@ window.VEXA.zh = {
         "yibian",
         "yí biàn"
        ]
+      }
+     ]
+    },
+    {
+     "t": "听数字 Numbers in speech",
+     "intro": "Spoken numbers are fast and often rounded.",
+     "pts": [
+      "大约 dàyuē about, 差不多 chàbuduō roughly.",
+      "Catch the order of magnitude before the exact digit."
+     ],
+     "ex": [
+      [
+       "大约有三百人来。",
+       "dàyuē yǒu sānbǎi rén lái — about three hundred people came."
+      ],
+      [
+       "差不多两千块。",
+       "chàbuduō liǎngqiān kuài — roughly two thousand."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "大约 means...",
+       "o": [
+        "approximately",
+        "exactly",
+        "never"
+       ],
+       "a": 0,
+       "w": "大约 signals a rounded figure."
+      },
+      {
+       "q": "差不多 means...",
+       "o": [
+        "roughly",
+        "certainly",
+        "zero"
+       ],
+       "a": 0,
+       "w": "差不多 is about the same, roughly."
+      },
+      {
+       "q": "Type the pinyin for 三百 (three hundred).",
+       "ans": [
+        "sanbai",
+        "sānbǎi"
+       ]
+      },
+      {
+       "q": "Which is bigger?",
+       "o": [
+        "十五",
+        "五十",
+        "equal"
+       ],
+       "a": 1,
+       "w": "五十 is 50, 十五 is 15."
       }
      ]
     }
@@ -1201,6 +2056,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "说明问题 Explaining a problem",
+     "intro": "Three moves: what happened, what it affects, what you need.",
+     "pts": [
+      "文件没到，所以报告晚了。",
+      "我需要中午以前拿到。"
+     ],
+     "ex": [
+      [
+       "付款失败了两次，所以我不能确认订单。",
+       "fùkuǎn shībài le liǎng cì, suǒyǐ wǒ bù néng quèrèn dìngdān — the payment failed twice, so I cannot confirm the order."
+      ],
+      [
+       "能不能中午以前发给我？",
+       "néng bu néng zhōngwǔ yǐqián fā gěi wǒ — could you send it before noon?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A problem report starts with...",
+       "o": [
+        "what happened",
+        "who to blame",
+        "an apology"
+       ],
+       "a": 0,
+       "w": "Starting with blame makes the other side defensive."
+      },
+      {
+       "q": "失败 means...",
+       "o": [
+        "failed",
+        "succeeded",
+        "waited"
+       ],
+       "a": 0,
+       "w": "失败 is failure, the opposite of 成功."
+      },
+      {
+       "q": "Type the pinyin for 订单 (order).",
+       "ans": [
+        "dingdan",
+        "dìngdān"
+       ]
+      },
+      {
+       "q": "以前 means...",
+       "o": [
+        "before",
+        "after",
+        "during"
+       ],
+       "a": 0,
+       "w": "以前 marks a point earlier than the reference time."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1253,6 +2165,63 @@ window.VEXA.zh = {
         "zui",
         "zuì"
        ]
+      }
+     ]
+    },
+    {
+     "t": "程度补语 Degree complements",
+     "intro": "得 de links a verb to how well it is done.",
+     "pts": [
+      "他说得很好 tā shuō de hěn hǎo — he speaks very well.",
+      "The 得 phrase describes the verb."
+     ],
+     "ex": [
+      [
+       "她跑得很快。",
+       "tā pǎo de hěn kuài — she runs fast."
+      ],
+      [
+       "你写得很好。",
+       "nǐ xiě de hěn hǎo — you write very well."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "得 links the verb to...",
+       "o": [
+        "how it is done",
+        "who does it",
+        "when"
+       ],
+       "a": 0,
+       "w": "得 introduces the description of the action."
+      },
+      {
+       "q": "跑得很快 means...",
+       "o": [
+        "runs fast",
+        "runs slowly",
+        "cannot run"
+       ],
+       "a": 0,
+       "w": "快 is fast; 得 attaches it to 跑."
+      },
+      {
+       "q": "Type the pinyin for 快 (fast).",
+       "ans": [
+        "kuai",
+        "kuài"
+       ]
+      },
+      {
+       "q": "Which word marks the complement?",
+       "o": [
+        "得",
+        "的",
+        "地"
+       ],
+       "a": 0,
+       "w": "得 is the structural particle for complements."
       }
      ]
     }
@@ -1309,6 +2278,63 @@ window.VEXA.zh = {
         "to ask"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "描述变化 Describing trends",
+     "intro": "Words that describe change over time.",
+     "pts": [
+      "增加 zēngjiā increase, 减少 jiǎnshǎo decrease.",
+      "稳定 wěndìng stable, 最高 zuìgāo the peak."
+     ],
+     "ex": [
+      [
+       "销售增加了百分之十。",
+       "xiāoshòu zēngjiā le bǎifēnzhī shí — sales rose by ten percent."
+      ],
+      [
+       "价格稳定了一年。",
+       "jiàgé wěndìng le yì nián — prices stayed stable for a year."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "减少 means...",
+       "o": [
+        "decrease",
+        "increase",
+        "stay"
+       ],
+       "a": 0,
+       "w": "减少 is to become less; 增加 is to become more."
+      },
+      {
+       "q": "稳定 means...",
+       "o": [
+        "stable",
+        "rising",
+        "falling"
+       ],
+       "a": 0,
+       "w": "稳定 means unchanged, holding steady."
+      },
+      {
+       "q": "Type the pinyin for 增加 (increase).",
+       "ans": [
+        "zengjia",
+        "zēngjiā"
+       ]
+      },
+      {
+       "q": "百分之十 means...",
+       "o": [
+        "ten percent",
+        "ten times",
+        "ten points"
+       ],
+       "a": 0,
+       "w": "百分之 is the percent marker."
       }
      ]
     }
@@ -1369,6 +2395,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "看论证 Spotting a weak argument",
+     "intro": "A weak argument slides from one claim to another without support.",
+     "pts": [
+      "Check that the evidence is about the same claim.",
+      "Beware of 大家都知道 and 很明显."
+     ],
+     "ex": [
+      [
+       "大家都知道新系统更快，所以我们应该采用。",
+       "dàjiā dōu zhīdào xīn xìtǒng gèng kuài, suǒyǐ wǒmen yīnggāi cǎiyòng — everyone knows the new system is faster, so we should adopt it."
+      ],
+      [
+       "销售下降是在改版之后，所以改版是原因。",
+       "xiāoshòu xiàjiàng shì zài gǎibǎn zhīhòu, suǒyǐ gǎibǎn shì yuányīn — sales fell after the redesign, so the redesign is the cause."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "大家都知道 is...",
+       "o": [
+        "an assertion, not evidence",
+        "proof",
+        "a statistic"
+       ],
+       "a": 0,
+       "w": "Widespread belief is still a claim, not proof."
+      },
+      {
+       "q": "One event after another...",
+       "o": [
+        "does not prove cause",
+        "always proves cause",
+        "is a definition"
+       ],
+       "a": 0,
+       "w": "Sequence in time alone does not establish causation."
+      },
+      {
+       "q": "Type the pinyin for 证据 (evidence).",
+       "ans": [
+        "zhengju",
+        "zhèngjù"
+       ]
+      },
+      {
+       "q": "Weak arguments often...",
+       "o": [
+        "change the subject quietly",
+        "cite data",
+        "use sources"
+       ],
+       "a": 0,
+       "w": "Quiet subject changes hide the missing support."
+      }
+     ]
     }
    ],
    "writing": [
@@ -1421,6 +2504,63 @@ window.VEXA.zh = {
         "pipingzhe",
         "pīpíngzhě"
        ]
+      }
+     ]
+    },
+    {
+     "t": "写摘要 Writing a summary",
+     "intro": "A summary keeps the claims and drops the examples.",
+     "pts": [
+      "One sentence per main point.",
+      "Reporting verbs: 认为, 表明, 声称, 显示."
+     ],
+     "ex": [
+      [
+       "报告认为远程工作提高效率，但给新员工压力。",
+       "bàogào rènwéi yuǎnchéng gōngzuò tígāo xiàolǜ, dàn gěi xīn yuángōng yālì — the report argues remote work raises productivity but strains new staff."
+      ],
+      [
+       "数据显示趋势在放缓。",
+       "shùjù xiǎnshì qūshì zài fànghuǎn — the data shows the trend is slowing."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A summary keeps...",
+       "o": [
+        "the main claims",
+        "every example",
+        "quotations"
+       ],
+       "a": 0,
+       "w": "Examples are detail; the claim is the point."
+      },
+      {
+       "q": "显示 is...",
+       "o": [
+        "cautious reporting",
+        "a denial",
+        "a question"
+       ],
+       "a": 0,
+       "w": "显示 reports what the data shows without overclaiming."
+      },
+      {
+       "q": "Type the pinyin for 摘要 (summary).",
+       "ans": [
+        "zhaiyao",
+        "zhāiyào"
+       ]
+      },
+      {
+       "q": "Which belongs in a summary?",
+       "o": [
+        "The main point",
+        "A long example",
+        "A joke"
+       ],
+       "a": 0,
+       "w": "Only the main point survives compression."
       }
      ]
     }
@@ -1479,6 +2619,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "听语气 Listening for tone",
+     "intro": "Tone carries meaning: a flat 还行 can mean it is not good.",
+     "pts": [
+      "Hedges: 可能 kěnéng maybe, 好像 hǎoxiàng seems.",
+      "Hesitation before an opinion often signals doubt."
+     ],
+     "ex": [
+      [
+       "还行吧。",
+       "hái xíng ba — it is okay, without enthusiasm."
+      ],
+      [
+       "可能吧。",
+       "kěnéng ba — maybe, meaning probably not."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "还行吧 often signals...",
+       "o": [
+        "mild doubt",
+        "strong approval",
+        "anger"
+       ],
+       "a": 0,
+       "w": "The flat tone and 吧 soften it into faint praise."
+      },
+      {
+       "q": "好像 means...",
+       "o": [
+        "seems",
+        "certainly",
+        "never"
+       ],
+       "a": 0,
+       "w": "好像 marks an impression, not a fact."
+      },
+      {
+       "q": "Type the pinyin for 可能 (maybe).",
+       "ans": [
+        "keneng",
+        "kěnéng"
+       ]
+      },
+      {
+       "q": "A hedge is used to...",
+       "o": [
+        "soften a claim",
+        "shout",
+        "repeat"
+       ],
+       "a": 0,
+       "w": "Hedges reduce the force of a statement."
+      }
+     ]
     }
    ],
    "speaking": [
@@ -1535,6 +2732,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "委婉请求 Hedging requests",
+     "intro": "Soften the request so it can be refused politely.",
+     "pts": [
+      "能不能...？néng bu néng could you.",
+      "方便的话 fāngbiàn de huà if convenient."
+     ],
+     "ex": [
+      [
+       "能不能星期四前发给我？",
+       "néng bu néng xīngqīsì qián fā gěi wǒ — could you send it before Thursday?"
+      ],
+      [
+       "如果不方便，星期五也可以。",
+       "rúguǒ bù fāngbiàn, xīngqīwǔ yě kěyǐ — if not convenient, Friday also works."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "能不能 makes a request...",
+       "o": [
+        "softer",
+        "rude",
+        "longer only"
+       ],
+       "a": 0,
+       "w": "The question form leaves room to decline."
+      },
+      {
+       "q": "方便的话 means...",
+       "o": [
+        "if convenient",
+        "right now",
+        "never"
+       ],
+       "a": 0,
+       "w": "的话 marks the condition, so it means if it is convenient."
+      },
+      {
+       "q": "Type the pinyin for 方便 (convenient).",
+       "ans": [
+        "fangbian",
+        "fāngbiàn"
+       ]
+      },
+      {
+       "q": "Offering an alternative makes a request...",
+       "o": [
+        "easier to accept",
+        "rude",
+        "unclear"
+       ],
+       "a": 0,
+       "w": "A second option gives the other side a way to say yes."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1587,6 +2841,63 @@ window.VEXA.zh = {
         "jiu",
         "jiù"
        ]
+      }
+     ]
+    },
+    {
+     "t": "结果补语 Result complements",
+     "intro": "A result complement says how an action ended.",
+     "pts": [
+      "看完 kàn wán finish reading, 做好 zuò hǎo do it properly.",
+      "The complement follows the verb."
+     ],
+     "ex": [
+      [
+       "我吃完了。",
+       "wǒ chī wán le — I finished eating."
+      ],
+      [
+       "作业做好了吗？",
+       "zuòyè zuò hǎo le ma — is the homework done properly?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "完 in 吃完 means...",
+       "o": [
+        "finished",
+        "started",
+        "half"
+       ],
+       "a": 0,
+       "w": "完 marks completion of the action."
+      },
+      {
+       "q": "好 in 做好 means...",
+       "o": [
+        "properly, done",
+        "badly",
+        "again"
+       ],
+       "a": 0,
+       "w": "好 as a complement means done well or completed."
+      },
+      {
+       "q": "Type the pinyin for 作业 (homework).",
+       "ans": [
+        "zuoye",
+        "zuòyè"
+       ]
+      },
+      {
+       "q": "The complement comes...",
+       "o": [
+        "after the verb",
+        "before it",
+        "at the end of the sentence"
+       ],
+       "a": 0,
+       "w": "Result complements sit right after the verb."
       }
      ]
     }
@@ -1643,6 +2954,63 @@ window.VEXA.zh = {
         "boss"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "工作与钱 Work and money",
+     "intro": "Precise words for professional situations.",
+     "pts": [
+      "预算 yùsuàn budget, 收入 shōurù revenue, 利润 lìrùn profit.",
+      "截止日期 jiézhǐ rìqī deadline, 客户 kèhù client."
+     ],
+     "ex": [
+      [
+       "我们需要谈预算。",
+       "wǒmen xūyào tán yùsuàn — we need to discuss the budget."
+      ],
+      [
+       "利润比去年低。",
+       "lìrùn bǐ qùnián dī — profit is lower than last year."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "利润 is...",
+       "o": [
+        "profit",
+        "revenue",
+        "tax"
+       ],
+       "a": 0,
+       "w": "利润 is what is left after costs; 收入 is income."
+      },
+      {
+       "q": "客户 means...",
+       "o": [
+        "client",
+        "colleague",
+        "boss"
+       ],
+       "a": 0,
+       "w": "客户 is the customer or client."
+      },
+      {
+       "q": "Type the pinyin for 预算 (budget).",
+       "ans": [
+        "yusuan",
+        "yùsuàn"
+       ]
+      },
+      {
+       "q": "低 means...",
+       "o": [
+        "low",
+        "high",
+        "equal"
+       ],
+       "a": 0,
+       "w": "低 is low; the opposite is 高."
       }
      ]
     }
@@ -1703,6 +3071,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "读言外之意 Reading between the lines",
+     "intro": "Advanced reading notices what the writer does not say.",
+     "pts": [
+      "Track stance through hedges like 据说 jùshuō reportedly.",
+      "Separate reported claims from the writer's own view."
+     ],
+     "ex": [
+      [
+       "这个方案据说是创新的，但还没有测试。",
+       "zhège fāng'àn jùshuō shì chuàngxīn de, dàn hái méiyǒu cèshì — reportedly innovative, but untested."
+      ],
+      [
+       "很少有人会否认改革的必要。",
+       "hěn shǎo yǒu rén huì fǒurèn gǎigé de bìyào — few would deny the need for reform."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "据说 signals...",
+       "o": [
+        "a reported claim",
+        "a proven fact",
+        "the writer's view"
+       ],
+       "a": 0,
+       "w": "据说 reports what others say, without endorsing it."
+      },
+      {
+       "q": "还没有测试 implies...",
+       "o": [
+        "unproven",
+        "tested",
+        "failed"
+       ],
+       "a": 0,
+       "w": "It has not been tested, so it is unproven, not failed."
+      },
+      {
+       "q": "Type the pinyin for 改革 (reform).",
+       "ans": [
+        "gaige",
+        "gǎigé"
+       ]
+      },
+      {
+       "q": "很少有人会否认 is...",
+       "o": [
+        "rhetorical framing",
+        "a statistic",
+        "a quotation"
+       ],
+       "a": 0,
+       "w": "It frames a claim as obvious rather than proving it."
+      }
+     ]
     }
    ],
    "writing": [
@@ -1759,6 +3184,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "语体 Register",
+     "intro": "The same idea has a formal and an informal version.",
+     "pts": [
+      "Informal 联系我 liánxì wǒ, formal 请与我们联系 qǐng yǔ wǒmen liánxì.",
+      "Cut empty phrases."
+     ],
+     "ex": [
+      [
+       "很遗憾地通知您，职位已满。",
+       "hěn yíhàn de tōngzhī nín, zhíwèi yǐ mǎn — we regret to inform you the position is filled."
+      ],
+      [
+       "抱歉，工作没了。",
+       "bàoqiàn, gōngzuò méi le — sorry, the job is gone."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Which is more formal?",
+       "o": [
+        "联系我",
+        "请与我们联系",
+        "找我"
+       ],
+       "a": 1,
+       "w": "请 and 我们 raise the register above a bare imperative."
+      },
+      {
+       "q": "您 is...",
+       "o": [
+        "polite you",
+        "plural you",
+        "third person"
+       ],
+       "a": 0,
+       "w": "您 shows respect to a single listener."
+      },
+      {
+       "q": "Type the pinyin for 请 (please).",
+       "ans": [
+        "qing",
+        "qǐng"
+       ]
+      },
+      {
+       "q": "Cutting empty phrases makes writing...",
+       "o": [
+        "clearer",
+        "ruder",
+        "less accurate"
+       ],
+       "a": 0,
+       "w": "Fewer empty words leave the meaning exposed."
+      }
+     ]
     }
    ],
    "listening": [
@@ -1811,6 +3293,63 @@ window.VEXA.zh = {
         "zongzhi",
         "zǒngzhī"
        ]
+      }
+     ]
+    },
+    {
+     "t": "听讲座 Following a lecture",
+     "intro": "Lectures are structured by signposts.",
+     "pts": [
+      "首先 shǒuxiān firstly, 然而 rán'ér however, 总之 zǒngzhī in short.",
+      "Speakers slow down before the key point."
+     ],
+     "ex": [
+      [
+       "然而，证据很薄弱。",
+       "rán'ér, zhèngjù hěn bóruò — however, the evidence is thin."
+      ],
+      [
+       "总之，三个因素很重要。",
+       "zǒngzhī, sān gè yīnsù hěn zhòngyào — in short, three factors matter."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "然而 signals...",
+       "o": [
+        "a qualification",
+        "a new topic",
+        "the end"
+       ],
+       "a": 0,
+       "w": "然而 turns the argument with a qualification."
+      },
+      {
+       "q": "总之 introduces...",
+       "o": [
+        "a summary",
+        "an example",
+        "a question"
+       ],
+       "a": 0,
+       "w": "总之 gathers the points into a conclusion."
+      },
+      {
+       "q": "Type the pinyin for 首先 (firstly).",
+       "ans": [
+        "shouxian",
+        "shǒuxiān"
+       ]
+      },
+      {
+       "q": "A lecture signpost helps you...",
+       "o": [
+        "follow the structure",
+        "memorise words",
+        "ignore detail"
+       ],
+       "a": 0,
+       "w": "Signposts mark the shape of the argument."
       }
      ]
     }
@@ -1867,6 +3406,63 @@ window.VEXA.zh = {
        ]
       }
      ]
+    },
+    {
+     "t": "演讲 Presenting",
+     "intro": "A short talk needs three moves: signpost, develop, close.",
+     "pts": [
+      "Tell them what you will say, say it, say what you said.",
+      "Pause after each key claim."
+     ],
+     "ex": [
+      [
+       "我会讲两点：成本和进度。",
+       "wǒ huì jiǎng liǎng diǎn: chéngběn hé jìndù — I will cover two points: cost and timing."
+      ],
+      [
+       "这让我进入第二点。",
+       "zhè ràng wǒ jìnrù dì èr diǎn — that brings me to my second point."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A good transition is...",
+       "o": [
+        "这让我进入第二点",
+        "随便",
+        "好了"
+       ],
+       "a": 0,
+       "w": "The transition names the move to the next point."
+      },
+      {
+       "q": "Pausing after a claim...",
+       "o": [
+        "lets it land",
+        "wastes time",
+        "confuses"
+       ],
+       "a": 0,
+       "w": "Silence gives the audience time to absorb the claim."
+      },
+      {
+       "q": "Type the pinyin for 成本 (cost).",
+       "ans": [
+        "chengben",
+        "chéngběn"
+       ]
+      },
+      {
+       "q": "Signposting means...",
+       "o": [
+        "telling the audience the plan",
+        "speaking fast",
+        "reading slides"
+       ],
+       "a": 0,
+       "w": "Signposts announce the structure before the content."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1919,6 +3515,63 @@ window.VEXA.zh = {
         "bei",
         "bèi"
        ]
+      }
+     ]
+    },
+    {
+     "t": "被字句 The passive with 被",
+     "intro": "被 marks the passive and often carries a sense of something happening to you.",
+     "pts": [
+      "票被取消了 piào bèi qǔxiāo le — the ticket was cancelled.",
+      "The doer can be added after 被."
+     ],
+     "ex": [
+      [
+       "报告上周被发表了。",
+       "bàogào shàng zhōu bèi fābiǎo le — the report was published last week."
+      ],
+      [
+       "我的手机被偷了。",
+       "wǒ de shǒujī bèi tōu le — my phone was stolen."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "被 marks...",
+       "o": [
+        "the passive",
+        "the past",
+        "a question"
+       ],
+       "a": 0,
+       "w": "被 turns the sentence round so the object leads."
+      },
+      {
+       "q": "被偷了 means...",
+       "o": [
+        "was stolen",
+        "was found",
+        "was bought"
+       ],
+       "a": 0,
+       "w": "偷 is to steal, so 被偷 is was stolen."
+      },
+      {
+       "q": "Type the pinyin for 取消 (cancel).",
+       "ans": [
+        "quxiao",
+        "qǔxiāo"
+       ]
+      },
+      {
+       "q": "被 sentences often carry...",
+       "o": [
+        "a sense of misfortune",
+        "a compliment",
+        "a question"
+       ],
+       "a": 0,
+       "w": "The construction usually reports something unwelcome."
       }
      ]
     }
@@ -1974,6 +3627,63 @@ window.VEXA.zh = {
         "never"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "细微差别 Nuance",
+     "intro": "Words that let you be exact about degree and certainty.",
+     "pts": [
+      "似乎 sìhū seemingly, 基本上 jīběnshang basically.",
+      "略微 lüèwēi slightly, 必然 bìrán inevitably."
+     ],
+     "ex": [
+      [
+       "似乎成功了，其实没有。",
+       "sìhū chénggōng le, qíshí méiyǒu — it seems to have worked, in fact it did not."
+      ],
+      [
+       "成本略微下降。",
+       "chéngběn lüèwēi xiàjiàng — costs fell slightly."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "似乎 means...",
+       "o": [
+        "seemingly",
+        "certainly",
+        "rarely"
+       ],
+       "a": 0,
+       "w": "似乎 reports appearance, not fact."
+      },
+      {
+       "q": "略微 means...",
+       "o": [
+        "slightly",
+        "greatly",
+        "never"
+       ],
+       "a": 0,
+       "w": "略微 marks a small degree."
+      },
+      {
+       "q": "Type the pinyin for 必然 (inevitably).",
+       "ans": [
+        "biran",
+        "bìrán"
+       ]
+      },
+      {
+       "q": "基本上 means...",
+       "o": [
+        "basically",
+        "exactly",
+        "never"
+       ],
+       "a": 0,
+       "w": "基本上 gives the broad position, not the detail."
       }
      ]
     }
@@ -2032,6 +3742,63 @@ window.VEXA.zh = {
        ]
       }
      ]
+    },
+    {
+     "t": "读合同条款 Reading a contract clause",
+     "intro": "Clauses hide conditions inside conditions. Find the subject, the verb, the exception.",
+     "pts": [
+      "Look for 前提是, 条件是, 除非.",
+      "One clause, one obligation."
+     ],
+     "ex": [
+      [
+       "付款须在三十天内完成，前提是发票无误。",
+       "fùkuǎn xū zài sānshí tiān nèi wánchéng, qiántí shì fāpiào wúwù — payment within 30 days, provided the invoice is correct."
+      ],
+      [
+       "租客可以转租，条件是房东书面同意。",
+       "zūkè kěyǐ zhuǎnzū, tiáojiàn shì fángdōng shūmiàn tóngyì — the tenant may sublet, on the landlord's written consent."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "前提是 introduces...",
+       "o": [
+        "a condition",
+        "an example",
+        "a definition"
+       ],
+       "a": 0,
+       "w": "前提 is the premise the obligation depends on."
+      },
+      {
+       "q": "除非 means...",
+       "o": [
+        "unless",
+        "because",
+        "therefore"
+       ],
+       "a": 0,
+       "w": "除非 sets the exception that cancels the rule."
+      },
+      {
+       "q": "Type the pinyin for 条款 (clause).",
+       "ans": [
+        "tiaokuan",
+        "tiáokuǎn"
+       ]
+      },
+      {
+       "q": "须 means...",
+       "o": [
+        "must",
+        "may",
+        "never"
+       ],
+       "a": 0,
+       "w": "须 is a formal must."
+      }
+     ]
     }
    ],
    "writing": [
@@ -2088,6 +3855,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "写执行摘要 Writing an executive summary",
+     "intro": "The summary is the page read by anyone who reads only one page.",
+     "pts": [
+      "Situation, finding, recommendation, risk.",
+      "No new information after the summary."
+     ],
+     "ex": [
+      [
+       "我们建议推迟发布两周以修复支付。",
+       "wǒmen jiànyì tuīchí fābù liǎng zhōu yǐ xiūfù zhīfù — we recommend delaying the launch two weeks to fix payments."
+      ],
+      [
+       "主要风险是竞争对手先上线。",
+       "zhǔyào fēngxiǎn shì jìngzhēng duìshǒu xiān shàngxiàn — the main risk is a competitor shipping first."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "An executive summary contains...",
+       "o": [
+        "the recommendation",
+        "every detail",
+        "the appendix"
+       ],
+       "a": 0,
+       "w": "The recommendation is the payload; detail belongs in the body."
+      },
+      {
+       "q": "建议 means...",
+       "o": [
+        "recommend",
+        "refuse",
+        "delay"
+       ],
+       "a": 0,
+       "w": "建议 is to suggest or recommend."
+      },
+      {
+       "q": "Type the pinyin for 风险 (risk).",
+       "ans": [
+        "fengxian",
+        "fēngxiǎn"
+       ]
+      },
+      {
+       "q": "A recommendation should be...",
+       "o": [
+        "specific",
+        "general",
+        "emotional"
+       ],
+       "a": 0,
+       "w": "Specific recommendations can be acted on."
+      }
+     ]
     }
    ],
    "listening": [
@@ -2140,6 +3964,63 @@ window.VEXA.zh = {
         "yisi",
         "yìsi"
        ]
+      }
+     ]
+    },
+    {
+     "t": "听谈判 Listening to a negotiation",
+     "intro": "In negotiation the conditional carries the offer.",
+     "pts": [
+      "如果 nǐmen... 我们就...",
+      "Listen for the trade, not the words."
+     ],
+     "ex": [
+      [
+       "如果你们能签一年，我们可以降价。",
+       "rúguǒ nǐmen néng qiān yì nián, wǒmen kěyǐ jiàngjià — if you sign for a year, we can reduce the price."
+      ],
+      [
+       "这样可以，前提是五月交货。",
+       "zhèyàng kěyǐ, qiántí shì wǔ yuè jiāohuò — that works, provided delivery in May."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A conditional in negotiation signals...",
+       "o": [
+        "an offer",
+        "a refusal",
+        "a greeting"
+       ],
+       "a": 0,
+       "w": "The if-clause is the price of the offer."
+      },
+      {
+       "q": "前提是 means...",
+       "o": [
+        "provided that",
+        "because",
+        "never"
+       ],
+       "a": 0,
+       "w": "前提是 states the condition attached to agreement."
+      },
+      {
+       "q": "Type the pinyin for 降价 (reduce price).",
+       "ans": [
+        "jiangjia",
+        "jiàngjià"
+       ]
+      },
+      {
+       "q": "这样可以 means...",
+       "o": [
+        "that works",
+        "that fails",
+        "not sure"
+       ],
+       "a": 0,
+       "w": "可以 is acceptable, so it means it works."
       }
      ]
     }
@@ -2198,6 +4079,63 @@ window.VEXA.zh = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "拒绝而不伤人 Refusing without damage",
+     "intro": "Refuse the request, keep the relationship, offer an alternative.",
+     "pts": [
+      "Acknowledge, decline clearly, redirect.",
+      "Never leave a maybe that is really a no."
+     ],
+     "ex": [
+      [
+       "这个月我不能接，可以让小王做，或者六月开始。",
+       "zhège yuè wǒ bù néng jiē, kěyǐ ràng Xiǎo Wáng zuò, huòzhě liù yuè kāishǐ — I cannot take it this month; Xiao Wang could, or we start in June."
+      ],
+      [
+       "这不是我们做的，但这是我们可以做的。",
+       "zhè bú shì wǒmen zuò de, dàn zhè shì wǒmen kěyǐ zuò de — that is not what we do, but this is what we can do."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A good refusal...",
+       "o": [
+        "is clear and offers an alternative",
+        "is vague",
+        "blames someone"
+       ],
+       "a": 0,
+       "w": "Clarity plus an alternative keeps the relationship intact."
+      },
+      {
+       "q": "A maybe that means no is...",
+       "o": [
+        "damaging",
+        "polite",
+        "clear"
+       ],
+       "a": 0,
+       "w": "It leaves the other side waiting for nothing."
+      },
+      {
+       "q": "Type the pinyin for 拒绝 (refuse).",
+       "ans": [
+        "jujue",
+        "jùjué"
+       ]
+      },
+      {
+       "q": "或者 means...",
+       "o": [
+        "or",
+        "and",
+        "but"
+       ],
+       "a": 0,
+       "w": "或者 offers an alternative."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -2250,6 +4188,63 @@ window.VEXA.zh = {
         "zuotian",
         "zuótiān"
        ]
+      }
+     ]
+    },
+    {
+     "t": "是...的 Emphasis",
+     "intro": "是...的 highlights the detail that matters: when, where or how.",
+     "pts": [
+      "我是昨天来的 wǒ shì zuótiān lái de — it was yesterday that I came.",
+      "The detail sits between 是 and 的."
+     ],
+     "ex": [
+      [
+       "他是坐火车去的。",
+       "tā shì zuò huǒchē qù de — he went by train."
+      ],
+      [
+       "我们是上个月开始的。",
+       "wǒmen shì shàng gè yuè kāishǐ de — we started last month."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "是...的 emphasises...",
+       "o": [
+        "a detail like time or manner",
+        "a question",
+        "a plural"
+       ],
+       "a": 0,
+       "w": "The frame lifts out one detail for focus."
+      },
+      {
+       "q": "他是坐火车去的 means...",
+       "o": [
+        "he went by train",
+        "he bought a train",
+        "he missed the train"
+       ],
+       "a": 0,
+       "w": "坐火车 is the manner of going."
+      },
+      {
+       "q": "Type the pinyin for 强调 (emphasise).",
+       "ans": [
+        "qiangdiao",
+        "qiángdiào"
+       ]
+      },
+      {
+       "q": "The emphasised detail sits...",
+       "o": [
+        "between 是 and 的",
+        "at the end only",
+        "before the subject"
+       ],
+       "a": 0,
+       "w": "The frame wraps the detail it highlights."
       }
      ]
     }
@@ -2306,6 +4301,63 @@ window.VEXA.zh = {
         "to be quick"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "成语 Idioms",
+     "intro": "Four-character idioms carry a whole story in four syllables.",
+     "pts": [
+      "一举两得 yìjǔ liǎngdé one move, two gains.",
+      "画蛇添足 huà shé tiān zú ruining something by overdoing it."
+     ],
+     "ex": [
+      [
+       "这样一举两得。",
+       "zhèyàng yìjǔ liǎngdé — that way we get two gains from one move."
+      ],
+      [
+       "别画蛇添足了。",
+       "bié huà shé tiān zú le — do not spoil it by overdoing it."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "一举两得 means...",
+       "o": [
+        "one move, two gains",
+        "two losses",
+        "a long journey"
+       ],
+       "a": 0,
+       "w": "一举 is one action, 两得 two gains."
+      },
+      {
+       "q": "画蛇添足 warns against...",
+       "o": [
+        "overdoing it",
+        "starting late",
+        "speaking softly"
+       ],
+       "a": 0,
+       "w": "Adding legs to a snake ruins the drawing."
+      },
+      {
+       "q": "Type the pinyin for 成语 (idiom).",
+       "ans": [
+        "chengyu",
+        "chéngyǔ"
+       ]
+      },
+      {
+       "q": "Idioms usually carry...",
+       "o": [
+        "a judgement or lesson",
+        "a number",
+        "a question"
+       ],
+       "a": 0,
+       "w": "Most chengyu compress a moral or a warning."
       }
      ]
     }
