@@ -7,7 +7,7 @@
     { id: 'zh', name: 'Chinese', native: '\u4E2D\u6587', flag: '\uD83C\uDDE8\uD83C\uDDF3', rtl: false },
     { id: 'de', name: 'German', native: 'Deutsch', flag: '\uD83C\uDDE9\uD83C\uDDEA', rtl: false }
   ];
-  var SPEECH = { en: 'en-GB', ar: 'ar-SA', zh: 'zh-CN', de: 'de-DE' };
+  var SPEECH = { en: 'en-GB', ar: 'ar-EG', zh: 'zh-CN', de: 'de-DE', fr: 'fr-FR', es: 'es-ES' };
   var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var SECTIONS = [
     { id: 'reading', label: 'Reading', ico: '\u25A4' },
@@ -166,7 +166,7 @@
     document.getElementById('sheet-body').innerHTML = esc(body) +
       (sentence ? '<div class="sent">In this sentence: <b>' + esc(sentence) + '</b><br>' + esc(translation) + '</div>' : '');
     var say = document.getElementById('sheet-say');
-    say.onclick = function () { speak(word, lang); };
+    say.onclick = function () { speak(word, lang, say); };
     sheet.hidden = false;
   }
   document.getElementById('sheet-close').onclick = function () { sheet.hidden = true; };
@@ -196,21 +196,92 @@
     return out;
   }
   view.addEventListener('click', function (e) {
+    var sayBtn = e.target.closest ? e.target.closest('[data-say]') : null;
+    if (sayBtn) { speak(sayBtn.getAttribute('data-say'), view.getAttribute('data-lang'), sayBtn); return; }
     var el = e.target.closest ? e.target.closest('[data-w]') : null;
     if (el) {
       openSheet(el.getAttribute('data-w'), view.getAttribute('data-lang'), el.getAttribute('data-sent'), el.getAttribute('data-tr'));
     }
   });
 
-  function speak(text, langId) {
+  /* ---------- speech ---------- */
+  var VOICES = [];
+  var VOICE_WAITERS = [];
+  var LANG_NAME = { en: 'English', ar: 'Arabic', zh: 'Chinese', de: 'German', fr: 'French', es: 'Spanish' };
+  function readVoices() {
     try {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text);
-      u.lang = SPEECH[langId] || 'en-GB';
-      u.rate = 0.9;
-      window.speechSynthesis.speak(u);
-    } catch (e) {}
+      VOICES = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
+    } catch (e) { VOICES = []; }
+    if (VOICES.length) {
+      var w = VOICE_WAITERS.slice(); VOICE_WAITERS.length = 0;
+      w.forEach(function (fn) { try { fn(); } catch (e) {} });
+    }
+  }
+  if ('speechSynthesis' in window) {
+    readVoices();
+    try { window.speechSynthesis.addEventListener('voiceschanged', readVoices); } catch (e) {
+      try { window.speechSynthesis.onvoiceschanged = readVoices; } catch (e2) {}
+    }
+  }
+  function pickVoice(tag) {
+    var want = String(tag).toLowerCase(), base = want.split('-')[0], loose = null;
+    for (var i = 0; i < VOICES.length; i++) {
+      var v = VOICES[i], vl = String(v.lang || '').toLowerCase();
+      if (vl === want) return v;
+      if (!loose && vl.split('-')[0] === base) loose = v;
+    }
+    return loose;
+  }
+  function sayNotice(btn, msg) {
+    if (!btn || !btn.parentNode) return;
+    var old = btn.parentNode.querySelector('.say-note');
+    if (old) old.parentNode.removeChild(old);
+    var n = document.createElement('div');
+    n.className = 'say-note';
+    n.setAttribute('role', 'status');
+    n.textContent = msg;
+    btn.parentNode.appendChild(n);
+    clearTimeout(btn.__noteTimer);
+    btn.__noteTimer = setTimeout(function () {
+      if (n.parentNode) n.parentNode.removeChild(n);
+    }, 9000);
+  }
+  function speak(text, langId, btn) {
+    var tag = SPEECH[langId] || 'en-GB';
+    var name = LANG_NAME[langId] || langId;
+    if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
+      sayNotice(btn, 'This browser cannot speak. Read it instead: ' + text);
+      return;
+    }
+    var synth = window.speechSynthesis;
+    var attempt = function () {
+      var v = pickVoice(tag);
+      if (!v) {
+        sayNotice(btn, 'No ' + name + ' voice on this device. Read it instead: ' + text);
+        return;
+      }
+      try {
+        synth.cancel();
+        var u = new window.SpeechSynthesisUtterance(text);
+        u.voice = v;
+        u.lang = v.lang || tag;
+        u.rate = 0.9;
+        u.onerror = function (ev) {
+          var why = (ev && ev.error) ? ev.error : 'failed';
+          if (why === 'interrupted' || why === 'canceled') return;
+          sayNotice(btn, 'Speech ' + why + ' on this device. Read it instead: ' + text);
+        };
+        synth.speak(u);
+      } catch (e) {
+        sayNotice(btn, 'Speech failed on this device. Read it instead: ' + text);
+      }
+    };
+    if (VOICES.length) { attempt(); return; }
+    var fired = false;
+    var go = function () { if (fired) return; fired = true; attempt(); };
+    VOICE_WAITERS.push(go);
+    readVoices();
+    setTimeout(go, 1200);
   }
 
   var BADGES = [
