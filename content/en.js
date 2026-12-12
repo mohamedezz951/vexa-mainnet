@@ -14,11 +14,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I drink water.",
-       "Subject I, verb drink, object water."
+       "Water is what I drink."
       ],
       [
        "She lives in Cairo.",
-       "Subject she, verb lives, place Cairo."
+       "Cairo is where she lives."
       ]
      ],
      "quiz": [
@@ -246,7 +246,7 @@ window.VEXA.en = {
       ],
       [
        "She is young but very skilled.",
-       "but shows contrast."
+       "She is young; even so, she is very skilled."
       ]
      ],
      "quiz": [
@@ -300,7 +300,7 @@ window.VEXA.en = {
       ],
       [
        "I study English every evening.",
-       "Subject, verb, time."
+       "Every evening I study English."
       ]
      ],
      "quiz": [
@@ -355,11 +355,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I want COFFEE, not tea.",
-       "The stress is on coffee."
+       "Coffee is what I want; tea is not."
       ],
       [
        "She works in a HOTEL.",
-       "The stress is on hotel."
+       "A hotel is where she works."
       ]
      ],
      "quiz": [
@@ -412,11 +412,11 @@ window.VEXA.en = {
      "ex": [
       [
        "It costs fourteen dollars.",
-       "fourTEEN, not forty."
+       "The price is fourteen dollars."
       ],
       [
        "That will be seven fifty.",
-       "7.50."
+       "The total is seven dollars fifty."
       ]
      ],
      "quiz": [
@@ -472,7 +472,7 @@ window.VEXA.en = {
       ],
       [
        "Please sit down.",
-       "Polite instruction."
+       "The speaker asks you to sit down."
       ]
      ],
      "quiz": [
@@ -531,7 +531,7 @@ window.VEXA.en = {
       ],
       [
        "How are you? I am fine, thank you.",
-       "The standard reply."
+       "A greeting, and a polite reply to it."
       ]
      ],
      "quiz": [
@@ -699,11 +699,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I am from Egypt.",
-       "I + am."
+       "Egypt is my home country."
       ],
       [
        "They are at home.",
-       "They + are."
+       "Home is where they are."
       ]
      ],
      "quiz": [
@@ -810,11 +810,11 @@ window.VEXA.en = {
      "ex": [
       [
        "This chair is free.",
-       "One chair."
+       "The chair is not taken."
       ],
       [
        "These chairs are new.",
-       "More than one."
+       "Several chairs, all of them new."
       ]
      ],
      "quiz": [
@@ -930,7 +930,7 @@ window.VEXA.en = {
       ],
       [
        "I work on Sunday and Monday.",
-       "on with days."
+       "Sunday and Monday are working days for me."
       ]
      ],
      "quiz": [
@@ -1153,7 +1153,7 @@ window.VEXA.en = {
      "ex": [
       [
        "Grilled chicken, served with rice.",
-       "Rice is included."
+       "Chicken grilled, with rice on the side."
       ],
       [
        "All mains include a drink.",
@@ -1212,11 +1212,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Hi Omar, Can we meet tomorrow at 10? Thanks, Sara.",
-       "Greeting, request, thanks."
+       "Sara asks Omar to meet tomorrow at ten."
       ],
       [
        "Dear Sir, I would like to apply for the job.",
-       "Formal opening."
+       "A formal way to apply for the job."
       ]
      ],
      "quiz": [
@@ -1270,11 +1270,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Omar, I will be late. Start without me.",
-       "Clear and short."
+       "The writer will be late and asks Omar to start."
       ],
       [
        "Please call me back today.",
-       "One request only."
+       "The writer asks for a call back today."
       ]
      ],
      "quiz": [
@@ -1445,11 +1445,11 @@ window.VEXA.en = {
      "ex": [
       [
        "My number is oh seven nine, double four, two one.",
-       "Groups of digits."
+       "The phone number is 079 44 21."
       ],
       [
        "It is K for Kilo, A, R, I, M.",
-       "Spelling a name."
+       "The name is spelled K-A-R-I-M."
       ]
      ],
      "quiz": [
@@ -1561,7 +1561,7 @@ window.VEXA.en = {
      "ex": [
       [
        "How much is this shirt?",
-       "Ask the price."
+       "The speaker asks the price of the shirt."
       ],
       [
        "Do you have it in blue?",
@@ -1615,11 +1615,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Excuse me, how do I get to the station?",
-       "Polite opener plus question."
+       "The speaker asks the way to the station."
       ],
       [
        "Go straight and turn left.",
-       "Two instructions."
+       "Straight on, then left."
       ]
      ],
      "quiz": [
@@ -1672,11 +1672,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Last night I watched a film.",
-       "Time phrase first."
+       "I watched a film yesterday evening."
       ],
       [
        "We visited my uncle on Friday.",
-       "Past simple verb."
+       "On Friday we went to see my uncle."
       ]
      ],
      "quiz": [
@@ -1735,7 +1735,7 @@ window.VEXA.en = {
       ],
       [
        "She studied all night.",
-       "study becomes studied."
+       "She spent the whole night studying."
       ]
      ],
      "quiz": [
@@ -1845,11 +1845,11 @@ window.VEXA.en = {
      "ex": [
       [
        "We are going to travel in July.",
-       "A fixed plan."
+       "The trip is planned for July."
       ],
       [
        "He is going to start a course.",
-       "Decision already made."
+       "He has decided to start a course."
       ]
      ],
      "quiz": [
@@ -1959,7 +1959,7 @@ window.VEXA.en = {
      "ex": [
       [
        "I booked a ticket online.",
-       "booked = reserved."
+       "The ticket was booked on the internet."
       ],
       [
        "My luggage is heavy.",
@@ -2077,7 +2077,7 @@ window.VEXA.en = {
      "ex": [
       [
        "The train leaves at 7:40 from platform 3.",
-       "Fact: time and platform."
+       "Departure is 7:40 from platform 3."
       ],
       [
        "Although it rained, the match continued.",
@@ -2192,11 +2192,11 @@ window.VEXA.en = {
      "ex": [
       [
        "First I checked the price. However, the delivery was slow.",
-       "Two connected ideas."
+       "The price was checked first; the delivery was still slow."
       ],
       [
        "It rained, therefore we stayed in.",
-       "therefore shows result."
+       "We stayed in because it rained."
       ]
      ],
      "quiz": [
@@ -2250,7 +2250,7 @@ window.VEXA.en = {
      "ex": [
       [
        "Remote work saves commuting time; therefore, staff start the day fresher.",
-       "Claim plus consequence."
+       "Staff start fresher because they do not commute."
       ],
       [
        "Because the app loads in one second, users stay longer.",
@@ -2309,11 +2309,11 @@ window.VEXA.en = {
      "ex": [
       [
        "So you are saying the price went up?",
-       "Checking understanding."
+       "The listener checks that the price rose."
       ],
       [
        "Sorry, could you repeat that?",
-       "A repair phrase."
+       "The listener asks for the words again."
       ]
      ],
      "quiz": [
@@ -2363,11 +2363,11 @@ window.VEXA.en = {
      "ex": [
       [
        "We had about three hundred visitors.",
-       "Rounded, not exact."
+       "The number of visitors was around 300."
       ],
       [
        "It costs roughly two thousand pounds.",
-       "roughly = approximately."
+       "The cost is about two thousand pounds."
       ]
      ],
      "quiz": [
@@ -2427,7 +2427,7 @@ window.VEXA.en = {
       ],
       [
        "I see your point, but I disagree.",
-       "Polite disagreement."
+       "The speaker disagrees, politely."
       ]
      ],
      "quiz": [
@@ -2480,11 +2480,11 @@ window.VEXA.en = {
      "ex": [
       [
        "The payment failed twice, so I cannot confirm the order.",
-       "Fact then effect."
+       "The order cannot be confirmed because payment failed twice."
       ],
       [
        "Could you resend it before noon?",
-       "A clear request."
+       "The speaker asks for it again before noon."
       ]
      ],
      "quiz": [
@@ -2596,11 +2596,11 @@ window.VEXA.en = {
      "ex": [
       [
        "You must not smoke here.",
-       "It is forbidden."
+       "Smoking here is forbidden."
       ],
       [
        "You do not have to come early.",
-       "It is optional."
+       "Coming early is not required."
       ]
      ],
      "quiz": [
@@ -2769,7 +2769,7 @@ window.VEXA.en = {
      "ex": [
       [
        "Remote work raises productivity, since workers lose less time commuting.",
-       "Claim plus reason."
+       "Productivity rises because commuting time falls."
       ],
       [
        "The data is limited, so the conclusion is cautious.",
@@ -2886,7 +2886,7 @@ window.VEXA.en = {
      "ex": [
       [
        "While the plan is expensive, it saves money within three years.",
-       "Concession then answer."
+       "The plan pays for itself within three years."
       ],
       [
        "Critics argue it is slow; however, the results are reliable.",
@@ -2946,7 +2946,7 @@ window.VEXA.en = {
       ],
       [
        "The data suggests the trend is slowing.",
-       "suggests is cautious."
+       "The trend looks slower, but this is not certain."
       ]
      ],
      "quiz": [
@@ -3002,11 +3002,11 @@ window.VEXA.en = {
      "ex": [
       [
        "That is interesting, I suppose.",
-       "Politely unimpressed."
+       "The speaker is not impressed."
       ],
       [
        "It is fine, really.",
-       "The stress on fine suggests it is not."
+       "The speaker means it is not really fine."
       ]
      ],
      "quiz": [
@@ -3119,11 +3119,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Would you be able to send it by Thursday?",
-       "Soft request."
+       "A soft request to send it by Thursday."
       ],
       [
        "If that is not possible, Friday works too.",
-       "Offering an alternative."
+       "Friday is offered as a fallback."
       ]
      ],
      "quiz": [
@@ -3176,11 +3176,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I understand the concern about cost. What if we start with one team?",
-       "Concede, then propose."
+       "The speaker concedes the cost worry, then proposes a smaller start."
       ],
       [
        "What would need to be true for this to work for you?",
-       "An open question."
+       "The speaker asks what conditions would make it work."
       ]
      ],
      "quiz": [
@@ -3236,7 +3236,7 @@ window.VEXA.en = {
      "ex": [
       [
        "If you finish early, call me.",
-       "Real possibility."
+       "Call me in case you finish early."
       ],
       [
        "Unless we leave now, we will be late.",
@@ -3411,7 +3411,7 @@ window.VEXA.en = {
       ],
       [
        "The forecast was revised twice.",
-       "forecast = prediction."
+       "The forecast changed two times."
       ]
      ],
      "quiz": [
@@ -3585,11 +3585,11 @@ window.VEXA.en = {
      "ex": [
       [
        "We regret to inform you that the position has been filled.",
-       "Formal register."
+       "The job is no longer open."
       ],
       [
        "Sorry, the job is gone.",
-       "Same meaning, informal."
+       "The same news, said casually."
       ]
      ],
      "quiz": [
@@ -3644,11 +3644,11 @@ window.VEXA.en = {
      "ex": [
       [
        "The evidence points to a link, though causation is unproven.",
-       "Calibrated certainty."
+       "There is a link, but the cause is not proven."
       ],
       [
        "This is likely to hold for larger samples.",
-       "A limited claim."
+       "Bigger samples will probably show the same."
       ]
      ],
      "quiz": [
@@ -3703,11 +3703,11 @@ window.VEXA.en = {
      "ex": [
       [
        "Having said that, the evidence is thin.",
-       "Signals a qualification."
+       "The speaker now limits the claim."
       ],
       [
        "To sum up, three factors matter.",
-       "Signals the conclusion."
+       "Three factors are the important ones, in short."
       ]
      ],
      "quiz": [
@@ -3761,7 +3761,7 @@ window.VEXA.en = {
      "ex": [
       [
        "I would push back on the timeline.",
-       "A polite objection."
+       "The speaker objects to the timeline."
       ],
       [
        "So, we are agreed on the first option.",
@@ -3820,11 +3820,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I will cover two points, cost and timing.",
-       "Signposting the structure."
+       "The talk covers cost and timing."
       ],
       [
        "That brings me to my second point.",
-       "Transition."
+       "The speaker moves on to the next point."
       ]
      ],
      "quiz": [
@@ -3875,11 +3875,11 @@ window.VEXA.en = {
      "ex": [
       [
        "We have twenty minutes and one decision to make.",
-       "Aim and limit."
+       "Twenty minutes are left for a single decision."
       ],
       [
        "To summarise: we ship on Friday and review on Monday.",
-       "The close."
+       "Friday is the launch, Monday the review."
       ]
      ],
      "quiz": [
@@ -3935,11 +3935,11 @@ window.VEXA.en = {
      "ex": [
       [
        "The report was published last week.",
-       "Passive, the doer is unimportant."
+       "The report came out last week."
       ],
       [
        "He said he had finished.",
-       "Reported, tense shifts back."
+       "He said his work was already done."
       ]
      ],
      "quiz": [
@@ -3993,7 +3993,7 @@ window.VEXA.en = {
       ],
       [
        "He must have forgotten.",
-       "A confident deduction."
+       "The speaker is sure he forgot."
       ]
      ],
      "quiz": [
@@ -4225,7 +4225,7 @@ window.VEXA.en = {
       ],
       [
        "The tenant may sublet, subject to the landlord's written consent.",
-       "Permission is conditional."
+       "Subletting needs the owner's written permission."
       ]
      ],
      "quiz": [
@@ -4343,7 +4343,7 @@ window.VEXA.en = {
       ],
       [
        "The main risk is a competitor shipping first.",
-       "A named risk."
+       "A rival could launch first."
       ]
      ],
      "quiz": [
@@ -4516,11 +4516,11 @@ window.VEXA.en = {
      "ex": [
       [
        "You are right that cost matters. That is precisely why the delay is expensive.",
-       "Concede then reframe."
+       "Cost matters, and that is exactly why waiting costs more."
       ],
       [
        "So here is the one thing I am asking for today.",
-       "A clear ask."
+       "The speaker states a single request."
       ]
      ],
      "quiz": [
@@ -4574,11 +4574,11 @@ window.VEXA.en = {
      "ex": [
       [
        "I cannot take this on this month. Sara could, or we could start in June.",
-       "Decline and redirect."
+       "The speaker declines this month and offers two alternatives."
       ],
       [
        "That is not something we do, but here is what we can do.",
-       "A clear boundary."
+       "The speaker sets a boundary and offers an option."
       ]
      ],
      "quiz": [
@@ -4638,7 +4638,7 @@ window.VEXA.en = {
       ],
       [
        "Little did they know what followed.",
-       "Literary inversion."
+       "They had no idea what came next."
       ]
      ],
      "quiz": [
@@ -4750,7 +4750,7 @@ window.VEXA.en = {
       ],
       [
        "She raised a concern about the timing.",
-       "raise a concern."
+       "She said the timing worried her."
       ]
      ],
      "quiz": [

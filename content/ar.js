@@ -247,7 +247,7 @@ window.VEXA.ar = {
       ],
       [
        "هي صغيرة لكنها ماهرة.",
-       "but shows contrast."
+       "She is young but she is skilled."
       ]
      ],
      "quiz": [
@@ -302,7 +302,7 @@ window.VEXA.ar = {
       ],
       [
        "أدرس الإنجليزية كل مساء.",
-       "Subject, verb, time."
+       "I study English every evening."
       ]
      ],
      "quiz": [
@@ -357,11 +357,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "أريد قهوة لا شايا.",
-       "The stress is on coffee."
+       "I want coffee, not tea."
       ],
       [
        "هي تعمل في فندق.",
-       "The stress is on hotel."
+       "She works in a hotel."
       ]
      ],
      "quiz": [
@@ -414,11 +414,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "يكلف أربعة عشر جنيها.",
-       "fourteen, not forty."
+       "It costs fourteen pounds."
       ],
       [
        "سيكون سبعة وخمسين.",
-       "57."
+       "It will be fifty-seven."
       ]
      ],
      "quiz": [
@@ -474,7 +474,7 @@ window.VEXA.ar = {
       ],
       [
        "من فضلك اجلس.",
-       "Polite instruction."
+       "Please sit down."
       ]
      ],
      "quiz": [
@@ -534,7 +534,7 @@ window.VEXA.ar = {
       ],
       [
        "كيف حالك؟ أنا بخير، شكرا.",
-       "The standard reply."
+       "How are you? I am fine, thank you."
       ]
      ],
      "quiz": [
@@ -592,7 +592,7 @@ window.VEXA.ar = {
       ],
       [
        "من أين أنت؟",
-       "Wh question."
+       "Where are you from?"
       ]
      ],
      "quiz": [
@@ -642,11 +642,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "هل يمكنني الحصول على شاي من فضلك؟",
-       "The polite request."
+       "Could I have some tea, please?"
       ],
       [
        "ماء فقط، شكرا.",
-       "A simple answer."
+       "Just water, thank you."
       ]
      ],
      "quiz": [
@@ -763,7 +763,7 @@ window.VEXA.ar = {
       ],
       [
        "أكلت تفاحة.",
-       "A single apple."
+       "I ate an apple."
       ]
      ],
      "quiz": [
@@ -816,11 +816,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "هذا كرسي جديد.",
-       "One chair."
+       "This is a new chair."
       ],
       [
        "هؤلاء طلاب جدد.",
-       "More than one."
+       "These are new students."
       ]
      ],
      "quiz": [
@@ -936,7 +936,7 @@ window.VEXA.ar = {
       ],
       [
        "أعمل يوم الأحد والاثنين.",
-       "on with days."
+       "I work on Sunday and Monday."
       ]
      ],
      "quiz": [
@@ -991,7 +991,7 @@ window.VEXA.ar = {
       ],
       [
        "هذا الحذاء أسود.",
-       "A colour predicate."
+       "This shoe is black."
       ]
      ],
      "quiz": [
@@ -1162,7 +1162,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "دجاج مشوي، يُقدم مع الأرز.",
-       "Rice is included."
+       "Grilled chicken, served with rice."
       ],
       [
        "كل طبق رئيسي يشمل مشروبا.",
@@ -1222,11 +1222,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة.",
-       "Greeting, request, thanks."
+       "Hi Omar, shall we meet tomorrow at 10? Thanks, Sara."
       ],
       [
        "حضرة السيد المحترم، أتقدم لطلب الوظيفة.",
-       "Formal opening."
+       "Dear Sir, I am applying for the job."
       ]
      ],
      "quiz": [
@@ -1280,11 +1280,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "عمر، سأتأخر. ابدأ بدوني.",
-       "Clear and short."
+       "Omar, I will be late. Start without me."
       ],
       [
        "من فضلك اتصل بي اليوم.",
-       "One request only."
+       "Please call me today."
       ]
      ],
      "quiz": [
@@ -1455,11 +1455,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد.",
-       "Groups of digits."
+       "My number is zero seven nine, four repeated, two one."
       ],
       [
        "الاسم ك، أ، ر، ي، م.",
-       "Spelling a name."
+       "The name is K, A, R, I, M."
       ]
      ],
      "quiz": [
@@ -1572,7 +1572,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "بكم هذا القميص؟",
-       "Ask the price."
+       "How much is this shirt?"
       ],
       [
        "هل عندك لون أزرق؟",
@@ -1628,11 +1628,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "عذرا، كيف أصل إلى المحطة؟",
-       "Polite opener plus question."
+       "Excuse me, how do I get to the station?"
       ],
       [
        "امش مستقيما ثم انعطف يسارا.",
-       "Two instructions."
+       "Walk straight and then turn left."
       ]
      ],
      "quiz": [
@@ -1685,11 +1685,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "الليلة الماضية شاهدت فيلما.",
-       "Time phrase first."
+       "Last night I watched a film."
       ],
       [
        "زرنا عمي يوم الجمعة.",
-       "Past simple verb."
+       "We visited my uncle on Friday."
       ]
      ],
      "quiz": [
@@ -1803,7 +1803,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "هذا الهاتف أرخص من ذلك.",
-       "Comparative plus من."
+       "This phone is cheaper than that one."
       ],
       [
        "القطار أكثر راحة من الحافلة.",
@@ -1860,11 +1860,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "سوف نسافر في يوليو.",
-       "A fixed plan."
+       "We will travel in July."
       ],
       [
        "هو سوف يبدأ دورة جديدة.",
-       "Decision already made."
+       "He will start a new course."
       ]
      ],
      "quiz": [
@@ -1975,7 +1975,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "حجزت تذكرة عبر الإنترنت.",
-       "booked = reserved."
+       "I booked a ticket online."
       ],
       [
        "أمتعتي ثقيلة.",
@@ -2095,7 +2095,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "القطار يتحرك الساعة 7:40 من الرصيف 3.",
-       "Fact: time and platform."
+       "The train leaves at 7:40 from platform 3."
       ],
       [
        "رغم أن المطر كان غزيرا، استمرت المباراة.",
@@ -2211,11 +2211,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "أولا تحققت من السعر. لكن التوصيل كان بطيئا.",
-       "Two connected ideas."
+       "First I checked the price. But the delivery was slow."
       ],
       [
        "أمطرت، لذلك بقينا في البيت.",
-       "لذلك shows result."
+       "It rained, so we stayed at home."
       ]
      ],
      "quiz": [
@@ -2269,7 +2269,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "العمل عن بعد يوفر وقت الطريق، لذلك يبدأ الموظفون يومهم أنشط.",
-       "Claim plus consequence."
+       "Remote work saves commuting time, so employees start the day more active."
       ],
       [
        "لأن التطبيق يفتح في ثانية، يبقى المستخدمون أطول.",
@@ -2329,11 +2329,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "تقصد أن السعر ارتفع؟",
-       "Checking understanding."
+       "You mean the price went up?"
       ],
       [
        "آسف، هل تعيد من فضلك؟",
-       "A repair phrase."
+       "Sorry, could you repeat that please?"
       ]
      ],
      "quiz": [
@@ -2383,11 +2383,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "كان عندنا حوالي ثلاث مئة زائر.",
-       "Rounded, not exact."
+       "We had about three hundred visitors."
       ],
       [
        "التكلفة قرابة ألفي جنيه.",
-       "roughly = approximately."
+       "The cost is around two thousand pounds."
       ]
      ],
      "quiz": [
@@ -2447,7 +2447,7 @@ window.VEXA.ar = {
       ],
       [
        "أفهم وجهة نظرك، لكني لا أتفق.",
-       "Polite disagreement."
+       "I understand your point of view, but I do not agree."
       ]
      ],
      "quiz": [
@@ -2500,11 +2500,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "فشل الدفع مرتين، لذلك لا أستطيع تأكيد الطلب.",
-       "Fact then effect."
+       "The payment failed twice, so I cannot confirm the order."
       ],
       [
        "هل يمكنك إرساله قبل الظهر؟",
-       "A clear request."
+       "Can you send it before noon?"
       ]
      ],
      "quiz": [
@@ -2617,11 +2617,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "لا يجوز التدخين هنا.",
-       "It is forbidden."
+       "Smoking is not allowed here."
       ],
       [
        "ليس عليك الحضور مبكرا.",
-       "It is optional."
+       "You do not have to come early."
       ]
      ],
      "quiz": [
@@ -2793,7 +2793,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "العمل عن بعد يرفع الإنتاجية، لأن العاملين يفقدون وقتا أقل في الطريق.",
-       "Claim plus reason."
+       "Remote work raises productivity, because workers lose less time commuting."
       ],
       [
        "البيانات محدودة، لذلك الاستنتاج حذر.",
@@ -2911,7 +2911,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "رغم أن الخطة مكلفة، فهي توفر المال في ثلاث سنوات.",
-       "Concession then answer."
+       "Although the plan is expensive, it saves money in three years."
       ],
       [
        "يرى النقاد أنها بطيئة، لكن النتائج موثوقة.",
@@ -2971,7 +2971,7 @@ window.VEXA.ar = {
       ],
       [
        "تشير البيانات إلى تباطؤ الاتجاه.",
-       "suggests is cautious."
+       "The data points to a slowdown in the trend."
       ]
      ],
      "quiz": [
@@ -3027,11 +3027,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "هذا مثير للاهتمام، أظن.",
-       "Politely unimpressed."
+       "That is interesting, I think."
       ],
       [
        "الأمر جيد، حقا.",
-       "The stress suggests it is not."
+       "It is fine, really."
       ]
      ],
      "quiz": [
@@ -3144,11 +3144,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "هل يمكنك إرساله بحلول الخميس؟",
-       "Soft request."
+       "Could you send it by Thursday?"
       ],
       [
        "إن لم يكن ممكنا، الجمعة مناسبة أيضا.",
-       "Offering an alternative."
+       "If that is not possible, Friday also suits."
       ]
      ],
      "quiz": [
@@ -3201,11 +3201,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "أفهم القلق على التكلفة. ما رأيك لو نبدأ بفريق واحد؟",
-       "Concede, then propose."
+       "I understand the concern about cost. What if we start with one team?"
       ],
       [
        "ما الذي يجب أن يتحقق ليعمل هذا معك؟",
-       "An open question."
+       "What would have to be true for this to work for you?"
       ]
      ],
      "quiz": [
@@ -3261,7 +3261,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "إذا انتهيت مبكرا، اتصل بي.",
-       "Real possibility."
+       "If you finish early, call me."
       ],
       [
        "إن لم نخرج الآن، سنتأخر.",
@@ -3438,7 +3438,7 @@ window.VEXA.ar = {
       ],
       [
        "تم تعديل التوقعات مرتين.",
-       "forecast = prediction."
+       "The forecast was revised twice."
       ]
      ],
      "quiz": [
@@ -3612,11 +3612,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "نأسف لإبلاغكم بأن الوظيفة قد شُغلت.",
-       "Formal register."
+       "We regret to inform you that the position has been filled."
       ],
       [
        "آسف، الوظيفة خلصت.",
-       "Same meaning, informal."
+       "Sorry, the job is gone."
       ]
      ],
      "quiz": [
@@ -3670,11 +3670,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "يشير الدليل إلى صلة، مع أن السببية غير مثبتة.",
-       "Calibrated certainty."
+       "The evidence points to a link, although causation is not proven."
       ],
       [
        "من المرجح أن يصح هذا مع عينات أكبر.",
-       "A limited claim."
+       "This is likely to hold with larger samples."
       ]
      ],
      "quiz": [
@@ -3730,11 +3730,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "مع ذلك، الدليل ضعيف.",
-       "Signals a qualification."
+       "Even so, the evidence is weak."
       ],
       [
        "خلاصة القول، ثلاثة عوامل مهمة.",
-       "Signals the conclusion."
+       "In short, three factors matter."
       ]
      ],
      "quiz": [
@@ -3787,7 +3787,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "أنا أعترض على الجدول الزمني.",
-       "A polite objection."
+       "I object to the timeline."
       ],
       [
        "إذن نحن متفقون على الخيار الأول.",
@@ -3846,11 +3846,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "سأتناول نقطتين: التكلفة والتوقيت.",
-       "Signposting the structure."
+       "I will cover two points: cost and timing."
       ],
       [
        "وهذا ينقلني إلى نقطتي الثانية.",
-       "Transition."
+       "And that brings me to my second point."
       ]
      ],
      "quiz": [
@@ -3901,11 +3901,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "لدينا عشرون دقيقة وقرار واحد.",
-       "Aim and limit."
+       "We have twenty minutes and one decision."
       ],
       [
        "خلاصة: نطلق الجمعة ونراجع الاثنين.",
-       "The close."
+       "In short: we launch on Friday and review on Monday."
       ]
      ],
      "quiz": [
@@ -3961,11 +3961,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "نُشر التقرير الأسبوع الماضي.",
-       "Passive, doer unimportant."
+       "The report was published last week."
       ],
       [
        "قال إنه انتهى.",
-       "Reported, tense shifts back."
+       "He said he had finished."
       ]
      ],
      "quiz": [
@@ -4019,7 +4019,7 @@ window.VEXA.ar = {
       ],
       [
        "لا بد أنه نسي.",
-       "A confident deduction."
+       "He must have forgotten."
       ]
      ],
      "quiz": [
@@ -4193,7 +4193,7 @@ window.VEXA.ar = {
      "ex": [
       [
        "عمل رائع، بلا شك.",
-       "Ironic in context."
+       "Great work, no doubt."
       ],
       [
        "لقي هزيمته الحاسمة.",
@@ -4253,7 +4253,7 @@ window.VEXA.ar = {
       ],
       [
        "يجوز للمستأجر التأجير من الباطن، رهنا بموافقة المالك الكتابية.",
-       "Permission is conditional."
+       "The tenant may sublet, subject to the owner's written consent."
       ]
      ],
      "quiz": [
@@ -4371,7 +4371,7 @@ window.VEXA.ar = {
       ],
       [
        "الخطر الأساسي أن يسبقنا منافس.",
-       "A named risk."
+       "The main risk is that a competitor gets ahead of us."
       ]
      ],
      "quiz": [
@@ -4545,11 +4545,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "معك حق أن التكلفة مهمة، ولهذا التأجيل مكلف.",
-       "Concede then reframe."
+       "You are right that cost matters, and that is why the delay is expensive."
       ],
       [
        "هذا هو الشيء الوحيد الذي أطلبه اليوم.",
-       "A clear ask."
+       "This is the only thing I am asking for today."
       ]
      ],
      "quiz": [
@@ -4603,11 +4603,11 @@ window.VEXA.ar = {
      "ex": [
       [
        "لا أستطيع أخذ هذا الشهر. سارة تستطيع، أو نبدأ في يونيو.",
-       "Decline and redirect."
+       "I cannot take this on this month. Sara can, or we start in June."
       ],
       [
        "هذا ليس ما نفعله، لكن هذا ما نستطيعه.",
-       "A clear boundary."
+       "That is not what we do, but this is what we can do."
       ]
      ],
      "quiz": [
@@ -4667,7 +4667,7 @@ window.VEXA.ar = {
       ],
       [
        "قليلا ما كانوا يعلمون ما سيحدث.",
-       "Literary inversion."
+       "Little did they know what would happen."
       ]
      ],
      "quiz": [
@@ -4779,7 +4779,7 @@ window.VEXA.ar = {
       ],
       [
        "بذل جهدا كبيرا.",
-       "بذل جهدا."
+       "He made a great effort."
       ]
      ],
      "quiz": [

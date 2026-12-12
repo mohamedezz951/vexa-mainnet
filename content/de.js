@@ -188,7 +188,7 @@ window.VEXA.de = {
       ],
       [
        "Sie ist jung, aber sehr gut.",
-       "aber shows contrast."
+       "She is young, but very good."
       ]
      ],
      "quiz": [
@@ -240,7 +240,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Ich stehe um sieben Uhr AUF.",
-       "The stress is on the prefix auf."
+       "I get up at seven o'clock."
       ],
       [
        "Das WASSER ist kalt.",
@@ -297,11 +297,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Das kostet vierzehn Euro.",
-       "fourteen euros."
+       "That costs fourteen euros."
       ],
       [
        "Das macht sieben fünfzig.",
-       "7.50."
+       "That comes to seven fifty."
       ]
      ],
      "quiz": [
@@ -358,7 +358,7 @@ window.VEXA.de = {
       ],
       [
        "Wie geht es dir? Mir geht es gut.",
-       "The standard reply."
+       "How are you? I am fine."
       ]
      ],
      "quiz": [
@@ -640,7 +640,7 @@ window.VEXA.de = {
       ],
       [
        "Ich arbeite am Montag.",
-       "am with days."
+       "I work on Monday."
       ]
      ],
      "quiz": [
@@ -867,11 +867,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Hallo Omar, können wir uns morgen um 10 treffen? Danke, Sara.",
-       "Greeting, request, thanks."
+       "Hi Omar, can we meet tomorrow at 10? Thanks, Sara."
       ],
       [
        "Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle.",
-       "Formal opening."
+       "Dear Sir or Madam, I am applying for the position."
       ]
      ],
      "quiz": [
@@ -1094,11 +1094,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Meine Nummer ist null sieben neun, doppelt vier, zwei eins.",
-       "079, 44, 21."
+       "My number is zero seven nine, double four, two one."
       ],
       [
        "Das ist K wie Kaufmann, A, R, I, M.",
-       "Spelling a name."
+       "That is K as in Kaufmann, A, R, I, M."
       ]
      ],
      "quiz": [
@@ -1210,7 +1210,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Wie viel kostet dieses Hemd?",
-       "Ask the price."
+       "How much does this shirt cost?"
       ],
       [
        "Haben Sie das in Blau?",
@@ -1553,7 +1553,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Die Besprechung ist am Freitag.",
-       "Besprechung = meeting."
+       "The meeting is on Friday."
       ],
       [
        "Mein Kollege hilft mir.",
@@ -1729,11 +1729,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Der Zug fährt um 7:40 von Gleis 3.",
-       "Fact: time and platform."
+       "The train leaves at 7:40 from platform 3."
       ],
       [
        "Obwohl es regnete, ging das Spiel weiter.",
-       "obwohl signals contrast."
+       "Although it rained, the game went on."
       ]
      ],
      "quiz": [
@@ -1842,11 +1842,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Erstens prüfte ich den Preis. Trotzdem war die Lieferung langsam.",
-       "Two connected ideas."
+       "First I checked the price. Nevertheless the delivery was slow."
       ],
       [
        "Es regnete, deshalb blieben wir drinnen.",
-       "deshalb shows result."
+       "It rained, so we stayed inside."
       ]
      ],
      "quiz": [
@@ -1959,11 +1959,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Du meinst, der Preis ist gestiegen?",
-       "Checking understanding."
+       "You mean the price went up?"
       ],
       [
        "Wie bitte? Können Sie das wiederholen?",
-       "A repair phrase."
+       "Pardon? Could you repeat that?"
       ]
      ],
      "quiz": [
@@ -2076,7 +2076,7 @@ window.VEXA.de = {
       ],
       [
        "Ich verstehe dich, aber ich sehe es anders.",
-       "Polite disagreement."
+       "I understand you, but I see it differently."
       ]
      ],
      "quiz": [
@@ -2418,7 +2418,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Homeoffice erhöht die Produktivität, weil Pendelzeit wegfällt.",
-       "Claim plus reason."
+       "Working from home raises productivity because commuting time disappears."
       ],
       [
        "Die Daten sind begrenzt, daher ist die Schlussfolgerung vorsichtig.",
@@ -2531,7 +2531,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Obwohl der Plan teuer ist, spart er in drei Jahren Geld.",
-       "Concession then answer."
+       "Although the plan is expensive, it saves money in three years."
       ],
       [
        "Kritiker sagen, es sei langsam; jedoch sind die Ergebnisse zuverlässig.",
@@ -2645,11 +2645,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Das ist ganz gut, glaube ich.",
-       "Politely unimpressed."
+       "That is quite good, I think."
       ],
       [
        "Es ist in Ordnung, wirklich.",
-       "The stress suggests it is not."
+       "It is fine, really."
       ]
      ],
      "quiz": [
@@ -2702,11 +2702,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Das ist ganz gut, glaube ich.",
-       "Politely unimpressed."
+       "That is quite good, I think."
       ],
       [
        "Es ist in Ordnung, wirklich.",
-       "The stress suggests it is not."
+       "It is fine, really."
       ]
      ],
      "quiz": [
@@ -2761,11 +2761,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Könnten Sie es bis Donnerstag schicken?",
-       "Soft request."
+       "Could you send it by Thursday?"
       ],
       [
        "Wenn das nicht geht, passt Freitag auch.",
-       "Offering an alternative."
+       "If that does not work, Friday works too."
       ]
      ],
      "quiz": [
@@ -2882,7 +2882,7 @@ window.VEXA.de = {
       ],
       [
        "Wenn ich reich wäre, würde ich reisen.",
-       "Imagined situation."
+       "If I were rich, I would travel."
       ]
      ],
      "quiz": [
@@ -2938,7 +2938,7 @@ window.VEXA.de = {
       ],
       [
        "Wenn ich reich wäre, würde ich reisen.",
-       "An imagined situation."
+       "If I were rich, I would travel."
       ]
      ],
      "quiz": [
@@ -2993,11 +2993,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Wir müssen das Budget verhandeln.",
-       "verhandeln = negotiate."
+       "We have to negotiate the budget."
       ],
       [
        "Die Rechnung ist nächste Woche fällig.",
-       "Rechnung = invoice."
+       "The invoice is due next week."
       ]
      ],
      "quiz": [
@@ -3224,11 +3224,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Wir bedauern, Ihnen mitteilen zu müssen, dass die Stelle besetzt ist.",
-       "Formal register."
+       "We regret to inform you that the position has been filled."
       ],
       [
        "Sorry, die Stelle ist weg.",
-       "Same meaning, informal."
+       "Sorry, the job is gone."
       ]
      ],
      "quiz": [
@@ -3282,11 +3282,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Hiermit bestätige ich den Erhalt Ihrer Unterlagen.",
-       "Formal confirmation."
+       "I hereby confirm receipt of your documents."
       ],
       [
        "Kurze Frage: passt dir Donnerstag?",
-       "Informal and direct."
+       "Quick question: does Thursday suit you?"
       ]
      ],
      "quiz": [
@@ -3341,11 +3341,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Davon abgesehen ist die Beweislage dünn.",
-       "Signals a qualification."
+       "Apart from that, the evidence is thin."
       ],
       [
        "Zusammenfassend sind drei Faktoren wichtig.",
-       "Signals the conclusion."
+       "In summary, three factors matter."
       ]
      ],
      "quiz": [
@@ -3403,7 +3403,7 @@ window.VEXA.de = {
       ],
       [
        "Kurz gesagt, wir brauchen mehr Leute.",
-       "The summary line."
+       "In short, we need more people."
       ]
      ],
      "quiz": [
@@ -3458,11 +3458,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Ich behandle zwei Punkte: Kosten und Zeitplan.",
-       "Signposting the structure."
+       "I will cover two points: cost and schedule."
       ],
       [
        "Damit komme ich zu meinem zweiten Punkt.",
-       "Transition."
+       "That brings me to my second point."
       ]
      ],
      "quiz": [
@@ -3512,7 +3512,7 @@ window.VEXA.de = {
      "ex": [
       [
        "Da stimme ich zu, allerdings würde ich die Reihenfolge ändern.",
-       "Agree, then qualify."
+       "I agree, though I would change the order."
       ],
       [
        "Ich sehe das etwas anders, weil die Daten dünn sind.",
@@ -3571,11 +3571,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Der Bericht wurde letzte Woche veröffentlicht.",
-       "Passive, the doer is unimportant."
+       "The report was published last week."
       ],
       [
        "Das Haus wird gebaut.",
-       "Present passive."
+       "The house is being built."
       ]
      ],
      "quiz": [
@@ -3860,7 +3860,7 @@ window.VEXA.de = {
       ],
       [
        "Natürlich hat es wieder perfekt funktioniert.",
-       "Sarcasm by exaggeration."
+       "Of course it worked perfectly again."
       ]
      ],
      "quiz": [
@@ -3976,7 +3976,7 @@ window.VEXA.de = {
       ],
       [
        "Es ist durchaus möglich, dass...",
-       "Better: Vermutlich..."
+       "The measure will have an effect."
       ]
      ],
      "quiz": [
@@ -4030,11 +4030,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Der Einwand ist berechtigt, ändert aber nichts an der Grundlage.",
-       "Concede then hold."
+       "The objection is valid, but it does not change the basis."
       ],
       [
        "Das gilt allerdings nur, solange die Daten aktuell sind.",
-       "State the limit."
+       "That only applies as long as the data is current."
       ]
      ],
      "quiz": [
@@ -4202,11 +4202,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Sie haben recht, dass Kosten zählen. Genau deshalb ist Verzögerung teuer.",
-       "Concede then reframe."
+       "You are right that costs count. That is exactly why delay is expensive."
       ],
       [
        "Das ist die eine Sache, um die ich heute bitte.",
-       "A clear ask."
+       "That is the one thing I am asking for today."
       ]
      ],
      "quiz": [
@@ -4260,11 +4260,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Wir können bis 12.000 gehen, weil der Umfang gewachsen ist.",
-       "Number plus reason."
+       "We can go up to 12,000 because the scope has grown."
       ],
       [
        "Beim Zeitplan sind wir flexibel, beim Preis nicht.",
-       "Name the flexibility."
+       "We are flexible on the schedule, not on the price."
       ]
      ],
      "quiz": [
@@ -4319,11 +4319,11 @@ window.VEXA.de = {
      "ex": [
       [
        "Kaum hatte er begonnen, als es klingelte.",
-       "Literary inversion."
+       "He had barely started when the bell rang."
       ],
       [
        "Nicht nur gewann sie, sie brach den Rekord.",
-       "Emphatic fronting."
+       "Not only did she win, she broke the record."
       ]
      ],
      "quiz": [
@@ -4436,7 +4436,7 @@ window.VEXA.de = {
       ],
       [
        "Sie übte Kritik am Zeitplan.",
-       "Kritik üben."
+       "She criticised the schedule."
       ]
      ],
      "quiz": [
