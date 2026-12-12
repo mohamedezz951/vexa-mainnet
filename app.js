@@ -614,5 +614,6 @@
   });
 
   window.addEventListener('hashchange', route);
+  syncBadges();
   route();
 })();
