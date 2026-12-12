@@ -27,11 +27,12 @@
         var s = JSON.parse(raw);
         if (s && typeof s === 'object') {
           s.p = s.p || {}; s.recent = s.recent || []; s.days = s.days || []; s.mistakes = s.mistakes || [];
+          s.xp = s.xp || 0; s.badges = s.badges || {};
           return s;
         }
       }
     } catch (e) {}
-    return { name: '', p: {}, recent: [], days: [], mistakes: [] };
+    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {} };
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
 
@@ -204,6 +205,57 @@
     } catch (e) {}
   }
 
+  var BADGES = [
+    { id: 'first', name: 'First lesson', ico: '\u25C6', test: function (st) { return totalDone() >= 1; } },
+    { id: 'five', name: 'Five lessons', ico: '\u25C7', test: function (st) { return totalDone() >= 5; } },
+    { id: 'perfect', name: 'Perfect quiz', ico: '\u2605', test: function (st) { return !!st.perfect; } },
+    { id: 'streak7', name: 'Seven day streak', ico: '\uD83D\uDD25', test: function () { return streak() >= 7; } },
+    { id: 'level', name: 'A level complete', ico: '\u25B2', test: function () { return anyLevelDone(); } }
+  ];
+  function totalDone() {
+    var n = 0;
+    LANGS.forEach(function (l) { n += counts(l.id).done; });
+    return n;
+  }
+  function anyLevelDone() {
+    var hit = false;
+    LANGS.forEach(function (l) {
+      LEVELS.forEach(function (lv) {
+        var c = levelCounts(l.id, lv);
+        if (c.total > 0 && c.done === c.total) hit = true;
+      });
+    });
+    return hit;
+  }
+  function syncBadges() {
+    store.badges = store.badges || {};
+    var st = { perfect: false };
+    (store.recent || []).forEach(function (r) { if (r.score === 100) st.perfect = true; });
+    BADGES.forEach(function (b) {
+      if (!store.badges[b.id] && b.test(st)) store.badges[b.id] = Date.now();
+    });
+    save();
+  }
+  function nextStep() {
+    for (var li = 0; li < LANGS.length; li++) {
+      var l = LANGS[li];
+      for (var i = 0; i < LEVELS.length; i++) {
+        var lv = LEVELS[i];
+        for (var j = 0; j < SECTIONS.length; j++) {
+          var sec = SECTIONS[j].id;
+          var ls = lessons(l.id, lv, sec);
+          for (var k = 0; k < ls.length; k++) {
+            var r = rec(l.id, lv, sec, k);
+            if (!r || !r.done) {
+              return { lang: l, level: lv, section: SECTIONS[j], idx: k, title: ls[k].t };
+            }
+          }
+        }
+      }
+    }
+    return null;
+  }
+
   /* ---------- screens ---------- */
   function home() {
     var cards = LANGS.map(function (l) {
@@ -337,12 +389,29 @@
     var avgAll = done ? Math.round(sum / done) : 0;
     var s = streak();
 
+    var nx = nextStep();
+    var nextCard = nx
+      ? '<a class="card next" href="#/l/' + nx.lang.id + '/' + nx.level + '/' + nx.section.id + '/' + nx.idx + '">' +
+        '<div class="eyebrow" style="margin:0 0 6px">Continue where you stopped</div>' +
+        '<div class="name">' + esc(nx.title) + '</div>' +
+        '<div class="sub">' + nx.lang.flag + ' ' + esc(nx.lang.name) + ' \u00B7 ' + nx.level + ' \u00B7 ' + esc(nx.section.label) + '</div>' +
+        '<div class="btn primary" style="margin-top:14px;text-align:center">Start this lesson</div></a>'
+      : '<div class="card"><div class="name">Everything is complete</div><div class="sub">Reset your progress to start again.</div></div>';
+
+    var badgeRow = BADGES.map(function (b) {
+      var got = !!(store.badges || {})[b.id];
+      return '<div class="badge' + (got ? ' got' : '') + '"><span class="b-ico">' + b.ico + '</span><span class="b-name">' + esc(b.name) + '</span></div>';
+    }).join('');
+
     return '<h1>Progress</h1>' +
       '<p class="lead">Signed in on this device as <b>' + esc(store.name || '\u2014') + '</b>.</p>' +
-      '<div class="grid three" style="margin-bottom:8px">' +
+      nextCard +
+      '<h2>Achievements</h2><div class="badges">' + badgeRow + '</div>' +
+      '<div class="grid two" style="margin-bottom:8px">' +
         '<div class="stat"><div class="n">' + done + '</div><div class="l">lessons complete</div></div>' +
         '<div class="stat"><div class="n">' + avgAll + '%</div><div class="l">average score</div></div>' +
         '<div class="stat"><div class="n">' + s + '</div><div class="l">day streak</div></div>' +
+        '<div class="stat"><div class="n">' + (store.xp || 0) + '</div><div class="l">XP earned</div></div>' +
       '</div>' +
       '<h2>By language</h2>' + rows +
       '<h2>Review your mistakes</h2>' +
@@ -409,7 +478,13 @@
     if (quizState.answered) {
       var fb = document.getElementById('fb');
       fb.className = 'fb ' + (quizState.lastOk ? 'ok' : 'no');
-      fb.textContent = quizState.lastOk ? 'Correct.' : 'Correct answer: ' + (q.o ? q.o[q.a] : q.ans[0]);
+      if (quizState.lastOk) {
+        fb.textContent = 'Correct.';
+      } else {
+        var right = q.o ? q.o[q.a] : q.ans[0];
+        fb.innerHTML = 'Correct answer: <b>' + esc(right) + '</b>' +
+          (q.w ? '<div class="why">' + esc(q.w) + '</div>' : '');
+      }
     }
 
     Array.prototype.forEach.call(host.querySelectorAll('[data-opt]'), function (b) {
@@ -453,7 +528,9 @@
         title: quizState.les.t, score: p, ts: Date.now()
       });
       store.recent = store.recent.slice(0, 20);
+      store.xp = (store.xp || 0) + 10 + (p === 100 ? 5 : 0);
       markDay();
+      syncBadges();
       save();
       renderQuiz();
     });
@@ -497,6 +574,8 @@
     view.innerHTML = html;
     view.setAttribute('data-lang', parts[1] || 'en');
     who.textContent = store.name || '';
+    var xpEl = document.getElementById('xp');
+    if (xpEl) xpEl.textContent = (store.xp || 0) + ' XP';
     var s = streak();
     streakEl.className = 'streak' + (s > 0 ? ' on' : '');
     streakEl.innerHTML = s > 0 ? '\uD83D\uDD25 ' + s : '';
