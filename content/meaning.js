@@ -1392,76 +1392,100 @@ window.VEXA_MEANING = {
   "ar": "انخفضت التكاليف بينما ارتفعت الجودة."
  },
  "en|C2|reading|0|0": {
-  "en": "A fine mess you have made."
+  "en": "A fine mess you have made.",
+  "ar": "يا لها من فوضى جميلة صنعتها."
  },
  "en|C2|reading|0|1": {
-  "en": "He met his Waterloo."
+  "en": "He met his Waterloo.",
+  "ar": "لقي هزيمته الحاسمة."
  },
  "en|C2|reading|1|0": {
-  "en": "Payment is due within 30 days, provided that the invoice is correct."
+  "en": "Payment is due within 30 days, provided that the invoice is correct.",
+  "ar": "الدفع مستحق خلال 30 يوما، بشرط أن تكون الفاتورة صحيحة."
  },
  "en|C2|reading|1|1": {
-  "en": "The tenant may sublet, subject to the landlord's written consent."
+  "en": "The tenant may sublet, subject to the landlord's written consent.",
+  "ar": "يجوز للمستأجر التأجير من الباطن، رهنا بموافقة المالك الكتابية."
  },
  "en|C2|writing|0|0": {
-  "en": "We decided to delay the launch."
+  "en": "We decided to delay the launch.",
+  "ar": "قررنا تأجيل الإطلاق."
  },
  "en|C2|writing|0|1": {
-  "en": "The results surprised us."
+  "en": "The results surprised us.",
+  "ar": "فاجأتنا النتائج."
  },
  "en|C2|writing|1|0": {
-  "en": "We recommend pausing the launch for two weeks to fix checkout."
+  "en": "We recommend pausing the launch for two weeks to fix checkout.",
+  "ar": "نوصي بإيقاف الإطلاق أسبوعين لإصلاح الدفع."
  },
  "en|C2|writing|1|1": {
-  "en": "The main risk is a competitor shipping first."
+  "en": "The main risk is a competitor shipping first.",
+  "ar": "الخطر الأساسي أن يسبقنا منافس بالإطلاق."
  },
  "en|C2|listening|0|0": {
-  "en": "It is certainly one option."
+  "en": "It is certainly one option.",
+  "ar": "إنه بالتأكيد خيار واحد."
  },
  "en|C2|listening|0|1": {
-  "en": "I would have helped, had I known."
+  "en": "I would have helped, had I known.",
+  "ar": "كنت سأساعد لو عرفت."
  },
  "en|C2|listening|1|0": {
-  "en": "If you can commit to a year, we can reduce the fee."
+  "en": "If you can commit to a year, we can reduce the fee.",
+  "ar": "إذا التزمت بسنة، يمكننا تخفيض الرسوم."
  },
  "en|C2|listening|1|1": {
-  "en": "That works for us, assuming delivery in May."
+  "en": "That works for us, assuming delivery in May.",
+  "ar": "هذا يناسبنا، على افتراض التسليم في مايو."
  },
  "en|C2|speaking|0|0": {
-  "en": "You are right that cost matters. That is precisely why the delay is expensive."
+  "en": "You are right that cost matters. That is precisely why the delay is expensive.",
+  "ar": "معك حق أن التكلفة مهمة، ولهذا تحديدا التأخير مكلف."
  },
  "en|C2|speaking|0|1": {
-  "en": "So here is the one thing I am asking for today."
+  "en": "So here is the one thing I am asking for today.",
+  "ar": "إذن هذا هو الشيء الوحيد الذي أطلبه اليوم."
  },
  "en|C2|speaking|1|0": {
-  "en": "I cannot take this on this month. Sara could, or we could start in June."
+  "en": "I cannot take this on this month. Sara could, or we could start in June.",
+  "ar": "لا أستطيع أخذ هذا هذا الشهر. سارة تستطيع، أو نبدأ في يونيو."
  },
  "en|C2|speaking|1|1": {
-  "en": "That is not something we do, but here is what we can do."
+  "en": "That is not something we do, but here is what we can do.",
+  "ar": "هذا ليس ما نفعله، لكن هذا ما نستطيعه."
  },
  "en|C2|grammar|0|0": {
-  "en": "Rarely does he miss a deadline."
+  "en": "Rarely does he miss a deadline.",
+  "ar": "نادرا ما يفوّت موعدا نهائيا."
  },
  "en|C2|grammar|0|1": {
-  "en": "Little did they know what followed."
+  "en": "Little did they know what followed.",
+  "ar": "قليلا ما كانوا يعلمون ما سيحدث."
  },
  "en|C2|grammar|1|0": {
-  "en": "It was Sara who called, not Omar."
+  "en": "It was Sara who called, not Omar.",
+  "ar": "سارة هي التي اتصلت، لا عمر."
  },
  "en|C2|grammar|1|1": {
-  "en": "What matters is the result."
+  "en": "What matters is the result.",
+  "ar": "المهم هو النتيجة."
  },
  "en|C2|vocabulary|0|0": {
-  "en": "We had to draw a conclusion from limited data."
+  "en": "We had to draw a conclusion from limited data.",
+  "ar": "كان علينا استخلاص استنتاج من بيانات محدودة."
  },
  "en|C2|vocabulary|0|1": {
-  "en": "She raised a concern about the timing."
+  "en": "She raised a concern about the timing.",
+  "ar": "أثارت قلقا بشأن التوقيت."
  },
  "en|C2|vocabulary|1|0": {
-  "en": "They cut corners and it showed."
+  "en": "They cut corners and it showed.",
+  "ar": "اختاروا الطريق الأسهل وظهر ذلك."
  },
  "en|C2|vocabulary|1|1": {
-  "en": "Let us name the elephant in the room."
+  "en": "Let us name the elephant in the room.",
+  "ar": "لنسمّ المشكلة الواضحة التي لا يذكرها أحد."
  },
  "ar|A2|reading|0|0": {
   "ar": "في الطريق، عشر دقائق.",
@@ -2533,99 +2557,123 @@ window.VEXA_MEANING = {
  },
  "zh|C2|reading|0|0": {
   "zh": "真是好事啊。",
-  "en": "what a fine thing, said of a disaster."
+  "en": "what a fine thing, said of a disaster.",
+  "ar": "يا لها من نتيجة رائعة! (سخرية)"
  },
  "zh|C2|reading|0|1": {
   "zh": "他遇上了自己的滑铁卢。",
-  "en": "he met his own Waterloo."
+  "en": "he met his own Waterloo.",
+  "ar": "لقي هزيمته الخاصة."
  },
  "zh|C2|reading|1|0": {
   "zh": "付款须在三十天内完成，前提是发票无误。",
-  "en": "payment within 30 days, provided the invoice is correct."
+  "en": "payment within 30 days, provided the invoice is correct.",
+  "ar": "يجب الدفع خلال ثلاثين يوما، بشرط أن تكون الفاتورة صحيحة."
  },
  "zh|C2|reading|1|1": {
   "zh": "租客可以转租，条件是房东书面同意。",
-  "en": "the tenant may sublet, on the landlord's written consent."
+  "en": "the tenant may sublet, on the landlord's written consent.",
+  "ar": "يجوز للمستأجر التأجير من الباطن بشرط موافقة المالك الكتابية."
  },
  "zh|C2|writing|0|0": {
   "zh": "我们决定推迟发布。",
-  "en": "we decided to delay the launch."
+  "en": "we decided to delay the launch.",
+  "ar": "قررنا تأجيل الإطلاق."
  },
  "zh|C2|writing|0|1": {
   "zh": "结果让我们吃惊。",
-  "en": "the results surprised us."
+  "en": "the results surprised us.",
+  "ar": "فاجأتنا النتائج."
  },
  "zh|C2|writing|1|0": {
   "zh": "我们建议推迟发布两周以修复支付。",
-  "en": "we recommend delaying the launch two weeks to fix payments."
+  "en": "we recommend delaying the launch two weeks to fix payments.",
+  "ar": "نوصي بتأجيل الإطلاق أسبوعين لإصلاح الدفع."
  },
  "zh|C2|writing|1|1": {
   "zh": "主要风险是竞争对手先上线。",
-  "en": "the main risk is a competitor shipping first."
+  "en": "the main risk is a competitor shipping first.",
+  "ar": "الخطر الأساسي أن ينطلق منافس أولا."
  },
  "zh|C2|listening|0|0": {
   "zh": "有些人喜欢。",
-  "en": "some people liked it, implying most did not."
+  "en": "some people liked it, implying most did not.",
+  "ar": "بعض الناس أحبوه."
  },
  "zh|C2|listening|0|1": {
   "zh": "我早知道就帮你了。",
-  "en": "I would have helped, had I known."
+  "en": "I would have helped, had I known.",
+  "ar": "لو عرفت لساعدتك."
  },
  "zh|C2|listening|1|0": {
   "zh": "如果你们能签一年，我们可以降价。",
-  "en": "if you sign for a year, we can reduce the price."
+  "en": "if you sign for a year, we can reduce the price.",
+  "ar": "إذا وقعتم سنة، يمكننا تخفيض السعر."
  },
  "zh|C2|listening|1|1": {
   "zh": "这样可以，前提是五月交货。",
-  "en": "that works, provided delivery in May."
+  "en": "that works, provided delivery in May.",
+  "ar": "هذا مقبول، بشرط التسليم في مايو."
  },
  "zh|C2|speaking|0|0": {
   "zh": "你说成本重要，正因如此推迟更贵。",
-  "en": "you are right that cost matters, which is exactly why delay is expensive."
+  "en": "you are right that cost matters, which is exactly why delay is expensive.",
+  "ar": "أنت تقول إن التكلفة مهمة، ولهذا التأخير أغلى."
  },
  "zh|C2|speaking|0|1": {
   "zh": "今天我只有一个请求。",
-  "en": "today I have one request."
+  "en": "today I have one request.",
+  "ar": "اليوم عندي طلب واحد فقط."
  },
  "zh|C2|speaking|1|0": {
   "zh": "这个月我不能接，可以让小王做，或者六月开始。",
-  "en": "I cannot take it this month; Xiao Wang could, or we start in June."
+  "en": "I cannot take it this month; Xiao Wang could, or we start in June.",
+  "ar": "هذا الشهر لا أستطيع، يمكن لشياو وانغ أن يفعلها، أو نبدأ في يونيو."
  },
  "zh|C2|speaking|1|1": {
   "zh": "这不是我们做的，但这是我们可以做的。",
-  "en": "that is not what we do, but this is what we can do."
+  "en": "that is not what we do, but this is what we can do.",
+  "ar": "هذا ليس ما نفعله، لكن هذا ما نستطيعه."
  },
  "zh|C2|grammar|0|0": {
   "zh": "他是坐火车去的。",
-  "en": "he went by train."
+  "en": "he went by train.",
+  "ar": "هو ذهب بالقطار."
  },
  "zh|C2|grammar|0|1": {
   "zh": "我们是上个月开始的。",
-  "en": "we started last month."
+  "en": "we started last month.",
+  "ar": "نحن بدأنا الشهر الماضي."
  },
  "zh|C2|grammar|1|0": {
   "zh": "他是坐火车去的。",
-  "en": "he went by train."
+  "en": "he went by train.",
+  "ar": "هو ذهب بالقطار."
  },
  "zh|C2|grammar|1|1": {
   "zh": "我们是上个月开始的。",
-  "en": "we started last month."
+  "en": "we started last month.",
+  "ar": "نحن بدأنا الشهر الماضي."
  },
  "zh|C2|vocabulary|0|0": {
   "zh": "这样一举两得。",
-  "en": "that way we get two gains from one move."
+  "en": "that way we get two gains from one move.",
+  "ar": "بهذا نحقق فائدتين بحركة واحدة."
  },
  "zh|C2|vocabulary|0|1": {
   "zh": "别画蛇添足了。",
-  "en": "do not spoil it by overdoing it."
+  "en": "do not spoil it by overdoing it.",
+  "ar": "لا تزد على الأمر فيفسد."
  },
  "zh|C2|vocabulary|1|0": {
   "zh": "这样一举两得。",
-  "en": "that way we get two gains from one move."
+  "en": "that way we get two gains from one move.",
+  "ar": "بهذا نحقق فائدتين بحركة واحدة."
  },
  "zh|C2|vocabulary|1|1": {
   "zh": "别画蛇添足了。",
-  "en": "do not spoil it by overdoing it."
+  "en": "do not spoil it by overdoing it.",
+  "ar": "لا تزد على الأمر فيفسد."
  },
  "de|A2|reading|0|0": {
   "de": "Bin gleich da, zehn Minuten.",
@@ -3169,106 +3217,132 @@ window.VEXA_MEANING = {
  },
  "de|C2|reading|0|0": {
   "de": "Das hast du ja prima hinbekommen.",
-  "en": "prima is ironic here."
+  "en": "prima is ironic here.",
+  "ar": "لقد أنجزتها ببراعة. (سخرية)"
  },
  "de|C2|reading|0|1": {
   "de": "Er erlebte sein Waterloo.",
-  "en": "Allusion to a decisive defeat."
+  "en": "Allusion to a decisive defeat.",
+  "ar": "عاش هزيمته الخاصة."
  },
  "de|C2|reading|1|0": {
   "de": "Ein wirklich beeindruckender Plan, der schon dreimal gescheitert ist.",
-  "en": "Praise undercut by the record."
+  "en": "Praise undercut by the record.",
+  "ar": "خطة مبهرة حقا، وقد فشلت ثلاث مرات."
  },
  "de|C2|reading|1|1": {
   "de": "Natürlich hat es wieder perfekt funktioniert.",
-  "en": "Of course it worked perfectly again."
+  "en": "Of course it worked perfectly again.",
+  "ar": "بالطبع نجح الأمر بشكل مثالي مرة أخرى. (سخرية)"
  },
  "de|C2|writing|0|0": {
   "de": "Wir beschlossen, den Start zu verschieben.",
-  "en": "We decided to postpone the start."
+  "en": "We decided to postpone the start.",
+  "ar": "قررنا تأجيل البداية."
  },
  "de|C2|writing|0|1": {
   "de": "Die Ergebnisse überraschten uns.",
-  "en": "The results surprised us."
+  "en": "The results surprised us.",
+  "ar": "فاجأتنا النتائج."
  },
  "de|C2|writing|1|0": {
   "de": "Die Maßnahme wird nicht ohne Wirkung bleiben.",
-  "en": "The measure will not remain without effect."
+  "en": "The measure will not remain without effect.",
+  "ar": "الإجراء لن يبقى بلا أثر."
  },
  "de|C2|writing|1|1": {
   "de": "Es ist durchaus möglich, dass...",
-  "en": "It is quite possible that..."
+  "en": "It is quite possible that...",
+  "ar": "من الممكن تماما أن..."
  },
  "de|C2|writing|2|0": {
   "de": "Der Einwand ist berechtigt, ändert aber nichts an der Grundlage.",
-  "en": "The objection is valid, but it does not change the basis."
+  "en": "The objection is valid, but it does not change the basis.",
+  "ar": "الاعتراض مشروع، لكنه لا يغير الأساس."
  },
  "de|C2|writing|2|1": {
   "de": "Das gilt allerdings nur, solange die Daten aktuell sind.",
-  "en": "That only applies as long as the data is current."
+  "en": "That only applies as long as the data is current.",
+  "ar": "هذا ينطبق فقط ما دامت البيانات حديثة."
  },
  "de|C2|listening|0|0": {
   "de": "Es ist sicher eine Option.",
-  "en": "Implies it is not the best one."
+  "en": "Implies it is not the best one.",
+  "ar": "إنه بالتأكيد خيار."
  },
  "de|C2|listening|0|1": {
   "de": "Ich hätte geholfen, wenn ich es gewusst hätte.",
-  "en": "Implies you did not tell me."
+  "en": "Implies you did not tell me.",
+  "ar": "كنت سأساعد لو عرفت."
  },
  "de|C2|listening|1|0": {
   "de": "Einige würden sagen, das war riskant.",
-  "en": "The speaker thinks it was risky."
+  "en": "The speaker thinks it was risky.",
+  "ar": "بعضهم سيقول إن ذلك كان مجازفا."
  },
  "de|C2|listening|1|1": {
   "de": "Das war nicht schlecht.",
-  "en": "High praise by understatement."
+  "en": "High praise by understatement.",
+  "ar": "لم يكن سيئا."
  },
  "de|C2|speaking|0|0": {
   "de": "Sie haben recht, dass Kosten zählen. Genau deshalb ist Verzögerung teuer.",
-  "en": "You are right that costs count. That is exactly why delay is expensive."
+  "en": "You are right that costs count. That is exactly why delay is expensive.",
+  "ar": "معك حق أن التكاليف مهمة. ولهذا تحديدا التأخير مكلف."
  },
  "de|C2|speaking|0|1": {
   "de": "Das ist die eine Sache, um die ich heute bitte.",
-  "en": "That is the one thing I am asking for today."
+  "en": "That is the one thing I am asking for today.",
+  "ar": "هذا هو الشيء الوحيد الذي أطلبه اليوم."
  },
  "de|C2|speaking|1|0": {
   "de": "Wir können bis 12.000 gehen, weil der Umfang gewachsen ist.",
-  "en": "We can go up to 12,000 because the scope has grown."
+  "en": "We can go up to 12,000 because the scope has grown.",
+  "ar": "يمكننا الوصول إلى 12,000 لأن النطاق كبر."
  },
  "de|C2|speaking|1|1": {
   "de": "Beim Zeitplan sind wir flexibel, beim Preis nicht.",
-  "en": "We are flexible on the schedule, not on the price."
+  "en": "We are flexible on the schedule, not on the price.",
+  "ar": "نحن مرنون في الجدول الزمني، لا في السعر."
  },
  "de|C2|grammar|0|0": {
   "de": "Kaum hatte er begonnen, als es klingelte.",
-  "en": "He had barely started when the bell rang."
+  "en": "He had barely started when the bell rang.",
+  "ar": "بالكاد بدأ حتى رن الجرس."
  },
  "de|C2|grammar|0|1": {
   "de": "Nicht nur gewann sie, sie brach den Rekord.",
-  "en": "Not only did she win, she broke the record."
+  "en": "Not only did she win, she broke the record.",
+  "ar": "لم تفز فقط، بل حطمت الرقم القياسي."
  },
  "de|C2|grammar|1|0": {
   "de": "Die seit Jahren diskutierte Reform wurde beschlossen.",
-  "en": "The reform discussed for years was passed."
+  "en": "The reform discussed for years was passed.",
+  "ar": "أُقر الإصلاح الذي نوقش لسنوات."
  },
  "de|C2|grammar|1|1": {
   "de": "Ein gut durchdachter Plan spart Zeit.",
-  "en": "A well thought out plan."
+  "en": "A well thought out plan.",
+  "ar": "الخطة المدروسة جيدا توفر الوقت."
  },
  "de|C2|vocabulary|0|0": {
   "de": "Wir mussten eine Entscheidung treffen.",
-  "en": "eine Entscheidung treffen, not machen."
+  "en": "eine Entscheidung treffen, not machen.",
+  "ar": "كان علينا اتخاذ قرار."
  },
  "de|C2|vocabulary|0|1": {
   "de": "Sie übte Kritik am Zeitplan.",
-  "en": "She criticised the schedule."
+  "en": "She criticised the schedule.",
+  "ar": "انتقدت الجدول الزمني."
  },
  "de|C2|vocabulary|1|0": {
   "de": "Die These stützt sich auf dünne Belege.",
-  "en": "The claim rests on thin evidence."
+  "en": "The claim rests on thin evidence.",
+  "ar": "الطرح يستند إلى أدلة ضعيفة."
  },
  "de|C2|vocabulary|1|1": {
   "de": "Die Schlussfolgerung ist nicht zwingend.",
-  "en": "The conclusion does not follow."
+  "en": "The conclusion does not follow.",
+  "ar": "الاستنتاج ليس لازما."
  }
 };
