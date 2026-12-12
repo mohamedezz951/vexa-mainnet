@@ -232,7 +232,7 @@
     }
     return loose;
   }
-  function sayNotice(btn, msg) {
+  function sayNotice(btn, msg, text) {
     if (!btn || !btn.parentNode) return;
     var host = (btn.closest && btn.closest('.ex-line')) || btn.parentNode;
     var wrap = host.parentNode || btn.parentNode;
@@ -243,6 +243,13 @@
     n.setAttribute('role', 'status');
     n.dir = 'ltr';
     n.textContent = msg;
+    if (text) {
+      var d = document.createElement('div');
+      d.className = 'say-note-text';
+      d.setAttribute('dir', 'auto');
+      d.textContent = text;
+      n.appendChild(d);
+    }
     if (host.nextSibling) wrap.insertBefore(n, host.nextSibling); else wrap.appendChild(n);
     clearTimeout(btn.__noteTimer);
     btn.__noteTimer = setTimeout(function () {
@@ -253,14 +260,14 @@
     var tag = SPEECH[langId] || 'en-GB';
     var name = LANG_NAME[langId] || langId;
     if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
-      sayNotice(btn, 'This browser cannot speak. Read it instead: ' + text);
+      sayNotice(btn, 'This browser cannot speak on this device.', text);
       return;
     }
     var synth = window.speechSynthesis;
     var attempt = function () {
       var v = pickVoice(tag);
       if (!v) {
-        sayNotice(btn, 'No ' + name + ' voice on this device. Read it instead: ' + text);
+        sayNotice(btn, 'No ' + name + ' voice on this device. Read the sentence instead:', text);
         return;
       }
       try {
@@ -272,11 +279,11 @@
         u.onerror = function (ev) {
           var why = (ev && ev.error) ? ev.error : 'failed';
           if (why === 'interrupted' || why === 'canceled') return;
-          sayNotice(btn, 'Speech ' + why + ' on this device. Read it instead: ' + text);
+          sayNotice(btn, 'Speech ' + why + ' on this device. Read the sentence instead:', text);
         };
         synth.speak(u);
       } catch (e) {
-        sayNotice(btn, 'Speech failed on this device. Read it instead: ' + text);
+        sayNotice(btn, 'Speech failed on this device. Read the sentence instead:', text);
       }
     };
     if (VOICES.length) { attempt(); return; }
