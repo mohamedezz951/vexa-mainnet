@@ -961,147 +961,183 @@ window.VEXA_MEANING = {
  },
  "en|A2|reading|0|0": {
   "en": "On my way, 10 min.",
-  "ar": "أنا في الطريق، عشر دقائق."
+  "ar": "أنا في الطريق، عشر دقائق.",
+  "fr": "Je suis en route, dix minutes."
  },
  "en|A2|reading|0|1": {
   "en": "Can't make it tonight, sorry.",
-  "ar": "لا أستطيع الحضور الليلة، آسف."
+  "ar": "لا أستطيع الحضور الليلة، آسف.",
+  "fr": "Je ne peux pas venir ce soir."
  },
  "en|A2|reading|1|0": {
   "en": "Departure 07:40, arrival 09:05, platform 3.",
-  "ar": "المغادرة 07:40، الوصول 09:05، الرصيف 3."
+  "ar": "المغادرة 07:40، الوصول 09:05، الرصيف 3.",
+  "fr": "Trois informations sur une ligne."
  },
  "en|A2|reading|1|1": {
   "en": "Mon to Fri only.",
-  "ar": "من الاثنين إلى الجمعة فقط."
+  "ar": "من الاثنين إلى الجمعة فقط.",
+  "fr": "Il ne circule pas le week-end."
  },
  "en|A2|reading|2|0": {
   "en": "Grilled chicken, served with rice.",
-  "ar": "دجاج مشوي يقدم مع الأرز."
+  "ar": "دجاج مشوي يقدم مع الأرز.",
+  "fr": "Poulet grillé, servi avec du riz."
  },
  "en|A2|reading|2|1": {
   "en": "All mains include a drink.",
-  "ar": "كل الأطباق الرئيسية تشمل مشروبا."
+  "ar": "كل الأطباق الرئيسية تشمل مشروبا.",
+  "fr": "Une boisson est comprise dans le prix."
  },
  "en|A2|writing|0|0": {
   "en": "Hi Omar, Can we meet tomorrow at 10? Thanks, Sara.",
-  "ar": "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة."
+  "ar": "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة.",
+  "fr": "Sara propose à Omar de se voir demain à dix heures."
  },
  "en|A2|writing|0|1": {
   "en": "Dear Sir, I would like to apply for the job.",
-  "ar": "حضرة السيد المحترم، أرغب في التقدم للوظيفة."
+  "ar": "حضرة السيد المحترم، أرغب في التقدم للوظيفة.",
+  "fr": "Une façon formelle de postuler."
  },
  "en|A2|writing|1|0": {
   "en": "Omar, I will be late. Start without me.",
-  "ar": "عمر، سأتأخر. ابدأ بدوني."
+  "ar": "عمر، سأتأخر. ابدأ بدوني.",
+  "fr": "L'auteur sera en retard et demande à Omar de commencer."
  },
  "en|A2|writing|1|1": {
   "en": "Please call me back today.",
-  "ar": "من فضلك اتصل بي اليوم."
+  "ar": "من فضلك اتصل بي اليوم.",
+  "fr": "L'auteur demande qu'on le rappelle aujourd'hui."
  },
  "en|A2|writing|2|0": {
   "en": "I started work at nine and finished at six.",
-  "ar": "بدأت العمل في التاسعة وانتهيت في السادسة."
+  "ar": "بدأت العمل في التاسعة وانتهيت في السادسة.",
+  "fr": "Deux événements reliés par « et »."
  },
  "en|A2|writing|2|1": {
   "en": "After that, I went home.",
-  "ar": "بعد ذلك عدت إلى البيت."
+  "ar": "بعد ذلك عدت إلى البيت.",
+  "fr": "« ensuite » fait avancer le récit."
  },
  "en|A2|listening|0|0": {
   "en": "Whaddya want?",
-  "ar": "ماذا تريد؟"
+  "ar": "ماذا تريد؟",
+  "fr": "Qu'est-ce que tu veux ?"
  },
  "en|A2|listening|0|1": {
   "en": "I'm gonna call you.",
-  "ar": "سأتصل بك."
+  "ar": "سأتصل بك.",
+  "fr": "Je vais t'appeler."
  },
  "en|A2|listening|1|0": {
   "en": "My number is oh seven nine, double four, two one.",
-  "ar": "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد."
+  "ar": "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد.",
+  "fr": "Le numéro est le 079 44 21."
  },
  "en|A2|listening|1|1": {
   "en": "It is K for Kilo, A, R, I, M.",
-  "ar": "الاسم ك، أ، ر، ي، م."
+  "ar": "الاسم ك، أ، ر، ي، م.",
+  "fr": "Le nom s'écrit K-A-R-I-M."
  },
  "en|A2|listening|2|0": {
   "en": "It is going to rain this afternoon.",
-  "ar": "ستمطر بعد الظهر."
+  "ar": "ستمطر بعد الظهر.",
+  "fr": "Une prévision pour aujourd'hui."
  },
  "en|A2|listening|2|1": {
   "en": "If it is sunny, we will walk.",
-  "ar": "إذا كان الجو مشمسا سنتمشى."
+  "ar": "إذا كان الجو مشمسا سنتمشى.",
+  "fr": "Le plan dépend du temps."
  },
  "en|A2|speaking|0|0": {
   "en": "How much is this shirt?",
-  "ar": "بكم هذا القميص؟"
+  "ar": "بكم هذا القميص؟",
+  "fr": "La personne demande le prix de la chemise."
  },
  "en|A2|speaking|0|1": {
   "en": "Do you have it in blue?",
-  "ar": "هل عندك هذا باللون الأزرق؟"
+  "ar": "هل عندك هذا باللون الأزرق؟",
+  "fr": "Demander une couleur."
  },
  "en|A2|speaking|1|0": {
   "en": "Excuse me, how do I get to the station?",
-  "ar": "عذرا، كيف أصل إلى المحطة؟"
+  "ar": "عذرا، كيف أصل إلى المحطة؟",
+  "fr": "La personne demande le chemin de la gare."
  },
  "en|A2|speaking|1|1": {
   "en": "Go straight and turn left.",
-  "ar": "امش مستقيما ثم انعطف يسارا."
+  "ar": "امش مستقيما ثم انعطف يسارا.",
+  "fr": "Tout droit, puis à gauche."
  },
  "en|A2|speaking|2|0": {
   "en": "Last night I watched a film.",
-  "ar": "الليلة الماضية شاهدت فيلما."
+  "ar": "الليلة الماضية شاهدت فيلما.",
+  "fr": "J'ai regardé un film hier soir."
  },
  "en|A2|speaking|2|1": {
   "en": "We visited my uncle on Friday.",
-  "ar": "زرنا عمي يوم الجمعة."
+  "ar": "زرنا عمي يوم الجمعة.",
+  "fr": "Vendredi, nous sommes allés voir mon oncle."
  },
  "en|A2|grammar|0|0": {
   "en": "I worked until eight.",
-  "ar": "عملت حتى الثامنة."
+  "ar": "عملت حتى الثامنة.",
+  "fr": "« worked » pour tous les sujets."
  },
  "en|A2|grammar|0|1": {
   "en": "She studied all night.",
-  "ar": "درست طوال الليل."
+  "ar": "درست طوال الليل.",
+  "fr": "Elle a étudié toute la nuit."
  },
  "en|A2|grammar|1|0": {
   "en": "This phone is cheaper than that one.",
-  "ar": "هذا الهاتف أرخص من ذلك."
+  "ar": "هذا الهاتف أرخص من ذلك.",
+  "fr": "Adjectif court : terminaison -er."
  },
  "en|A2|grammar|1|1": {
   "en": "The train is more comfortable than the bus.",
-  "ar": "القطار أكثر راحة من الحافلة."
+  "ar": "القطار أكثر راحة من الحافلة.",
+  "fr": "Adjectif long : on ajoute more."
  },
  "en|A2|grammar|2|0": {
   "en": "We are going to travel in July.",
-  "ar": "سوف نسافر في يوليو."
+  "ar": "سوف نسافر في يوليو.",
+  "fr": "Le voyage est prévu en juillet."
  },
  "en|A2|grammar|2|1": {
   "en": "He is going to start a course.",
-  "ar": "سوف يبدأ دورة جديدة."
+  "ar": "سوف يبدأ دورة جديدة.",
+  "fr": "Il a décidé de commencer une formation."
  },
  "en|A2|vocabulary|0|0": {
   "en": "The deadline is Friday.",
-  "ar": "الموعد النهائي يوم الجمعة."
+  "ar": "الموعد النهائي يوم الجمعة.",
+  "fr": "deadline = le dernier jour pour finir."
  },
  "en|A2|vocabulary|0|1": {
   "en": "My colleague helped me.",
-  "ar": "ساعدني زميلي."
+  "ar": "ساعدني زميلي.",
+  "fr": "colleague = la personne avec qui on travaille."
  },
  "en|A2|vocabulary|1|0": {
   "en": "I booked a ticket online.",
-  "ar": "حجزت تذكرة عبر الإنترنت."
+  "ar": "حجزت تذكرة عبر الإنترنت.",
+  "fr": "Le billet a été réservé sur internet."
  },
  "en|A2|vocabulary|1|1": {
   "en": "My luggage is heavy.",
-  "ar": "أمتعتي ثقيلة."
+  "ar": "أمتعتي ثقيلة.",
+  "fr": "luggage = les bagages avec lesquels on voyage."
  },
  "en|A2|vocabulary|2|0": {
   "en": "I have breakfast at seven.",
-  "ar": "أتناول الفطور في السابعة."
+  "ar": "أتناول الفطور في السابعة.",
+  "fr": "Le premier repas de la journée."
  },
  "en|A2|vocabulary|2|1": {
   "en": "This soup is too salty.",
-  "ar": "هذا الحساء مالح جدا."
+  "ar": "هذا الحساء مالح جدا.",
+  "fr": "salty = plein de sel."
  },
  "en|B1|reading|0|0": {
   "en": "The train leaves at 7:40 from platform 3.",
@@ -1489,147 +1525,183 @@ window.VEXA_MEANING = {
  },
  "ar|A2|reading|0|0": {
   "ar": "في الطريق، عشر دقائق.",
-  "en": "I am on my way, ten minutes."
+  "en": "I am on my way, ten minutes.",
+  "fr": "Je suis en route, dix minutes."
  },
  "ar|A2|reading|0|1": {
   "ar": "لا أستطيع الحضور الليلة، آسف.",
-  "en": "I cannot come tonight."
+  "en": "I cannot come tonight.",
+  "fr": "Je ne peux pas venir ce soir."
  },
  "ar|A2|reading|1|0": {
   "ar": "المغادرة 7:40، الوصول 9:05، الرصيف 3.",
-  "en": "Three facts in one line."
+  "en": "Three facts in one line.",
+  "fr": "Trois informations sur une ligne."
  },
  "ar|A2|reading|1|1": {
   "ar": "من الاثنين إلى الجمعة فقط.",
-  "en": "It does not run at the weekend."
+  "en": "It does not run at the weekend.",
+  "fr": "Il ne circule pas le week-end."
  },
  "ar|A2|reading|2|0": {
   "ar": "دجاج مشوي، يُقدم مع الأرز.",
-  "en": "Grilled chicken, served with rice."
+  "en": "Grilled chicken, served with rice.",
+  "fr": "Poulet grillé, servi avec du riz."
  },
  "ar|A2|reading|2|1": {
   "ar": "كل طبق رئيسي يشمل مشروبا.",
-  "en": "One drink is in the price."
+  "en": "One drink is in the price.",
+  "fr": "Une boisson est comprise dans le prix."
  },
  "ar|A2|writing|0|0": {
   "ar": "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة.",
-  "en": "Hi Omar, shall we meet tomorrow at 10? Thanks, Sara."
+  "en": "Hi Omar, shall we meet tomorrow at 10? Thanks, Sara.",
+  "fr": "Salut Omar, on se voit demain à 10 h ? Merci, Sara."
  },
  "ar|A2|writing|0|1": {
   "ar": "حضرة السيد المحترم، أتقدم لطلب الوظيفة.",
-  "en": "Dear Sir, I am applying for the job."
+  "en": "Dear Sir, I am applying for the job.",
+  "fr": "Monsieur, je postule pour le poste."
  },
  "ar|A2|writing|1|0": {
   "ar": "عمر، سأتأخر. ابدأ بدوني.",
-  "en": "Omar, I will be late. Start without me."
+  "en": "Omar, I will be late. Start without me.",
+  "fr": "Omar, je serai en retard. Commence sans moi."
  },
  "ar|A2|writing|1|1": {
   "ar": "من فضلك اتصل بي اليوم.",
-  "en": "Please call me today."
+  "en": "Please call me today.",
+  "fr": "Appelle-moi aujourd'hui, s'il te plaît."
  },
  "ar|A2|writing|2|0": {
   "ar": "بدأت العمل في التاسعة وانتهيت في السادسة.",
-  "en": "Two events joined with و."
+  "en": "Two events joined with و.",
+  "fr": "Deux événements reliés par « et »."
  },
  "ar|A2|writing|2|1": {
   "ar": "بعد ذلك، عدت إلى البيت.",
-  "en": "after that moves the story on."
+  "en": "after that moves the story on.",
+  "fr": "« ensuite » fait avancer le récit."
  },
  "ar|A2|listening|0|0": {
   "ar": "ايش تبي؟",
-  "en": "What do you want?"
+  "en": "What do you want?",
+  "fr": "Qu'est-ce que tu veux ?"
  },
  "ar|A2|listening|0|1": {
   "ar": "راح أتصل بك.",
-  "en": "I am going to call you."
+  "en": "I am going to call you.",
+  "fr": "Je vais t'appeler."
  },
  "ar|A2|listening|1|0": {
   "ar": "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد.",
-  "en": "My number is zero seven nine, four repeated, two one."
+  "en": "My number is zero seven nine, four repeated, two one.",
+  "fr": "Mon numéro est zéro sept neuf, quatre répété, deux un."
  },
  "ar|A2|listening|1|1": {
   "ar": "الاسم ك، أ، ر، ي، م.",
-  "en": "The name is K, A, R, I, M."
+  "en": "The name is K, A, R, I, M.",
+  "fr": "Le nom s'écrit K, A, R, I, M."
  },
  "ar|A2|listening|2|0": {
   "ar": "ستمطر بعد الظهر.",
-  "en": "A prediction about today."
+  "en": "A prediction about today.",
+  "fr": "Une prévision pour aujourd'hui."
  },
  "ar|A2|listening|2|1": {
   "ar": "إذا كان الجو مشمسا، سنمشي.",
-  "en": "Plan depends on weather."
+  "en": "Plan depends on weather.",
+  "fr": "Le plan dépend du temps."
  },
  "ar|A2|speaking|0|0": {
   "ar": "بكم هذا القميص؟",
-  "en": "How much is this shirt?"
+  "en": "How much is this shirt?",
+  "fr": "Combien coûte cette chemise ?"
  },
  "ar|A2|speaking|0|1": {
   "ar": "هل عندك لون أزرق؟",
-  "en": "Ask for a colour."
+  "en": "Ask for a colour.",
+  "fr": "Demander une couleur."
  },
  "ar|A2|speaking|1|0": {
   "ar": "عذرا، كيف أصل إلى المحطة؟",
-  "en": "Excuse me, how do I get to the station?"
+  "en": "Excuse me, how do I get to the station?",
+  "fr": "Excusez-moi, comment aller à la gare ?"
  },
  "ar|A2|speaking|1|1": {
   "ar": "امش مستقيما ثم انعطف يسارا.",
-  "en": "Walk straight and then turn left."
+  "en": "Walk straight and then turn left.",
+  "fr": "Allez tout droit puis tournez à gauche."
  },
  "ar|A2|speaking|2|0": {
   "ar": "الليلة الماضية شاهدت فيلما.",
-  "en": "Last night I watched a film."
+  "en": "Last night I watched a film.",
+  "fr": "Hier soir, j'ai regardé un film."
  },
  "ar|A2|speaking|2|1": {
   "ar": "زرنا عمي يوم الجمعة.",
-  "en": "We visited my uncle on Friday."
+  "en": "We visited my uncle on Friday.",
+  "fr": "Nous avons visité mon oncle vendredi."
  },
  "ar|A2|grammar|0|0": {
   "ar": "عملت حتى الثامنة.",
-  "en": "I worked until eight."
+  "en": "I worked until eight.",
+  "fr": "J'ai travaillé jusqu'à huit heures."
  },
  "ar|A2|grammar|0|1": {
   "ar": "درست طوال الليل.",
-  "en": "She studied all night."
+  "en": "She studied all night.",
+  "fr": "Elle a étudié toute la nuit."
  },
  "ar|A2|grammar|1|0": {
   "ar": "هذا الهاتف أرخص من ذلك.",
-  "en": "This phone is cheaper than that one."
+  "en": "This phone is cheaper than that one.",
+  "fr": "Ce téléphone est moins cher que celui-là."
  },
  "ar|A2|grammar|1|1": {
   "ar": "القطار أكثر راحة من الحافلة.",
-  "en": "The train is more comfortable than the bus."
+  "en": "The train is more comfortable than the bus.",
+  "fr": "Le train est plus confortable que le bus."
  },
  "ar|A2|grammar|2|0": {
   "ar": "سوف نسافر في يوليو.",
-  "en": "We will travel in July."
+  "en": "We will travel in July.",
+  "fr": "Nous voyagerons en juillet."
  },
  "ar|A2|grammar|2|1": {
   "ar": "هو سوف يبدأ دورة جديدة.",
-  "en": "He will start a new course."
+  "en": "He will start a new course.",
+  "fr": "Il commencera une nouvelle formation."
  },
  "ar|A2|vocabulary|0|0": {
   "ar": "الموعد النهائي يوم الجمعة.",
-  "en": "deadline = the last day."
+  "en": "deadline = the last day.",
+  "fr": "deadline = le dernier jour."
  },
  "ar|A2|vocabulary|0|1": {
   "ar": "ساعدني زميلي.",
-  "en": "colleague = the person you work with."
+  "en": "colleague = the person you work with.",
+  "fr": "colleague = la personne avec qui on travaille."
  },
  "ar|A2|vocabulary|1|0": {
   "ar": "حجزت تذكرة عبر الإنترنت.",
-  "en": "I booked a ticket online."
+  "en": "I booked a ticket online.",
+  "fr": "J'ai réservé un billet en ligne."
  },
  "ar|A2|vocabulary|1|1": {
   "ar": "أمتعتي ثقيلة.",
-  "en": "luggage = the bags you travel with."
+  "en": "luggage = the bags you travel with.",
+  "fr": "luggage = les bagages avec lesquels on voyage."
  },
  "ar|A2|vocabulary|2|0": {
   "ar": "أتناول الفطور في السابعة.",
-  "en": "The first meal of the day."
+  "en": "The first meal of the day.",
+  "fr": "Le premier repas de la journée."
  },
  "ar|A2|vocabulary|2|1": {
   "ar": "هذا الحساء مالح جدا.",
-  "en": "salty = full of salt."
+  "en": "salty = full of salt.",
+  "fr": "salty = plein de sel."
  },
  "ar|B1|reading|0|0": {
   "ar": "القطار يتحرك الساعة 7:40 من الرصيف 3.",
@@ -2018,182 +2090,218 @@ window.VEXA_MEANING = {
  "zh|A2|reading|0|0": {
   "zh": "马上到，十分钟。",
   "en": "arriving in ten minutes.",
-  "ar": "سأصل حالا، عشر دقائق."
+  "ar": "سأصل حالا، عشر دقائق.",
+  "fr": "j'arrive dans dix minutes"
  },
  "zh|A2|reading|0|1": {
   "zh": "我在忙，等一下。",
   "en": "I am busy, wait a moment.",
-  "ar": "أنا مشغول، انتظر قليلا."
+  "ar": "أنا مشغول، انتظر قليلا.",
+  "fr": "je suis occupé, un instant"
  },
  "zh|A2|reading|1|0": {
   "zh": "七点四十出发，九点零五到达。",
   "en": "leaves at 7:40, arrives at 9:05.",
-  "ar": "المغادرة 7:40، الوصول 9:05."
+  "ar": "المغادرة 7:40، الوصول 9:05.",
+  "fr": "départ 7 h 40, arrivée 9 h 05"
  },
  "zh|A2|reading|1|1": {
   "zh": "周一到周五。",
   "en": "Monday to Friday.",
-  "ar": "من الاثنين إلى الجمعة."
+  "ar": "من الاثنين إلى الجمعة.",
+  "fr": "du lundi au vendredi"
  },
  "zh|A2|reading|2|0": {
   "zh": "烤鸡配米饭。",
   "en": "grilled chicken with rice.",
-  "ar": "دجاج مشوي مع الأرز."
+  "ar": "دجاج مشوي مع الأرز.",
+  "fr": "poulet grillé avec du riz"
  },
  "zh|A2|reading|2|1": {
   "zh": "主菜含饮料。",
   "en": "mains include a drink.",
-  "ar": "الأطباق الرئيسية تشمل مشروبا."
+  "ar": "الأطباق الرئيسية تشمل مشروبا.",
+  "fr": "les plats principaux comprennent une boisson"
  },
  "zh|A2|writing|0|0": {
   "zh": "你好，我需要那个文件。谢谢。",
   "en": "Hello, I need that file. Thanks.",
-  "ar": "مرحبا، أحتاج ذلك الملف. شكرا."
+  "ar": "مرحبا، أحتاج ذلك الملف. شكرا.",
+  "fr": "Bonjour, j'ai besoin de ce fichier. Merci."
  },
  "zh|A2|writing|0|1": {
   "zh": "明天见。",
   "en": "see you tomorrow.",
-  "ar": "أراك غدا."
+  "ar": "أراك غدا.",
+  "fr": "à demain"
  },
  "zh|A2|writing|1|0": {
   "zh": "钥匙在垫子下面。",
   "en": "the key is under the mat.",
-  "ar": "المفتاح تحت السجادة."
+  "ar": "المفتاح تحت السجادة.",
+  "fr": "la clé est sous le paillasson"
  },
  "zh|A2|writing|1|1": {
   "zh": "请给我打电话。",
   "en": "please call me.",
-  "ar": "من فضلك اتصل بي."
+  "ar": "من فضلك اتصل بي.",
+  "fr": "appelez-moi, s'il vous plaît"
  },
  "zh|A2|writing|2|0": {
   "zh": "我九点开始工作，六点结束。",
   "en": "I start at nine and finish at six.",
-  "ar": "أبدأ العمل في التاسعة وأنتهي في السادسة."
+  "ar": "أبدأ العمل في التاسعة وأنتهي في السادسة.",
+  "fr": "je commence à neuf heures et je finis à six heures"
  },
  "zh|A2|writing|2|1": {
   "zh": "然后我回家了。",
   "en": "then I went home.",
-  "ar": "ثم عدت إلى البيت."
+  "ar": "ثم عدت إلى البيت.",
+  "fr": "puis je suis rentré"
  },
  "zh|A2|listening|0|0": {
   "zh": "你说什么？",
   "en": "what did you say?",
-  "ar": "ماذا قلت؟"
+  "ar": "ماذا قلت؟",
+  "fr": "qu'avez-vous dit ?"
  },
  "zh|A2|listening|0|1": {
   "zh": "不用了。",
   "en": "no need.",
-  "ar": "لا حاجة."
+  "ar": "لا حاجة.",
+  "fr": "pas besoin"
  },
  "zh|A2|listening|1|0": {
   "zh": "我的号码是零七九，双四，二一。",
   "en": "079, 44, 21.",
-  "ar": "رقمي 079، 44، 21."
+  "ar": "رقمي 079، 44، 21.",
+  "fr": "079, 44, 21"
  },
  "zh|A2|listening|1|1": {
   "zh": "姓王，王。",
   "en": "the surname is Wang.",
-  "ar": "اسم العائلة وانغ."
+  "ar": "اسم العائلة وانغ.",
+  "fr": "le nom de famille est Wang"
  },
  "zh|A2|listening|2|0": {
   "zh": "下午会下雨。",
   "en": "it will rain in the afternoon.",
-  "ar": "ستمطر بعد الظهر."
+  "ar": "ستمطر بعد الظهر.",
+  "fr": "il pleuvra cet après-midi"
  },
  "zh|A2|listening|2|1": {
   "zh": "如果晴天，我们就去公园。",
   "en": "if it is sunny we will go to the park.",
-  "ar": "إذا كان الجو مشمسا سنذهب إلى الحديقة."
+  "ar": "إذا كان الجو مشمسا سنذهب إلى الحديقة.",
+  "fr": "s'il fait beau, nous irons au parc"
  },
  "zh|A2|speaking|0|0": {
   "zh": "这个多少钱？",
   "en": "how much is this?",
-  "ar": "بكم هذا؟"
+  "ar": "بكم هذا؟",
+  "fr": "combien ça coûte ?"
  },
  "zh|A2|speaking|0|1": {
   "zh": "太贵了，便宜一点吧。",
   "en": "too expensive, a bit cheaper please.",
-  "ar": "غال جدا، أرخص قليلا من فضلك."
+  "ar": "غال جدا، أرخص قليلا من فضلك.",
+  "fr": "trop cher, un peu moins s'il vous plaît"
  },
  "zh|A2|speaking|1|0": {
   "zh": "请问，车站在哪里？",
   "en": "excuse me, where is the station?",
-  "ar": "عذرا، أين المحطة؟"
+  "ar": "عذرا، أين المحطة؟",
+  "fr": "excusez-moi, où est la gare ?"
  },
  "zh|A2|speaking|1|1": {
   "zh": "一直走，然后左转。",
   "en": "go straight then turn left.",
-  "ar": "امش مستقيما ثم انعطف يسارا."
+  "ar": "امش مستقيما ثم انعطف يسارا.",
+  "fr": "allez tout droit puis tournez à gauche"
  },
  "zh|A2|speaking|2|0": {
   "zh": "昨天晚上我看了一个电影。",
   "en": "last night I watched a film.",
-  "ar": "الليلة الماضية شاهدت فيلما."
+  "ar": "الليلة الماضية شاهدت فيلما.",
+  "fr": "hier soir j'ai regardé un film"
  },
  "zh|A2|speaking|2|1": {
   "zh": "上个月我们去了柏林。",
   "en": "last month we went to Berlin.",
-  "ar": "الشهر الماضي ذهبنا إلى برلين."
+  "ar": "الشهر الماضي ذهبنا إلى برلين.",
+  "fr": "le mois dernier nous sommes allés à Berlin"
  },
  "zh|A2|grammar|0|0": {
   "zh": "我买了一个手机。",
   "en": "I bought a phone.",
-  "ar": "اشتريت هاتفا."
+  "ar": "اشتريت هاتفا.",
+  "fr": "j'ai acheté un téléphone"
  },
  "zh|A2|grammar|0|1": {
   "zh": "他走了。",
   "en": "he has left.",
-  "ar": "لقد رحل."
+  "ar": "لقد رحل.",
+  "fr": "il est parti"
  },
  "zh|A2|grammar|1|0": {
   "zh": "火车比飞机便宜。",
   "en": "the train is cheaper than the plane.",
-  "ar": "القطار أرخص من الطائرة."
+  "ar": "القطار أرخص من الطائرة.",
+  "fr": "le train est moins cher que l'avion"
  },
  "zh|A2|grammar|1|1": {
   "zh": "这是最好的。",
   "en": "this is the best.",
-  "ar": "هذا هو الأفضل."
+  "ar": "هذا هو الأفضل.",
+  "fr": "c'est le meilleur"
  },
  "zh|A2|grammar|2|0": {
   "zh": "我们要去旅行。",
   "en": "we are going to travel.",
-  "ar": "سنذهب في رحلة."
+  "ar": "سنذهب في رحلة.",
+  "fr": "nous allons voyager"
  },
  "zh|A2|grammar|2|1": {
   "zh": "明天会更好。",
   "en": "tomorrow will be better.",
-  "ar": "غدا سيكون أفضل."
+  "ar": "غدا سيكون أفضل.",
+  "fr": "demain sera mieux"
  },
  "zh|A2|vocabulary|0|0": {
   "zh": "我有一场会议。",
   "en": "I have a meeting.",
-  "ar": "عندي اجتماع."
+  "ar": "عندي اجتماع.",
+  "fr": "j'ai une réunion"
  },
  "zh|A2|vocabulary|0|1": {
   "zh": "这是我的同事。",
   "en": "this is my colleague.",
-  "ar": "هذا زميلي."
+  "ar": "هذا زميلي.",
+  "fr": "voici mon collègue"
  },
  "zh|A2|vocabulary|1|0": {
   "zh": "我的行李很重。",
   "en": "my luggage is heavy.",
-  "ar": "أمتعتي ثقيلة."
+  "ar": "أمتعتي ثقيلة.",
+  "fr": "mes bagages sont lourds"
  },
  "zh|A2|vocabulary|1|1": {
   "zh": "我买了票。",
   "en": "I bought a ticket.",
-  "ar": "اشتريت تذكرة."
+  "ar": "اشتريت تذكرة.",
+  "fr": "j'ai acheté un billet"
  },
  "zh|A2|vocabulary|2|0": {
   "zh": "我喜欢辣的菜。",
   "en": "I like spicy food.",
-  "ar": "أحب الطعام الحار."
+  "ar": "أحب الطعام الحار.",
+  "fr": "j'aime la nourriture épicée"
  },
  "zh|A2|vocabulary|2|1": {
   "zh": "这个汤太咸了。",
   "en": "this soup is too salty.",
-  "ar": "هذا الحساء مالح جدا."
+  "ar": "هذا الحساء مالح جدا.",
+  "fr": "cette soupe est trop salée"
  },
  "zh|B1|reading|0|0": {
   "zh": "火车七点四十开，三号站台。",
@@ -2678,182 +2786,218 @@ window.VEXA_MEANING = {
  "de|A2|reading|0|0": {
   "de": "Bin gleich da, zehn Minuten.",
   "en": "I will be there in ten minutes.",
-  "ar": "سأصل حالا، عشر دقائق."
+  "ar": "سأصل حالا، عشر دقائق.",
+  "fr": "J'arriverai dans dix minutes."
  },
  "de|A2|reading|0|1": {
   "de": "Kann heute nicht kommen, sorry.",
   "en": "I cannot come today.",
-  "ar": "لا أستطيع الحضور اليوم، آسف."
+  "ar": "لا أستطيع الحضور اليوم، آسف.",
+  "fr": "Je ne peux pas venir aujourd'hui."
  },
  "de|A2|reading|1|0": {
   "de": "Abfahrt 7:40, Ankunft 9:05, Gleis 3.",
   "en": "Leaves at 7:40, arrives at 9:05, platform 3.",
-  "ar": "المغادرة 7:40، الوصول 9:05، الرصيف 3."
+  "ar": "المغادرة 7:40، الوصول 9:05، الرصيف 3.",
+  "fr": "Départ 7 h 40, arrivée 9 h 05, voie 3."
  },
  "de|A2|reading|1|1": {
   "de": "Montag bis Freitag.",
   "en": "Monday to Friday only.",
-  "ar": "من الاثنين إلى الجمعة."
+  "ar": "من الاثنين إلى الجمعة.",
+  "fr": "Du lundi au vendredi seulement."
  },
  "de|A2|reading|2|0": {
   "de": "Hähnchen mit Reis.",
   "en": "Chicken with rice, rice is included.",
-  "ar": "دجاج مع الأرز، الأرز مشمول."
+  "ar": "دجاج مع الأرز، الأرز مشمول.",
+  "fr": "Poulet avec du riz, riz compris."
  },
  "de|A2|reading|2|1": {
   "de": "Alle Hauptgerichte mit Getränk.",
   "en": "Every main includes a drink.",
-  "ar": "كل طبق رئيسي مع مشروب."
+  "ar": "كل طبق رئيسي مع مشروب.",
+  "fr": "Chaque plat principal comprend une boisson."
  },
  "de|A2|writing|0|0": {
   "de": "Hallo Omar, können wir uns morgen um 10 treffen? Danke, Sara.",
   "en": "Hi Omar, can we meet tomorrow at 10? Thanks, Sara.",
-  "ar": "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة."
+  "ar": "مرحبا عمر، هل نلتقي غدا الساعة 10؟ شكرا، سارة.",
+  "fr": "Salut Omar, on peut se voir demain à 10 h ? Merci, Sara."
  },
  "de|A2|writing|0|1": {
   "de": "Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle.",
   "en": "Dear Sir or Madam, I am applying for the position.",
-  "ar": "حضرة السيد المحترم، أتقدم للوظيفة."
+  "ar": "حضرة السيد المحترم، أتقدم للوظيفة.",
+  "fr": "Madame, Monsieur, je postule pour le poste."
  },
  "de|A2|writing|1|0": {
   "de": "Der Schlüssel liegt unter der Matte.",
   "en": "The key is under the mat.",
-  "ar": "المفتاح تحت السجادة."
+  "ar": "المفتاح تحت السجادة.",
+  "fr": "La clé est sous le paillasson."
  },
  "de|A2|writing|1|1": {
   "de": "Bitte ruf mich heute zurück.",
   "en": "Please call me back today.",
-  "ar": "من فضلك اتصل بي اليوم."
+  "ar": "من فضلك اتصل بي اليوم.",
+  "fr": "Rappelez-moi aujourd'hui, s'il vous plaît."
  },
  "de|A2|writing|2|0": {
   "de": "Ich habe bis vier gearbeitet.",
   "en": "I worked until four.",
-  "ar": "عملت حتى الرابعة."
+  "ar": "عملت حتى الرابعة.",
+  "fr": "J'ai travaillé jusqu'à quatre heures."
  },
  "de|A2|writing|2|1": {
   "de": "Danach bin ich nach Hause gegangen.",
   "en": "After that I went home.",
-  "ar": "بعد ذلك ذهبت إلى البيت."
+  "ar": "بعد ذلك ذهبت إلى البيت.",
+  "fr": "Ensuite je suis rentré."
  },
  "de|A2|listening|0|0": {
   "de": "Ich hab keine Zeit.",
   "en": "Ich habe keine Zeit.",
-  "ar": "ليس عندي وقت."
+  "ar": "ليس عندي وقت.",
+  "fr": "Je n'ai pas le temps."
  },
  "de|A2|listening|0|1": {
   "de": "Hab ich nicht gesehen.",
   "en": "Das habe ich nicht gesehen.",
-  "ar": "لم أر ذلك."
+  "ar": "لم أر ذلك.",
+  "fr": "Je n'ai pas vu ça."
  },
  "de|A2|listening|1|0": {
   "de": "Meine Nummer ist null sieben neun, doppelt vier, zwei eins.",
   "en": "My number is zero seven nine, double four, two one.",
-  "ar": "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد."
+  "ar": "رقمي صفر سبعة تسعة، أربعة مكرر، اثنان واحد.",
+  "fr": "Mon numéro est zéro sept neuf, double quatre, deux un."
  },
  "de|A2|listening|1|1": {
   "de": "Das ist K wie Kaufmann, A, R, I, M.",
   "en": "That is K as in Kaufmann, A, R, I, M.",
-  "ar": "الاسم ك، أ، ر، ي، م."
+  "ar": "الاسم ك، أ، ر، ي، م.",
+  "fr": "K comme Kaufmann, A, R, I, M."
  },
  "de|A2|listening|2|0": {
   "de": "Es wird heute Nachmittag regnen.",
   "en": "It will rain this afternoon.",
-  "ar": "ستمطر بعد الظهر اليوم."
+  "ar": "ستمطر بعد الظهر اليوم.",
+  "fr": "Il pleuvra cet après-midi."
  },
  "de|A2|listening|2|1": {
   "de": "Wenn die Sonne scheint, gehen wir spazieren.",
   "en": "If it is sunny we will walk.",
-  "ar": "إذا أشرقت الشمس سنتمشى."
+  "ar": "إذا أشرقت الشمس سنتمشى.",
+  "fr": "S'il fait beau, nous irons marcher."
  },
  "de|A2|speaking|0|0": {
   "de": "Wie viel kostet dieses Hemd?",
   "en": "How much does this shirt cost?",
-  "ar": "بكم هذا القميص؟"
+  "ar": "بكم هذا القميص؟",
+  "fr": "Combien coûte cette chemise ?"
  },
  "de|A2|speaking|0|1": {
   "de": "Haben Sie das in Blau?",
   "en": "Ask for a colour.",
-  "ar": "هل عندك هذا بالأزرق؟"
+  "ar": "هل عندك هذا بالأزرق؟",
+  "fr": "Demander une couleur."
  },
  "de|A2|speaking|1|0": {
   "de": "Entschuldigung, wie komme ich zum Bahnhof?",
   "en": "Excuse me, how do I get to the station?",
-  "ar": "عذرا، كيف أصل إلى المحطة؟"
+  "ar": "عذرا، كيف أصل إلى المحطة؟",
+  "fr": "Excusez-moi, comment aller à la gare ?"
  },
  "de|A2|speaking|1|1": {
   "de": "Gehen Sie geradeaus und dann links.",
   "en": "Go straight and then left.",
-  "ar": "امش مستقيما ثم يسارا."
+  "ar": "امش مستقيما ثم يسارا.",
+  "fr": "Allez tout droit puis à gauche."
  },
  "de|A2|speaking|2|0": {
   "de": "Gestern habe ich einen Film gesehen.",
   "en": "Yesterday I watched a film.",
-  "ar": "أمس شاهدت فيلما."
+  "ar": "أمس شاهدت فيلما.",
+  "fr": "Hier, j'ai regardé un film."
  },
  "de|A2|speaking|2|1": {
   "de": "Letzte Woche sind wir nach Berlin gefahren.",
   "en": "Last week we went to Berlin.",
-  "ar": "الأسبوع الماضي ذهبنا إلى برلين."
+  "ar": "الأسبوع الماضي ذهبنا إلى برلين.",
+  "fr": "La semaine dernière, nous sommes allés à Berlin."
  },
  "de|A2|grammar|0|0": {
   "de": "Ich habe gestern gearbeitet.",
   "en": "I worked yesterday.",
-  "ar": "عملت أمس."
+  "ar": "عملت أمس.",
+  "fr": "J'ai travaillé hier."
  },
  "de|A2|grammar|0|1": {
   "de": "Wir sind nach Berlin gefahren.",
   "en": "We drove to Berlin.",
-  "ar": "سافرنا إلى برلين."
+  "ar": "سافرنا إلى برلين.",
+  "fr": "Nous sommes allés à Berlin."
  },
  "de|A2|grammar|1|0": {
   "de": "Das Handy ist billiger als das andere.",
   "en": "The phone is cheaper than the other one.",
-  "ar": "الهاتف أرخص من الآخر."
+  "ar": "الهاتف أرخص من الآخر.",
+  "fr": "Le téléphone est moins cher que l'autre."
  },
  "de|A2|grammar|1|1": {
   "de": "Der Zug ist bequemer als der Bus.",
   "en": "The train is more comfortable than the bus.",
-  "ar": "القطار أكثر راحة من الحافلة."
+  "ar": "القطار أكثر راحة من الحافلة.",
+  "fr": "Le train est plus confortable que le bus."
  },
  "de|A2|grammar|2|0": {
   "de": "Wir werden im Juli reisen.",
   "en": "We will travel in July.",
-  "ar": "سنسافر في يوليو."
+  "ar": "سنسافر في يوليو.",
+  "fr": "Nous voyagerons en juillet."
  },
  "de|A2|grammar|2|1": {
   "de": "Es wird besser werden.",
   "en": "It will get better.",
-  "ar": "سيتحسن الأمر."
+  "ar": "سيتحسن الأمر.",
+  "fr": "Ça ira mieux."
  },
  "de|A2|vocabulary|0|0": {
   "de": "Die Besprechung ist am Freitag.",
   "en": "The meeting is on Friday.",
-  "ar": "الاجتماع يوم الجمعة."
+  "ar": "الاجتماع يوم الجمعة.",
+  "fr": "La réunion est vendredi."
  },
  "de|A2|vocabulary|0|1": {
   "de": "Mein Kollege hilft mir.",
   "en": "Kollege = the person you work with.",
-  "ar": "زميلي يساعدني."
+  "ar": "زميلي يساعدني.",
+  "fr": "Kollege = la personne avec qui on travaille."
  },
  "de|A2|vocabulary|1|0": {
   "de": "Mein Gepäck ist schwer.",
   "en": "My luggage is heavy.",
-  "ar": "أمتعتي ثقيلة."
+  "ar": "أمتعتي ثقيلة.",
+  "fr": "Mes bagages sont lourds."
  },
  "de|A2|vocabulary|1|1": {
   "de": "Ich habe eine Fahrkarte gekauft.",
   "en": "I bought a ticket.",
-  "ar": "اشتريت تذكرة."
+  "ar": "اشتريت تذكرة.",
+  "fr": "J'ai acheté un billet."
  },
  "de|A2|vocabulary|2|0": {
   "de": "Ich esse gern scharfes Essen.",
   "en": "I like spicy food.",
-  "ar": "أحب الطعام الحار."
+  "ar": "أحب الطعام الحار.",
+  "fr": "J'aime la nourriture épicée."
  },
  "de|A2|vocabulary|2|1": {
   "de": "Die Suppe ist zu salzig.",
   "en": "The soup is too salty.",
-  "ar": "الحساء مالح جدا."
+  "ar": "الحساء مالح جدا.",
+  "fr": "La soupe est trop salée."
  },
  "de|B1|reading|0|0": {
   "de": "Der Zug fährt um 7:40 von Gleis 3.",
