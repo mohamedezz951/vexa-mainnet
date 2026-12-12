@@ -346,3 +346,54 @@ input.opt::placeholder{color:var(--text-mute)}
   border-radius:8px;padding:7px 10px}
 .rtl .say-note{direction:rtl;text-align:right}
 .say-note-text{margin-top:4px;color:#fff;font-weight:600}
+
+/* ===== density pass: compact, mobile-first ===== */
+:root{--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px}
+.topbar{height:48px;min-height:48px;padding:0 14px}
+.topbar .top-right{gap:8px}
+.topbar .brand-name{font-size:15px}
+.topbar .xp{font-size:11.5px;padding:3px 8px}
+.topbar .who{font-size:12px;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar .streak{font-size:12px}
+.mylang select{padding:3px 4px;font-size:11.5px;max-width:88px}
+
+main, .wrap{padding-top:14px}
+h1{font-size:22px;margin:6px 0 4px}
+.lead{font-size:13px;margin:0 0 12px}
+.eyebrow{font-size:10.5px;letter-spacing:.10em;margin-bottom:4px}
+
+.card{padding:12px 14px;border-radius:12px;box-shadow:none;border-color:rgba(255,255,255,.07)}
+.card:active{transform:none}
+
+/* home tiles */
+.grid{gap:10px}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.two .card .name{margin-top:6px!important;font-size:15px;line-height:1.15}
+.grid.two .card .native{margin-top:1px;font-size:11.5px}
+.grid.two .card .row{margin-top:6px!important;align-items:center!important}
+.grid.two .card .sub{font-size:11px;margin:0!important}
+.ring{width:34px;height:34px}
+.ring .pct{font-size:10px}
+
+/* level / skill lists become tight rows */
+.grid.three{grid-template-columns:1fr;gap:8px}
+.grid.three .card{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 12px}
+.grid.three .card .name{margin:0!important;font-size:14.5px;min-width:34px}
+.grid.three .card .sub{margin:0!important;font-size:11.5px;color:var(--text-mute)}
+.grid.three .card .flag-ico{width:24px;height:24px;font-size:13px;flex:0 0 auto;margin:0!important}
+.grid.three .card .barline{flex:1 1 auto;margin:0!important;height:4px}
+.grid.three .card .ring{width:28px;height:28px}
+
+/* lesson */
+.lesson-body{padding:14px 16px;border-radius:12px}
+.lesson-body p{font-size:13.5px;margin:0 0 8px}
+.lesson-body ul{margin:0 0 12px;padding-left:16px}
+.lesson-body li{font-size:12.5px;margin:2px 0}
+.ex{margin-top:4px}
+.ex>div{padding:8px 0}
+.ex-line{min-height:0}
+.ex-text{font-size:15px}
+.ex-tr{font-size:11.5px;margin-top:2px}
+.icon-btn{width:30px;height:30px;font-size:13px}
+.back{font-size:11.5px}
+.say-note{font-size:11.5px;padding:6px 9px}
