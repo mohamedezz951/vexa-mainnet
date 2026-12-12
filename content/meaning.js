@@ -1200,76 +1200,100 @@ window.VEXA_MEANING = {
   "ar": "بقيت الأسعار مستقرة لمدة سنة."
  },
  "en|B2|reading|0|0": {
-  "en": "Remote work raises productivity, since workers lose less time commuting."
+  "en": "Remote work raises productivity, since workers lose less time commuting.",
+  "ar": "العمل عن بعد يرفع الإنتاجية لأن العاملين يفقدون وقتا أقل في الطريق."
  },
  "en|B2|reading|0|1": {
-  "en": "The data is limited, so the conclusion is cautious."
+  "en": "The data is limited, so the conclusion is cautious.",
+  "ar": "البيانات محدودة، لذلك الاستنتاج حذر."
  },
  "en|B2|reading|1|0": {
-  "en": "Everyone knows the new system is faster, so we should adopt it."
+  "en": "Everyone knows the new system is faster, so we should adopt it.",
+  "ar": "الجميع يعرف أن النظام الجديد أسرع، لذلك ينبغي تبنيه."
  },
  "en|B2|reading|1|1": {
-  "en": "Our sales fell after the redesign, so the redesign caused it."
+  "en": "Our sales fell after the redesign, so the redesign caused it.",
+  "ar": "انخفضت مبيعاتنا بعد إعادة التصميم، لذلك كان التصميم هو السبب."
  },
  "en|B2|writing|0|0": {
-  "en": "While the plan is expensive, it saves money within three years."
+  "en": "While the plan is expensive, it saves money within three years.",
+  "ar": "رغم أن الخطة مكلفة، فهي توفر المال خلال ثلاث سنوات."
  },
  "en|B2|writing|0|1": {
-  "en": "Critics argue it is slow; however, the results are reliable."
+  "en": "Critics argue it is slow; however, the results are reliable.",
+  "ar": "يقول النقاد إنها بطيئة؛ لكن النتائج موثوقة."
  },
  "en|B2|writing|1|0": {
-  "en": "The report argues that remote work raises productivity but strains junior staff."
+  "en": "The report argues that remote work raises productivity but strains junior staff.",
+  "ar": "يرى التقرير أن العمل عن بعد يرفع الإنتاجية لكنه يرهق الموظفين الجدد."
  },
  "en|B2|writing|1|1": {
-  "en": "The data suggests the trend is slowing."
+  "en": "The data suggests the trend is slowing.",
+  "ar": "تشير البيانات إلى أن الاتجاه يتباطأ."
  },
  "en|B2|listening|0|0": {
-  "en": "That is interesting, I suppose."
+  "en": "That is interesting, I suppose.",
+  "ar": "هذا مثير للاهتمام، على ما أظن."
  },
  "en|B2|listening|0|1": {
-  "en": "It is fine, really."
+  "en": "It is fine, really.",
+  "ar": "الأمر جيد، حقا."
  },
  "en|B2|listening|1|0": {
-  "en": "So basically, what we did was, we cut the budget."
+  "en": "So basically, what we did was, we cut the budget.",
+  "ar": "إذن باختصار، ما فعلناه هو أننا خفضنا الميزانية."
  },
  "en|B2|listening|1|1": {
-  "en": "I mean, it is not that it failed, exactly."
+  "en": "I mean, it is not that it failed, exactly.",
+  "ar": "أعني، الأمر ليس أنه فشل تماما."
  },
  "en|B2|speaking|0|0": {
-  "en": "Would you be able to send it by Thursday?"
+  "en": "Would you be able to send it by Thursday?",
+  "ar": "هل يمكنك إرساله بحلول الخميس؟"
  },
  "en|B2|speaking|0|1": {
-  "en": "If that is not possible, Friday works too."
+  "en": "If that is not possible, Friday works too.",
+  "ar": "إن لم يكن ذلك ممكنا، فالجمعة تناسب أيضا."
  },
  "en|B2|speaking|1|0": {
-  "en": "I understand the concern about cost. What if we start with one team?"
+  "en": "I understand the concern about cost. What if we start with one team?",
+  "ar": "أفهم القلق بشأن التكلفة. ما رأيك أن نبدأ بفريق واحد؟"
  },
  "en|B2|speaking|1|1": {
-  "en": "What would need to be true for this to work for you?"
+  "en": "What would need to be true for this to work for you?",
+  "ar": "ما الذي يجب أن يتحقق ليعمل هذا معك؟"
  },
  "en|B2|grammar|0|0": {
-  "en": "If you finish early, call me."
+  "en": "If you finish early, call me.",
+  "ar": "إذا انتهيت مبكرا فاتصل بي."
  },
  "en|B2|grammar|0|1": {
-  "en": "Unless we leave now, we will be late."
+  "en": "Unless we leave now, we will be late.",
+  "ar": "إن لم نخرج الآن سأتأخر."
  },
  "en|B2|grammar|1|0": {
-  "en": "The team which finished first gets the budget."
+  "en": "The team which finished first gets the budget.",
+  "ar": "الفريق الذي انتهى أولا يحصل على الميزانية."
  },
  "en|B2|grammar|1|1": {
-  "en": "The client who complained was right."
+  "en": "The client who complained was right.",
+  "ar": "العميل الذي اشتكى كان على حق."
  },
  "en|B2|vocabulary|0|0": {
-  "en": "We need to negotiate the budget."
+  "en": "We need to negotiate the budget.",
+  "ar": "علينا التفاوض على الميزانية."
  },
  "en|B2|vocabulary|0|1": {
-  "en": "The invoice is due next week."
+  "en": "The invoice is due next week.",
+  "ar": "الفاتورة مستحقة الأسبوع القادم."
  },
  "en|B2|vocabulary|1|0": {
-  "en": "Revenue grew but profit fell."
+  "en": "Revenue grew but profit fell.",
+  "ar": "ارتفعت الإيرادات لكن الربح انخفض."
  },
  "en|B2|vocabulary|1|1": {
-  "en": "The forecast was revised twice."
+  "en": "The forecast was revised twice.",
+  "ar": "تم تعديل التوقعات مرتين."
  },
  "en|C1|reading|0|0": {
   "en": "The proposal, which critics call ambitious, has yet to be tested."
@@ -2245,99 +2269,123 @@ window.VEXA_MEANING = {
  },
  "zh|B2|reading|0|0": {
   "zh": "远程工作提高效率，因为通勤时间少了。",
-  "en": "remote work raises productivity because commuting time is gone."
+  "en": "remote work raises productivity because commuting time is gone.",
+  "ar": "العمل عن بعد يرفع الكفاءة لأن وقت الطريق قل."
  },
  "zh|B2|reading|0|1": {
   "zh": "数据有限，所以结论谨慎。",
-  "en": "the data is limited, so the conclusion is cautious."
+  "en": "the data is limited, so the conclusion is cautious.",
+  "ar": "البيانات محدودة، لذلك الاستنتاج حذر."
  },
  "zh|B2|reading|1|0": {
   "zh": "大家都知道新系统更快，所以我们应该采用。",
-  "en": "everyone knows the new system is faster, so we should adopt it."
+  "en": "everyone knows the new system is faster, so we should adopt it.",
+  "ar": "الجميع يعرف أن النظام الجديد أسرع، لذلك ينبغي أن نتبناه."
  },
  "zh|B2|reading|1|1": {
   "zh": "销售下降是在改版之后，所以改版是原因。",
-  "en": "sales fell after the redesign, so the redesign is the cause."
+  "en": "sales fell after the redesign, so the redesign is the cause.",
+  "ar": "انخفضت المبيعات بعد إعادة التصميم، لذلك كان هو السبب."
  },
  "zh|B2|writing|0|0": {
   "zh": "虽然计划很贵，但是三年内省下钱。",
-  "en": "although the plan is expensive, it saves money within three years."
+  "en": "although the plan is expensive, it saves money within three years.",
+  "ar": "رغم أن الخطة مكلفة، توفر المال خلال ثلاث سنوات."
  },
  "zh|B2|writing|0|1": {
   "zh": "批评者说太慢，但是结果可靠。",
-  "en": "critics say it is slow, but the results are reliable."
+  "en": "critics say it is slow, but the results are reliable.",
+  "ar": "يقول النقاد إنها بطيئة، لكن النتائج موثوقة."
  },
  "zh|B2|writing|1|0": {
   "zh": "报告认为远程工作提高效率，但给新员工压力。",
-  "en": "the report argues remote work raises productivity but strains new staff."
+  "en": "the report argues remote work raises productivity but strains new staff.",
+  "ar": "يرى التقرير أن العمل عن بعد يرفع الإنتاجية لكنه يضغط على الموظفين الجدد."
  },
  "zh|B2|writing|1|1": {
   "zh": "数据显示趋势在放缓。",
-  "en": "the data shows the trend is slowing."
+  "en": "the data shows the trend is slowing.",
+  "ar": "البيانات تدل على أن الاتجاه يتباطأ."
  },
  "zh|B2|listening|0|0": {
   "zh": "还行吧。",
-  "en": "it is okay, without enthusiasm."
+  "en": "it is okay, without enthusiasm.",
+  "ar": "لا بأس بها."
  },
  "zh|B2|listening|0|1": {
   "zh": "可能吧。",
-  "en": "maybe, meaning probably not."
+  "en": "maybe, meaning probably not.",
+  "ar": "ربما."
  },
  "zh|B2|listening|1|0": {
   "zh": "还行吧。",
-  "en": "it is okay, without enthusiasm."
+  "en": "it is okay, without enthusiasm.",
+  "ar": "لا بأس بها."
  },
  "zh|B2|listening|1|1": {
   "zh": "可能吧。",
-  "en": "maybe, meaning probably not."
+  "en": "maybe, meaning probably not.",
+  "ar": "ربما."
  },
  "zh|B2|speaking|0|0": {
   "zh": "能不能星期四前发给我？",
-  "en": "could you send it to me before Thursday?"
+  "en": "could you send it to me before Thursday?",
+  "ar": "هل يمكنك إرساله لي قبل الخميس؟"
  },
  "zh|B2|speaking|0|1": {
   "zh": "如果不方便，星期五也可以。",
-  "en": "if not convenient, Friday also works."
+  "en": "if not convenient, Friday also works.",
+  "ar": "إن لم يكن مناسبا، فالجمعة ممكنة."
  },
  "zh|B2|speaking|1|0": {
   "zh": "能不能星期四前发给我？",
-  "en": "could you send it before Thursday?"
+  "en": "could you send it before Thursday?",
+  "ar": "هل يمكنك إرساله لي قبل الخميس؟"
  },
  "zh|B2|speaking|1|1": {
   "zh": "如果不方便，星期五也可以。",
-  "en": "if not convenient, Friday also works."
+  "en": "if not convenient, Friday also works.",
+  "ar": "إن لم يكن مناسبا، فالجمعة ممكنة."
  },
  "zh|B2|grammar|0|0": {
   "zh": "如果你早到，给我打电话。",
-  "en": "if you arrive early, call me."
+  "en": "if you arrive early, call me.",
+  "ar": "إذا وصلت مبكرا فاتصل بي."
  },
  "zh|B2|grammar|0|1": {
   "zh": "如果我有时间，我就学德语。",
-  "en": "if I had time, I would learn German."
+  "en": "if I had time, I would learn German.",
+  "ar": "لو كان عندي وقت لتعلمت الألمانية."
  },
  "zh|B2|grammar|1|0": {
   "zh": "我吃完了。",
-  "en": "I finished eating."
+  "en": "I finished eating.",
+  "ar": "لقد انتهيت من الأكل."
  },
  "zh|B2|grammar|1|1": {
   "zh": "作业做好了吗？",
-  "en": "is the homework done properly?"
+  "en": "is the homework done properly?",
+  "ar": "هل أنجزت الواجب كما ينبغي؟"
  },
  "zh|B2|vocabulary|0|0": {
   "zh": "我们需要谈判预算。",
-  "en": "we need to negotiate the budget."
+  "en": "we need to negotiate the budget.",
+  "ar": "نحتاج إلى التفاوض على الميزانية."
  },
  "zh|B2|vocabulary|0|1": {
   "zh": "发票下周到期。",
-  "en": "the invoice is due next week."
+  "en": "the invoice is due next week.",
+  "ar": "الفاتورة مستحقة الأسبوع القادم."
  },
  "zh|B2|vocabulary|1|0": {
   "zh": "我们需要谈预算。",
-  "en": "we need to discuss the budget."
+  "en": "we need to discuss the budget.",
+  "ar": "نحتاج إلى مناقشة الميزانية."
  },
  "zh|B2|vocabulary|1|1": {
   "zh": "利润比去年低。",
-  "en": "profit is lower than last year."
+  "en": "profit is lower than last year.",
+  "ar": "الربح أقل من العام الماضي."
  },
  "zh|C1|reading|0|0": {
   "zh": "这个方案据说是创新的，但还没有测试。",
@@ -2833,99 +2881,123 @@ window.VEXA_MEANING = {
  },
  "de|B2|reading|0|0": {
   "de": "Homeoffice erhöht die Produktivität, weil Pendelzeit wegfällt.",
-  "en": "Working from home raises productivity because commuting time disappears."
+  "en": "Working from home raises productivity because commuting time disappears.",
+  "ar": "العمل من البيت يرفع الإنتاجية لأن وقت الطريق يسقط."
  },
  "de|B2|reading|0|1": {
   "de": "Die Daten sind begrenzt, daher ist die Schlussfolgerung vorsichtig.",
-  "en": "A hedge, not a fact."
+  "en": "A hedge, not a fact.",
+  "ar": "البيانات محدودة، لذلك الاستنتاج حذر."
  },
  "de|B2|reading|1|0": {
   "de": "Alle wissen, dass das neue System schneller ist, also sollten wir es einführen.",
-  "en": "No evidence, only assertion."
+  "en": "No evidence, only assertion.",
+  "ar": "الجميع يعرف أن النظام الجديد أسرع، لذلك ينبغي أن نطبقه."
  },
  "de|B2|reading|1|1": {
   "de": "Der Umsatz fiel nach dem Redesign, also war das Redesign die Ursache.",
-  "en": "Sequence is not proof of cause."
+  "en": "Sequence is not proof of cause.",
+  "ar": "انخفضت المبيعات بعد إعادة التصميم، لذلك كان هو السبب."
  },
  "de|B2|writing|0|0": {
   "de": "Obwohl der Plan teuer ist, spart er in drei Jahren Geld.",
-  "en": "Although the plan is expensive, it saves money in three years."
+  "en": "Although the plan is expensive, it saves money in three years.",
+  "ar": "رغم أن الخطة مكلفة، فهي توفر المال في ثلاث سنوات."
  },
  "de|B2|writing|0|1": {
   "de": "Kritiker sagen, es sei langsam; jedoch sind die Ergebnisse zuverlässig.",
-  "en": "Two sides in one line."
+  "en": "Two sides in one line.",
+  "ar": "يقول النقاد إنها بطيئة؛ لكن النتائج موثوقة."
  },
  "de|B2|writing|1|0": {
   "de": "Der Bericht argumentiert, dass Homeoffice die Produktivität erhöht, aber neue Mitarbeiter belastet.",
-  "en": "Two claims in one line."
+  "en": "Two claims in one line.",
+  "ar": "يرى التقرير أن العمل من البيت يرفع الإنتاجية لكنه يرهق الموظفين الجدد."
  },
  "de|B2|writing|1|1": {
   "de": "Die Daten deuten auf eine Verlangsamung hin.",
-  "en": "deutet an is cautious."
+  "en": "deutet an is cautious.",
+  "ar": "تشير البيانات إلى تباطؤ."
  },
  "de|B2|listening|0|0": {
   "de": "Das ist ganz gut, glaube ich.",
-  "en": "That is quite good, I think."
+  "en": "That is quite good, I think.",
+  "ar": "هذا جيد نوعا ما، على ما أظن."
  },
  "de|B2|listening|0|1": {
   "de": "Es ist in Ordnung, wirklich.",
-  "en": "It is fine, really."
+  "en": "It is fine, really.",
+  "ar": "الأمر مقبول، حقا."
  },
  "de|B2|listening|1|0": {
   "de": "Das ist ganz gut, glaube ich.",
-  "en": "That is quite good, I think."
+  "en": "That is quite good, I think.",
+  "ar": "هذا جيد نوعا ما، على ما أظن."
  },
  "de|B2|listening|1|1": {
   "de": "Es ist in Ordnung, wirklich.",
-  "en": "It is fine, really."
+  "en": "It is fine, really.",
+  "ar": "الأمر مقبول، حقا."
  },
  "de|B2|speaking|0|0": {
   "de": "Könnten Sie es bis Donnerstag schicken?",
-  "en": "Could you send it by Thursday?"
+  "en": "Could you send it by Thursday?",
+  "ar": "هل يمكنك إرساله بحلول الخميس؟"
  },
  "de|B2|speaking|0|1": {
   "de": "Wenn das nicht geht, passt Freitag auch.",
-  "en": "If that does not work, Friday works too."
+  "en": "If that does not work, Friday works too.",
+  "ar": "إن لم يكن ذلك ممكنا، فالجمعة تناسب أيضا."
  },
  "de|B2|speaking|1|0": {
   "de": "Könnten Sie es bis Donnerstag schicken?",
-  "en": "Could you send it before Thursday?"
+  "en": "Could you send it before Thursday?",
+  "ar": "هل يمكنك إرساله بحلول الخميس؟"
  },
  "de|B2|speaking|1|1": {
   "de": "Wenn das nicht geht, passt Freitag auch.",
-  "en": "If that does not work, Friday is fine too."
+  "en": "If that does not work, Friday is fine too.",
+  "ar": "إن لم يكن ذلك ممكنا، فالجمعة تناسب أيضا."
  },
  "de|B2|grammar|0|0": {
   "de": "Ich würde gern mitkommen.",
-  "en": "I would like to come along."
+  "en": "I would like to come along.",
+  "ar": "أود أن آتي معكم."
  },
  "de|B2|grammar|0|1": {
   "de": "Wenn ich reich wäre, würde ich reisen.",
-  "en": "If I were rich, I would travel."
+  "en": "If I were rich, I would travel.",
+  "ar": "لو كنت غنيا لسافرت."
  },
  "de|B2|grammar|1|0": {
   "de": "Ich würde gern mitkommen.",
-  "en": "I would like to come along."
+  "en": "I would like to come along.",
+  "ar": "أود أن آتي معكم."
  },
  "de|B2|grammar|1|1": {
   "de": "Wenn ich reich wäre, würde ich reisen.",
-  "en": "If I were rich, I would travel."
+  "en": "If I were rich, I would travel.",
+  "ar": "لو كنت غنيا لسافرت."
  },
  "de|B2|vocabulary|0|0": {
   "de": "Wir müssen das Budget verhandeln.",
-  "en": "We have to negotiate the budget."
+  "en": "We have to negotiate the budget.",
+  "ar": "علينا التفاوض على الميزانية."
  },
  "de|B2|vocabulary|0|1": {
   "de": "Die Rechnung ist nächste Woche fällig.",
-  "en": "The invoice is due next week."
+  "en": "The invoice is due next week.",
+  "ar": "الفاتورة مستحقة الأسبوع القادم."
  },
  "de|B2|vocabulary|1|0": {
   "de": "Der Umsatz stieg, aber der Gewinn fiel.",
-  "en": "Revenue rose but profit fell."
+  "en": "Revenue rose but profit fell.",
+  "ar": "ارتفعت الإيرادات لكن الربح انخفض."
  },
  "de|B2|vocabulary|1|1": {
   "de": "Die Rechnung ist nächste Woche fällig.",
-  "en": "The invoice is due next week."
+  "en": "The invoice is due next week.",
+  "ar": "الفاتورة مستحقة الأسبوع القادم."
  },
  "de|C1|reading|0|0": {
   "de": "Der Vorschlag, den Kritiker als ehrgeizig bezeichnen, ist noch ungetestet.",
