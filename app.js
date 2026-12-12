@@ -28,15 +28,23 @@
         if (s && typeof s === 'object') {
           s.p = s.p || {}; s.recent = s.recent || []; s.days = s.days || []; s.mistakes = s.mistakes || [];
           s.xp = s.xp || 0; s.badges = s.badges || {};
+          s.myLang = s.myLang || 'en';
           return s;
         }
       }
     } catch (e) {}
-    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {} };
+    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {}, myLang: 'en' };
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
 
   function data(lang) { return (window.VEXA && window.VEXA[lang]) || null; }
+  /* meaning(): the line under an example in the learner's own language, English if the pack has none */
+  var MEAN = window.VEXA_MEANING || {};
+  function meaning(lang, level, section, li, pi, fallback) {
+    var m = MEAN[lang + '|' + level + '|' + section + '|' + li + '|' + pi];
+    if (m && store.myLang && m[store.myLang]) return m[store.myLang];
+    return fallback;
+  }
   function lessons(lang, level, section) {
     var d = data(lang);
     if (!d || !d.levels || !d.levels[level]) return [];
@@ -341,10 +349,11 @@
     var body = '<div class="lesson-body' + rtlClass + '">' +
       '<p>' + esc(les.intro) + '</p>' +
       (les.pts && les.pts.length ? '<ul>' + les.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' : '') +
-      (les.ex && les.ex.length ? '<div class="ex">' + les.ex.map(function (e) {
-        return '<div><div class="ex-line"><div class="ex-text">' + renderSentence(e[0], id, e[1]) + '</div>' +
+      (les.ex && les.ex.length ? '<div class="ex">' + les.ex.map(function (e, i) {
+        var tr = meaning(id, lv, sec, idx, i, e[1]);
+        return '<div><div class="ex-line"><div class="ex-text">' + renderSentence(e[0], id, tr) + '</div>' +
           '<button class="icon-btn" data-say="' + esc(e[0]) + '" aria-label="Play">\uD83D\uDD0A</button></div>' +
-          '<div class="ex-tr">' + esc(e[1]) + '</div></div>';
+          '<div class="ex-tr" dir="' + (store.myLang === 'ar' ? 'rtl' : 'ltr') + '">' + esc(tr) + '</div></div>';
       }).join('') + '</div>' : '') +
       '</div>';
     return '<a class="back" href="#/l/' + id + '/' + lv + '/' + sec + '">' + esc(SECTIONS.filter(function (x) { return x.id === sec; })[0].label) + '</a>' +
@@ -585,6 +594,15 @@
       var on = (k === 'home' && parts.length === 0) || (k === 'progress' && parts[0] === 'progress');
       a.classList.toggle('active', on);
     });
+    var mlSel = document.getElementById('mylang');
+    if (mlSel) {
+      mlSel.value = store.myLang || 'en';
+      mlSel.onchange = function () {
+        store.myLang = mlSel.value || 'en';
+        save();
+        route();
+      };
+    }
     var reset = document.getElementById('reset');
     if (reset) reset.addEventListener('click', function () {
       if (!confirm('Reset all progress? Your name stays.')) return;
