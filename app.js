@@ -234,13 +234,16 @@
   }
   function sayNotice(btn, msg) {
     if (!btn || !btn.parentNode) return;
-    var old = btn.parentNode.querySelector('.say-note');
+    var host = (btn.closest && btn.closest('.ex-line')) || btn.parentNode;
+    var wrap = host.parentNode || btn.parentNode;
+    var old = wrap.querySelector('.say-note');
     if (old) old.parentNode.removeChild(old);
     var n = document.createElement('div');
     n.className = 'say-note';
     n.setAttribute('role', 'status');
+    n.dir = 'ltr';
     n.textContent = msg;
-    btn.parentNode.appendChild(n);
+    if (host.nextSibling) wrap.insertBefore(n, host.nextSibling); else wrap.appendChild(n);
     clearTimeout(btn.__noteTimer);
     btn.__noteTimer = setTimeout(function () {
       if (n.parentNode) n.parentNode.removeChild(n);
