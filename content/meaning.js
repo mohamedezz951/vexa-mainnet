@@ -1296,76 +1296,100 @@ window.VEXA_MEANING = {
   "ar": "تم تعديل التوقعات مرتين."
  },
  "en|C1|reading|0|0": {
-  "en": "The proposal, which critics call ambitious, has yet to be tested."
+  "en": "The proposal, which critics call ambitious, has yet to be tested.",
+  "ar": "الاقتراح، الذي يصفه النقاد بالطموح، لم يُختبر بعد."
  },
  "en|C1|reading|0|1": {
-  "en": "Few would deny the need for reform."
+  "en": "Few would deny the need for reform.",
+  "ar": "قليلون من ينكرون الحاجة إلى الإصلاح."
  },
  "en|C1|reading|1|0": {
-  "en": "The room is small, though the price reflects it."
+  "en": "The room is small, though the price reflects it.",
+  "ar": "الغرفة صغيرة، والسعر يعكس ذلك."
  },
  "en|C1|reading|1|1": {
-  "en": "Admittedly, the service was slow on the night we visited."
+  "en": "Admittedly, the service was slow on the night we visited.",
+  "ar": "من المسلم به أن الخدمة كانت بطيئة في الليلة التي زرناها."
  },
  "en|C1|writing|0|0": {
-  "en": "We regret to inform you that the position has been filled."
+  "en": "We regret to inform you that the position has been filled.",
+  "ar": "نأسف لإبلاغكم بأن الوظيفة قد شُغلت."
  },
  "en|C1|writing|0|1": {
-  "en": "Sorry, the job is gone."
+  "en": "Sorry, the job is gone.",
+  "ar": "آسف، الوظيفة لم تعد متاحة."
  },
  "en|C1|writing|1|0": {
-  "en": "The evidence points to a link, though causation is unproven."
+  "en": "The evidence points to a link, though causation is unproven.",
+  "ar": "يشير الدليل إلى وجود صلة، لكن السببية غير مثبتة."
  },
  "en|C1|writing|1|1": {
-  "en": "This is likely to hold for larger samples."
+  "en": "This is likely to hold for larger samples.",
+  "ar": "من المرجح أن يصح هذا مع عينات أكبر."
  },
  "en|C1|listening|0|0": {
-  "en": "Having said that, the evidence is thin."
+  "en": "Having said that, the evidence is thin.",
+  "ar": "مع ذلك، الدليل ضعيف."
  },
  "en|C1|listening|0|1": {
-  "en": "To sum up, three factors matter."
+  "en": "To sum up, three factors matter.",
+  "ar": "خلاصة القول، ثلاثة عوامل مهمة."
  },
  "en|C1|listening|1|0": {
-  "en": "I would push back on the timeline."
+  "en": "I would push back on the timeline.",
+  "ar": "أنا أعترض على الجدول الزمني."
  },
  "en|C1|listening|1|1": {
-  "en": "So, we are agreed on the first option."
+  "en": "So, we are agreed on the first option.",
+  "ar": "إذن نحن متفقون على الخيار الأول."
  },
  "en|C1|speaking|0|0": {
-  "en": "I will cover two points, cost and timing."
+  "en": "I will cover two points, cost and timing.",
+  "ar": "سأتناول نقطتين: التكلفة والتوقيت."
  },
  "en|C1|speaking|0|1": {
-  "en": "That brings me to my second point."
+  "en": "That brings me to my second point.",
+  "ar": "وهذا ينقلني إلى نقطتي الثانية."
  },
  "en|C1|speaking|1|0": {
-  "en": "We have twenty minutes and one decision to make."
+  "en": "We have twenty minutes and one decision to make.",
+  "ar": "لدينا عشرون دقيقة وقرار واحد يجب اتخاذه."
  },
  "en|C1|speaking|1|1": {
-  "en": "To summarise: we ship on Friday and review on Monday."
+  "en": "To summarise: we ship on Friday and review on Monday.",
+  "ar": "خلاصة: نطلق الجمعة ونراجع الاثنين."
  },
  "en|C1|grammar|0|0": {
-  "en": "The report was published last week."
+  "en": "The report was published last week.",
+  "ar": "نُشر التقرير الأسبوع الماضي."
  },
  "en|C1|grammar|0|1": {
-  "en": "He said he had finished."
+  "en": "He said he had finished.",
+  "ar": "قال إنه قد انتهى."
  },
  "en|C1|grammar|1|0": {
-  "en": "They could have warned us."
+  "en": "They could have warned us.",
+  "ar": "كان يمكنهم تحذيرنا."
  },
  "en|C1|grammar|1|1": {
-  "en": "He must have forgotten."
+  "en": "He must have forgotten.",
+  "ar": "لا بد أنه نسي."
  },
  "en|C1|vocabulary|0|0": {
-  "en": "Ostensibly a test, it was really a launch."
+  "en": "Ostensibly a test, it was really a launch.",
+  "ar": "ظاهريا كان اختبارا، لكنه كان إطلاقا فعليا."
  },
  "en|C1|vocabulary|0|1": {
-  "en": "Conversely, costs fell."
+  "en": "Conversely, costs fell.",
+  "ar": "وبالعكس، انخفضت التكاليف."
  },
  "en|C1|vocabulary|1|0": {
-  "en": "The cost rose; nevertheless, demand held."
+  "en": "The cost rose; nevertheless, demand held.",
+  "ar": "ارتفعت التكلفة؛ ومع ذلك صمد الطلب."
  },
  "en|C1|vocabulary|1|1": {
-  "en": "Costs fell, whereas quality rose."
+  "en": "Costs fell, whereas quality rose.",
+  "ar": "انخفضت التكاليف بينما ارتفعت الجودة."
  },
  "en|C2|reading|0|0": {
   "en": "A fine mess you have made."
@@ -2389,99 +2413,123 @@ window.VEXA_MEANING = {
  },
  "zh|C1|reading|0|0": {
   "zh": "这个方案据说是创新的，但还没有测试。",
-  "en": "the plan is reportedly innovative, but has not been tested."
+  "en": "the plan is reportedly innovative, but has not been tested.",
+  "ar": "يقال إن هذا الاقتراح مبتكر، لكنه لم يُختبر بعد."
  },
  "zh|C1|reading|0|1": {
   "zh": "很少有人会否认改革的必要。",
-  "en": "few would deny the need for reform."
+  "en": "few would deny the need for reform.",
+  "ar": "قليلون من ينكرون ضرورة الإصلاح."
  },
  "zh|C1|reading|1|0": {
   "zh": "这个方案据说是创新的，但还没有测试。",
-  "en": "reportedly innovative, but untested."
+  "en": "reportedly innovative, but untested.",
+  "ar": "يقال إن هذا الاقتراح مبتكر، لكنه لم يُختبر بعد."
  },
  "zh|C1|reading|1|1": {
   "zh": "很少有人会否认改革的必要。",
-  "en": "few would deny the need for reform."
+  "en": "few would deny the need for reform.",
+  "ar": "قليلون من ينكرون ضرورة الإصلاح."
  },
  "zh|C1|writing|0|0": {
   "zh": "很遗憾地通知您，职位已满。",
-  "en": "we regret to inform you the position is filled."
+  "en": "we regret to inform you the position is filled.",
+  "ar": "نأسف لإبلاغكم بأن الوظيفة قد شُغلت."
  },
  "zh|C1|writing|0|1": {
   "zh": "抱歉，工作没了。",
-  "en": "sorry, the job is gone."
+  "en": "sorry, the job is gone.",
+  "ar": "آسف، الوظيفة لم تعد متاحة."
  },
  "zh|C1|writing|1|0": {
   "zh": "很遗憾地通知您，职位已满。",
-  "en": "we regret to inform you the position is filled."
+  "en": "we regret to inform you the position is filled.",
+  "ar": "نأسف لإبلاغكم بأن الوظيفة قد شُغلت."
  },
  "zh|C1|writing|1|1": {
   "zh": "抱歉，工作没了。",
-  "en": "sorry, the job is gone."
+  "en": "sorry, the job is gone.",
+  "ar": "آسف، الوظيفة لم تعد متاحة."
  },
  "zh|C1|listening|0|0": {
   "zh": "然而，证据很薄弱。",
-  "en": "however, the evidence is thin."
+  "en": "however, the evidence is thin.",
+  "ar": "مع ذلك، الدليل ضعيف."
  },
  "zh|C1|listening|0|1": {
   "zh": "总之，三个因素很重要。",
-  "en": "in short, three factors matter."
+  "en": "in short, three factors matter.",
+  "ar": "خلاصة القول، ثلاثة عوامل مهمة."
  },
  "zh|C1|listening|1|0": {
   "zh": "然而，证据很薄弱。",
-  "en": "however, the evidence is thin."
+  "en": "however, the evidence is thin.",
+  "ar": "مع ذلك، الدليل ضعيف."
  },
  "zh|C1|listening|1|1": {
   "zh": "总之，三个因素很重要。",
-  "en": "in short, three factors matter."
+  "en": "in short, three factors matter.",
+  "ar": "خلاصة القول، ثلاثة عوامل مهمة."
  },
  "zh|C1|speaking|0|0": {
   "zh": "我会讲两点：成本和进度。",
-  "en": "I will cover two points: cost and timing."
+  "en": "I will cover two points: cost and timing.",
+  "ar": "سأذكر نقطتين: التكلفة والجدول الزمني."
  },
  "zh|C1|speaking|0|1": {
   "zh": "这让我进入第二点。",
-  "en": "that brings me to my second point."
+  "en": "that brings me to my second point.",
+  "ar": "وهذا ينقلني إلى نقطتي الثانية."
  },
  "zh|C1|speaking|1|0": {
   "zh": "我会讲两点：成本和进度。",
-  "en": "I will cover two points: cost and timing."
+  "en": "I will cover two points: cost and timing.",
+  "ar": "سأذكر نقطتين: التكلفة والجدول الزمني."
  },
  "zh|C1|speaking|1|1": {
   "zh": "这让我进入第二点。",
-  "en": "that brings me to my second point."
+  "en": "that brings me to my second point.",
+  "ar": "وهذا ينقلني إلى نقطتي الثانية."
  },
  "zh|C1|grammar|0|0": {
   "zh": "报告上周被发表了。",
-  "en": "the report was published last week."
+  "en": "the report was published last week.",
+  "ar": "نُشر التقرير الأسبوع الماضي."
  },
  "zh|C1|grammar|0|1": {
   "zh": "我的手机被偷了。",
-  "en": "my phone was stolen."
+  "en": "my phone was stolen.",
+  "ar": "سُرق هاتفي."
  },
  "zh|C1|grammar|1|0": {
   "zh": "报告上周被发表了。",
-  "en": "the report was published last week."
+  "en": "the report was published last week.",
+  "ar": "نُشر التقرير الأسبوع الماضي."
  },
  "zh|C1|grammar|1|1": {
   "zh": "我的手机被偷了。",
-  "en": "my phone was stolen."
+  "en": "my phone was stolen.",
+  "ar": "سُرق هاتفي."
  },
  "zh|C1|vocabulary|0|0": {
   "zh": "似乎成功了，其实没有。",
-  "en": "it seems to have worked, in fact it did not."
+  "en": "it seems to have worked, in fact it did not.",
+  "ar": "يبدو أنه نجح، لكنه في الحقيقة لم ينجح."
  },
  "zh|C1|vocabulary|0|1": {
   "zh": "成本略微下降。",
-  "en": "costs fell slightly."
+  "en": "costs fell slightly.",
+  "ar": "انخفضت التكاليف قليلا."
  },
  "zh|C1|vocabulary|1|0": {
   "zh": "似乎成功了，其实没有。",
-  "en": "it seems to have worked, in fact it did not."
+  "en": "it seems to have worked, in fact it did not.",
+  "ar": "يبدو أنه نجح، لكنه في الحقيقة لم ينجح."
  },
  "zh|C1|vocabulary|1|1": {
   "zh": "成本略微下降。",
-  "en": "costs fell slightly."
+  "en": "costs fell slightly.",
+  "ar": "انخفضت التكاليف قليلا."
  },
  "zh|C2|reading|0|0": {
   "zh": "真是好事啊。",
@@ -3001,99 +3049,123 @@ window.VEXA_MEANING = {
  },
  "de|C1|reading|0|0": {
   "de": "Der Vorschlag, den Kritiker als ehrgeizig bezeichnen, ist noch ungetestet.",
-  "en": "The writer does not endorse it."
+  "en": "The writer does not endorse it.",
+  "ar": "الاقتراح الذي يصفه النقاد بالطموح لم يُختبر بعد."
  },
  "de|C1|reading|0|1": {
   "de": "Kaum jemand würde die Notwendigkeit einer Reform bestreiten.",
-  "en": "Rhetorical framing, not evidence."
+  "en": "Rhetorical framing, not evidence.",
+  "ar": "قليلون من سينكرون ضرورة الإصلاح."
  },
  "de|C1|reading|1|0": {
   "de": "Zwar sind die Kosten gesunken, allerdings auf Kosten der Qualität.",
-  "en": "The gain comes with a hidden loss."
+  "en": "The gain comes with a hidden loss.",
+  "ar": "صحيح أن التكاليف انخفضت، لكن على حساب الجودة."
  },
  "de|C1|reading|1|1": {
   "de": "Man kann es so sehen.",
-  "en": "A polite refusal to agree."
+  "en": "A polite refusal to agree.",
+  "ar": "يمكن النظر إلى الأمر هكذا."
  },
  "de|C1|writing|0|0": {
   "de": "Wir bedauern, Ihnen mitteilen zu müssen, dass die Stelle besetzt ist.",
-  "en": "We regret to inform you that the position has been filled."
+  "en": "We regret to inform you that the position has been filled.",
+  "ar": "نأسف لإبلاغكم بأن الوظيفة قد شُغلت."
  },
  "de|C1|writing|0|1": {
   "de": "Sorry, die Stelle ist weg.",
-  "en": "Sorry, the job is gone."
+  "en": "Sorry, the job is gone.",
+  "ar": "آسف، الوظيفة لم تعد متاحة."
  },
  "de|C1|writing|1|0": {
   "de": "Hiermit bestätige ich den Erhalt Ihrer Unterlagen.",
-  "en": "I hereby confirm receipt of your documents."
+  "en": "I hereby confirm receipt of your documents.",
+  "ar": "أؤكد بموجب هذا استلام مستنداتكم."
  },
  "de|C1|writing|1|1": {
   "de": "Kurze Frage: passt dir Donnerstag?",
-  "en": "Quick question: does Thursday suit you?"
+  "en": "Quick question: does Thursday suit you?",
+  "ar": "سؤال سريع: هل يناسبك الخميس؟"
  },
  "de|C1|listening|0|0": {
   "de": "Davon abgesehen ist die Beweislage dünn.",
-  "en": "Apart from that, the evidence is thin."
+  "en": "Apart from that, the evidence is thin.",
+  "ar": "بعيدا عن ذلك، الأدلة ضعيفة."
  },
  "de|C1|listening|0|1": {
   "de": "Zusammenfassend sind drei Faktoren wichtig.",
-  "en": "In summary, three factors matter."
+  "en": "In summary, three factors matter.",
+  "ar": "خلاصة القول، ثلاثة عوامل مهمة."
  },
  "de|C1|listening|1|0": {
   "de": "Das Problem ist nicht der Preis, sondern die Zeit.",
-  "en": "The pivot names the real issue."
+  "en": "The pivot names the real issue.",
+  "ar": "المشكلة ليست السعر بل الوقت."
  },
  "de|C1|listening|1|1": {
   "de": "Kurz gesagt, wir brauchen mehr Leute.",
-  "en": "In short, we need more people."
+  "en": "In short, we need more people.",
+  "ar": "باختصار، نحتاج إلى مزيد من الأشخاص."
  },
  "de|C1|speaking|0|0": {
   "de": "Ich behandle zwei Punkte: Kosten und Zeitplan.",
-  "en": "I will cover two points: cost and schedule."
+  "en": "I will cover two points: cost and schedule.",
+  "ar": "سأتناول نقطتين: التكلفة والجدول الزمني."
  },
  "de|C1|speaking|0|1": {
   "de": "Damit komme ich zu meinem zweiten Punkt.",
-  "en": "That brings me to my second point."
+  "en": "That brings me to my second point.",
+  "ar": "وهذا ينقلني إلى نقطتي الثانية."
  },
  "de|C1|speaking|1|0": {
   "de": "Da stimme ich zu, allerdings würde ich die Reihenfolge ändern.",
-  "en": "I agree, though I would change the order."
+  "en": "I agree, though I would change the order.",
+  "ar": "أتفق مع ذلك، لكني كنت سأغير الترتيب."
  },
  "de|C1|speaking|1|1": {
   "de": "Ich sehe das etwas anders, weil die Daten dünn sind.",
-  "en": "Disagree with a reason."
+  "en": "Disagree with a reason.",
+  "ar": "أراها بشكل مختلف قليلا، لأن البيانات ضعيفة."
  },
  "de|C1|grammar|0|0": {
   "de": "Der Bericht wurde letzte Woche veröffentlicht.",
-  "en": "The report was published last week."
+  "en": "The report was published last week.",
+  "ar": "نُشر التقرير الأسبوع الماضي."
  },
  "de|C1|grammar|0|1": {
   "de": "Das Haus wird gebaut.",
-  "en": "The house is being built."
+  "en": "The house is being built.",
+  "ar": "البيت قيد البناء."
  },
  "de|C1|grammar|1|0": {
   "de": "Es wurde beschlossen, den Termin zu verschieben.",
-  "en": "No actor is named."
+  "en": "No actor is named.",
+  "ar": "تقرر تأجيل الموعد."
  },
  "de|C1|grammar|1|1": {
   "de": "Die Prüfung der Daten dauert an.",
-  "en": "Noun instead of verb."
+  "en": "Noun instead of verb.",
+  "ar": "فحص البيانات مستمر."
  },
  "de|C1|vocabulary|0|0": {
   "de": "Angeblich ein Test, war es ein Start.",
-  "en": "angeblich = as claimed."
+  "en": "angeblich = as claimed.",
+  "ar": "ظاهريا كان اختبارا، لكنه كان إطلاقا."
  },
  "de|C1|vocabulary|0|1": {
   "de": "Umgekehrt fielen die Kosten.",
-  "en": "umgekehrt = the opposite case."
+  "en": "umgekehrt = the opposite case.",
+  "ar": "وبالعكس انخفضت التكاليف."
  },
  "de|C1|vocabulary|1|0": {
   "de": "Die Voraussetzung für den Erfolg ist Geduld.",
-  "en": "The prerequisite is patience."
+  "en": "The prerequisite is patience.",
+  "ar": "شرط النجاح هو الصبر."
  },
  "de|C1|vocabulary|1|1": {
   "de": "Es gibt einen Widerspruch zwischen Plan und Praxis.",
-  "en": "A contradiction between plan and practice."
+  "en": "A contradiction between plan and practice.",
+  "ar": "هناك تناقض بين الخطة والتطبيق."
  },
  "de|C2|reading|0|0": {
   "de": "Das hast du ja prima hinbekommen.",
