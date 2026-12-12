@@ -17,7 +17,6 @@
     { id: 'grammar', label: 'Grammar', ico: '\u2261' },
     { id: 'vocabulary', label: 'Vocabulary', ico: '\u25C8' }
   ];
-
   var KEY = 'vexa.v1';
   var store = load();
 
@@ -27,17 +26,15 @@
       if (raw) {
         var s = JSON.parse(raw);
         if (s && typeof s === 'object') {
-          s.p = s.p || {};
-          s.recent = s.recent || [];
+          s.p = s.p || {}; s.recent = s.recent || []; s.days = s.days || []; s.mistakes = s.mistakes || [];
           return s;
         }
       }
     } catch (e) {}
-    return { name: '', p: {}, recent: [] };
+    return { name: '', p: {}, recent: [], days: [], mistakes: [] };
   }
-  function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {}
-  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
   function data(lang) { return (window.VEXA && window.VEXA[lang]) || null; }
   function lessons(lang, level, section) {
     var d = data(lang);
@@ -55,7 +52,6 @@
     store.p[lang][level][section][i] = val;
     save();
   }
-
   function counts(lang) {
     var total = 0, done = 0, sum = 0;
     LEVELS.forEach(function (lv) {
@@ -95,27 +91,137 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  function today() { return new Date().toISOString().slice(0, 10); }
+  function streak() {
+    var set = {}; (store.days || []).forEach(function (d) { set[d] = 1; });
+    var n = 0, d = new Date();
+    for (var k = 0; k < 400; k++) {
+      var key = d.toISOString().slice(0, 10);
+      if (set[key]) n++;
+      else if (k > 0) break;
+      d.setDate(d.getDate() - 1);
+    }
+    return n;
+  }
+  function markDay() {
+    var t = today();
+    if (!store.days) store.days = [];
+    if (store.days.indexOf(t) < 0) { store.days.push(t); save(); }
+  }
+
+  function ring(done, total) {
+    var p = pct(done, total), r = 19, c = 2 * Math.PI * r, off = c * (1 - p / 100);
+    return '<div class="ring"><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true">' +
+      '<defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop offset="0%" stop-color="#f4d79b"/><stop offset="100%" stop-color="#b98f42"/></linearGradient></defs>' +
+      '<circle class="track" cx="23" cy="23" r="' + r + '" fill="none" stroke-width="3.5"/>' +
+      '<circle class="bar" cx="23" cy="23" r="' + r + '" fill="none" stroke-width="3.5" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '"/></svg>' +
+      '<span class="pct">' + p + '</span></div>';
+  }
 
   var view = document.getElementById('view');
   var who = document.getElementById('who');
+  var streakEl = document.getElementById('streak');
 
-  function go(hash) { location.hash = hash; }
+  /* ---------- translate sheet ---------- */
+  var sheet = document.getElementById('sheet');
+  var GL = (function () {
+    var out = {}, src = window.VEXA_GLOSS || {};
+    Object.keys(src).forEach(function (lang) {
+      out[lang] = {};
+      Object.keys(src[lang]).forEach(function (k) {
+        out[lang][k] = src[lang][k];
+        var lk = k.toLowerCase();
+        if (!out[lang][lk]) out[lang][lk] = src[lang][k];
+      });
+    });
+    return out;
+  })();
+  function gloss(word, lang) {
+    var g = GL[lang] || {};
+    return g[word] || g[String(word).toLowerCase()] || null;
+  }
+  function openSheet(word, lang, sentence, translation) {
+    var g = gloss(word, lang);
+    var sub = '', body = '';
+    if (g) {
+      var parts = String(g).split(' \u2014 ');
+      if (parts.length > 1) { sub = parts[0]; body = parts.slice(1).join(' \u2014 '); }
+      else body = g;
+    } else {
+      sub = '';
+      body = 'No single-word gloss yet for this word.';
+    }
+    document.getElementById('sheet-word').textContent = word;
+    document.getElementById('sheet-sub').textContent = sub;
+    document.getElementById('sheet-body').innerHTML = esc(body) +
+      (sentence ? '<div class="sent">In this sentence: <b>' + esc(sentence) + '</b><br>' + esc(translation) + '</div>' : '');
+    var say = document.getElementById('sheet-say');
+    say.onclick = function () { speak(word, lang); };
+    sheet.hidden = false;
+  }
+  document.getElementById('sheet-close').onclick = function () { sheet.hidden = true; };
+  sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.hidden = true; });
 
+  function words(text, lang) {
+    if (lang === 'zh') {
+      return text.split('').map(function (ch) {
+        if (/[\u4E00-\u9FFF]/.test(ch)) return { w: ch, k: ch };
+        return ch;
+      });
+    }
+    return text.split(/(\s+)/).map(function (tok) {
+      if (/^\s+$/.test(tok) || !tok) return tok;
+      var key = tok.replace(/[^\p{L}']/gu, '');
+      return { w: tok, k: key };
+    });
+  }
+  function renderSentence(text, lang, tr) {
+    var out = '';
+    words(text, lang).forEach(function (t) {
+      if (typeof t === 'string') { out += esc(t); return; }
+      if (!t.k) { out += esc(t.w); return; }
+      var known = gloss(t.k, lang) ? ' known' : '';
+      out += '<span class="word' + known + '" role="button" tabindex="0" data-w="' + esc(t.k) + '" data-sent="' + esc(text) + '" data-tr="' + esc(tr) + '">' + esc(t.w) + '</span>';
+    });
+    return out;
+  }
+  view.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-w]') : null;
+    if (el) {
+      openSheet(el.getAttribute('data-w'), view.getAttribute('data-lang'), el.getAttribute('data-sent'), el.getAttribute('data-tr'));
+    }
+  });
+
+  function speak(text, langId) {
+    try {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = SPEECH[langId] || 'en-GB';
+      u.rate = 0.9;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  /* ---------- screens ---------- */
   function home() {
     var cards = LANGS.map(function (l) {
       var c = counts(l.id);
       return '<a class="card" href="#/l/' + l.id + '">' +
-        '<span class="code">' + l.id.toUpperCase() + '</span>' +
-        '<div class="flag">' + l.flag + '</div>' +
-        '<div class="name">' + esc(l.name) + '</div>' +
-        '<div class="native">' + esc(l.native) + '</div>' +
-        '<div class="sub">' + c.done + ' of ' + c.total + ' lessons complete</div>' +
-        '<div class="bar"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
+        '<div class="row"><div class="flag">' + l.flag + '</div><span class="code">' + l.id.toUpperCase() + '</span></div>' +
+        '<div class="name" style="margin-top:12px">' + esc(l.name) + '</div>' +
+        (l.native !== l.name ? '<div class="native">' + esc(l.native) + '</div>' : '<div class="native">&nbsp;</div>') +
+        '<div class="row" style="align-items:flex-end;margin-top:10px">' +
+          '<div class="sub" style="margin:0">' + c.done + ' of ' + c.total + ' lessons</div>' + ring(c.done, c.total) + '</div>' +
         '</a>';
     }).join('');
-    return '<h1>Hi ' + esc(store.name || 'there') + '</h1>' +
+    var s = streak();
+    return '<div class="eyebrow">Your languages</div>' +
+      '<h1>Hi ' + esc(store.name || 'there') + '</h1>' +
       '<p class="lead">Pick a language. Every lesson ends with a short quiz; 60% or more marks it complete.</p>' +
-      '<div class="grid two">' + cards + '</div>';
+      '<div class="grid two">' + cards + '</div>' +
+      (s > 1 ? '<p class="lead" style="margin-top:20px">' + s + ' days in a row. Keep it going.</p>' : '');
   }
 
   function langScreen(id) {
@@ -124,15 +230,14 @@
     var cards = LEVELS.map(function (lv) {
       var c = levelCounts(id, lv);
       return '<a class="card" href="#/l/' + id + '/' + lv + '">' +
-        '<span class="code">' + lv + '</span>' +
-        '<div class="name">' + lv + '</div>' +
+        '<div class="row"><div class="name">' + lv + '</div>' + ring(c.done, c.total) + '</div>' +
         '<div class="sub">' + c.done + ' / ' + c.total + ' lessons</div>' +
-        '<div class="bar gold"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
+        '<div class="barline"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
         '</a>';
     }).join('');
     return '<a class="back" href="#/">All languages</a>' +
       '<h1>' + l.flag + ' ' + esc(l.name) + '</h1>' +
-      '<p class="lead">' + esc(l.native) + ' · six levels, six skills each.</p>' +
+      '<p class="lead">' + esc(l.native) + ' \u00B7 six levels, six skills each.</p>' +
       '<div class="grid three">' + cards + '</div>';
   }
 
@@ -141,15 +246,16 @@
     if (!l || LEVELS.indexOf(lv) < 0) return notFound();
     var cards = SECTIONS.map(function (sec) {
       var c = sectionCounts(id, lv, sec.id);
-      return '<a class="card' + (c.total ? '' : ' lock') + '" href="#/l/' + id + '/' + lv + '/' + sec.id + '">' +
-        '<div class="flag">' + sec.ico + '</div>' +
-        '<div class="name">' + sec.label + '</div>' +
+      return '<a class="card" href="#/l/' + id + '/' + lv + '/' + sec.id + '">' +
+        '<div class="flag-ico">' + sec.ico + '</div>' +
+        '<div class="name" style="margin-top:12px">' + sec.label + '</div>' +
         '<div class="sub">' + (c.total ? c.done + ' / ' + c.total + ' done' : 'no lessons yet') + '</div>' +
-        '<div class="bar"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
+        '<div class="barline"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
         '</a>';
     }).join('');
     return '<a class="back" href="#/l/' + id + '">' + esc(l.name) + '</a>' +
-      '<h1>' + lv + ' · ' + esc(l.name) + '</h1>' +
+      '<div class="eyebrow">' + esc(l.name) + '</div>' +
+      '<h1>' + lv + '</h1>' +
       '<p class="lead">Choose a skill.</p>' +
       '<div class="grid three">' + cards + '</div>';
   }
@@ -160,19 +266,18 @@
     if (!l || !s) return notFound();
     var ls = lessons(id, lv, sec);
     if (!ls.length) {
-      return '<a class="back" href="#/l/' + id + '/' + lv + '">' + lv + '</a>' +
-        '<h1>' + s.label + '</h1><p class="lead">No lessons here yet.</p>';
+      return '<a class="back" href="#/l/' + id + '/' + lv + '">' + lv + '</a><h1>' + s.label + '</h1><p class="lead">No lessons here yet.</p>';
     }
     var items = ls.map(function (les, i) {
       var r = rec(id, lv, sec, i);
       return '<li><a class="li-main" href="#/l/' + id + '/' + lv + '/' + sec + '/' + i + '" style="display:block;min-width:0">' +
         '<div class="li-title">' + (i + 1) + '. ' + esc(les.t) + '</div>' +
-        '<div class="li-sub">' + esc(les.sub || (les.quiz ? les.quiz.length + ' quiz questions' : '')) + '</div></a>' +
-        '<div class="li-right">' + (r && r.done ? '✓ ' + r.best + '%' : '→') + '</div></li>';
+        '<div class="li-sub">' + (les.quiz ? les.quiz.length : 0) + ' quiz questions</div></a>' +
+        '<div class="li-right">' + (r && r.done ? '\u2713 ' + r.best + '%' : '\u2192') + '</div></li>';
     }).join('');
     return '<a class="back" href="#/l/' + id + '/' + lv + '">' + lv + '</a>' +
       '<h1>' + s.label + '</h1>' +
-      '<p class="lead">' + esc(l.name) + ' · ' + lv + ' · ' + ls.length + ' lesson' + (ls.length > 1 ? 's' : '') + '</p>' +
+      '<p class="lead">' + esc(l.name) + ' \u00B7 ' + lv + ' \u00B7 ' + ls.length + ' lesson' + (ls.length > 1 ? 's' : '') + '</p>' +
       '<ul class="list">' + items + '</ul>';
   }
 
@@ -185,12 +290,14 @@
       '<p>' + esc(les.intro) + '</p>' +
       (les.pts && les.pts.length ? '<ul>' + les.pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' : '') +
       (les.ex && les.ex.length ? '<div class="ex">' + les.ex.map(function (e) {
-        return '<div><b>' + esc(e[0]) + '<button class="say" data-say="' + esc(e[0]) + '" aria-label="Play">\uD83D\uDD0A</button></b><span>' + esc(e[1]) + '</span></div>';
+        return '<div><div class="ex-line"><div class="ex-text">' + renderSentence(e[0], id, e[1]) + '</div>' +
+          '<button class="icon-btn" data-say="' + esc(e[0]) + '" aria-label="Play">\uD83D\uDD0A</button></div>' +
+          '<div class="ex-tr">' + esc(e[1]) + '</div></div>';
       }).join('') + '</div>' : '') +
       '</div>';
     return '<a class="back" href="#/l/' + id + '/' + lv + '/' + sec + '">' + esc(SECTIONS.filter(function (x) { return x.id === sec; })[0].label) + '</a>' +
+      '<div class="eyebrow">' + esc(l.name) + ' \u00B7 ' + lv + '</div>' +
       '<h1>' + esc(les.t) + '</h1>' +
-      '<p class="lead">' + esc(l.name) + ' · ' + lv + ' · lesson ' + (Number(idx) + 1) + '</p>' +
       body +
       '<div id="quiz"></div>';
   }
@@ -203,61 +310,71 @@
     var rows = LANGS.map(function (l) {
       var c = counts(l.id);
       return '<div class="card" style="margin-bottom:12px">' +
-        '<div class="name">' + l.flag + ' ' + esc(l.name) + '</div>' +
-        '<div class="sub">' + c.done + ' of ' + c.total + ' lessons complete · average ' + c.avg + '%</div>' +
-        '<div class="bar gold"><i style="width:' + pct(c.done, c.total) + '%"></i></div>' +
+        '<div class="row"><div><div class="name">' + l.flag + ' ' + esc(l.name) + '</div>' +
+        '<div class="sub" style="margin-top:4px">' + c.done + ' of ' + c.total + ' complete \u00B7 average ' + c.avg + '%</div></div>' +
+        ring(c.done, c.total) + '</div>' +
         '<div style="margin-top:14px">' + LEVELS.map(function (lv) {
           var lc = levelCounts(l.id, lv);
-          return '<div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:4px 0">' +
+          return '<div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--text-mute);padding:5px 0;border-top:1px solid rgba(255,255,255,.04)">' +
             '<span>' + lv + '</span><span>' + lc.done + '/' + lc.total + '</span></div>';
         }).join('') + '</div></div>';
     }).join('');
 
-    var recent = (store.recent || []).slice(0, 8).map(function (r) {
+    var recent = (store.recent || []).slice(0, 6).map(function (r) {
       var l = LANGS.filter(function (x) { return x.id === r.lang; })[0];
       var s = SECTIONS.filter(function (x) { return x.id === r.section; })[0];
-      return '<li><div class="li-main"><div class="li-title">' + esc(l ? l.name : r.lang) + ' · ' + esc(r.level) + ' · ' + esc(s ? s.label : r.section) + '</div>' +
+      return '<li><div class="li-main"><div class="li-title">' + esc(l ? l.name : r.lang) + ' \u00B7 ' + esc(r.level) + ' \u00B7 ' + esc(s ? s.label : r.section) + '</div>' +
         '<div class="li-sub">' + esc(r.title) + '</div></div><div class="li-right">' + r.score + '%</div></li>';
     }).join('');
 
-    var done = 0, sum = 0, best = 0;
-    LANGS.forEach(function (l) {
-      var c = counts(l.id);
-      done += c.done; sum += c.avg * c.done; if (c.done) best = Math.max(best, c.avg);
-    });
+    var misses = (store.mistakes || []).slice(0, 6).map(function (m) {
+      return '<li><div class="li-main"><div class="li-title">' + esc(m.q) + '</div>' +
+        '<div class="li-sub">Answer: ' + esc(m.a) + '</div></div><div class="li-right miss">review</div></li>';
+    }).join('');
+
+    var done = 0, sum = 0;
+    LANGS.forEach(function (l) { var c = counts(l.id); done += c.done; sum += c.avg * c.done; });
     var avgAll = done ? Math.round(sum / done) : 0;
+    var s = streak();
 
     return '<h1>Progress</h1>' +
-      '<p class="lead">Signed in on this device as <b>' + esc(store.name || '—') + '</b>.</p>' +
-      '<div class="grid three" style="margin-bottom:20px">' +
+      '<p class="lead">Signed in on this device as <b>' + esc(store.name || '\u2014') + '</b>.</p>' +
+      '<div class="grid three" style="margin-bottom:8px">' +
         '<div class="stat"><div class="n">' + done + '</div><div class="l">lessons complete</div></div>' +
         '<div class="stat"><div class="n">' + avgAll + '%</div><div class="l">average score</div></div>' +
-        '<div class="stat"><div class="n">' + (store.recent || []).length + '</div><div class="l">sessions</div></div>' +
+        '<div class="stat"><div class="n">' + s + '</div><div class="l">day streak</div></div>' +
       '</div>' +
       '<h2>By language</h2>' + rows +
+      '<h2>Review your mistakes</h2>' +
+      (misses ? '<ul class="list">' + misses + '</ul>' : '<p class="muted">No mistakes recorded yet. Anything you get wrong shows up here.</p>') +
       '<h2>Recent activity</h2>' +
-      (recent ? '<ul class="list">' + recent + '</ul>' : '<p class="muted">No lessons finished yet. Your recent scores will show here.</p>') +
+      (recent ? '<ul class="list">' + recent + '</ul>' : '<p class="muted">No lessons finished yet.</p>') +
       '<div class="btn-row"><button class="btn" id="reset">Reset all progress</button></div>';
   }
 
-  // ---------- quiz ----------
+  /* ---------- quiz ---------- */
   var quizState = null;
+
+  function dots(i, n) {
+    var out = '';
+    for (var k = 0; k < n; k++) out += '<i class="' + (k < i ? 'done' : (k === i ? 'now' : '')) + '"></i>';
+    return out;
+  }
 
   function renderQuiz() {
     var host = document.getElementById('quiz');
     if (!host || !quizState) return;
-    var les = quizState.les, qs = les.quiz, i = quizState.i;
+    var qs = quizState.les.quiz, i = quizState.i;
     var rtl = quizState.rtl ? ' rtl' : '';
 
     if (quizState.finished) {
-      var pctScore = Math.round((quizState.correct / qs.length) * 100);
-      var passed = pctScore >= 60;
-      host.innerHTML = '<div class="score"><div class="big">' + pctScore + '%</div><div>' +
-        '<div style="font-weight:700">' + (passed ? 'Lesson complete' : 'Not yet') + '</div>' +
-        '<div class="muted" style="font-size:13px">' + quizState.correct + ' of ' + qs.length + ' correct' +
-        (passed ? '' : ' · 60% needed to complete') + '</div></div></div>' +
+      var score = Math.round((quizState.correct / qs.length) * 100);
+      var passed = score >= 60;
+      host.innerHTML = '<div class="score"><div class="big">' + score + '%</div><div>' +
+        '<div class="lbl">' + (passed ? 'Lesson complete' : 'Not yet') + '</div>' +
+        '<div class="sub">' + quizState.correct + ' of ' + qs.length + ' correct' + (passed ? '' : ' \u00B7 60% needed') + '</div></div></div>' +
         '<div class="btn-row"><button class="btn primary" id="retry">Try again</button></div>' +
-        '<div class="btn-row"><a class="btn row" href="#/l/' + quizState.lang + '/' + quizState.level + '/' + quizState.section + '">Back to lessons</a></div>';
+        '<div class="btn-row"><a class="btn" href="#/l/' + quizState.lang + '/' + quizState.level + '/' + quizState.section + '" style="text-align:center;display:block">Back to lessons</a></div>';
       document.getElementById('retry').addEventListener('click', function () {
         quizState.i = 0; quizState.correct = 0; quizState.finished = false; quizState.answered = false;
         renderQuiz();
@@ -266,7 +383,9 @@
     }
 
     var q = qs[i];
-    var html = '<h2>Quiz · ' + (i + 1) + ' of ' + qs.length + '</h2><div class="q' + rtl + '"><div class="qtext">' + esc(q.q) + '</div>';
+    var html = '<div class="q' + rtl + '"><div class="q-top"><span class="q-count">Question ' + (i + 1) + ' of ' + qs.length + '</span>' +
+      '<span class="q-dots">' + dots(i, qs.length) + '</span></div>' +
+      '<div class="qtext">' + esc(q.q) + '</div>';
 
     if (q.o) {
       html += q.o.map(function (o, k) {
@@ -280,11 +399,11 @@
     } else {
       html += '<input id="typed" class="opt" type="text" placeholder="Type your answer" autocomplete="off"' +
         (quizState.answered ? ' disabled' : '') + ' value="' + esc(quizState.typed || '') + '">' +
-        (quizState.answered ? '' : '<button class="btn primary" id="check" style="margin-top:6px">Check</button>');
+        (quizState.answered ? '' : '<button class="btn primary" id="check" style="margin-top:8px">Check</button>');
     }
     html += '<div class="fb" id="fb"></div></div>' +
       (quizState.answered && i + 1 < qs.length ? '<div class="btn-row"><button class="btn primary" id="next">Next question</button></div>' : '') +
-      (quizState.answered && i + 1 === qs.length ? '<div class="btn-row"><button class="btn primary" id="finish">See score</button></div>' : '');
+      (quizState.answered && i + 1 === qs.length ? '<div class="btn-row"><button class="btn gold" id="finish">See score</button></div>' : '');
     host.innerHTML = html;
 
     if (quizState.answered) {
@@ -300,17 +419,20 @@
         quizState.answered = true;
         quizState.lastOk = quizState.picked === q.a;
         if (quizState.lastOk) quizState.correct++;
+        recordMistake(q, q.o[q.a], quizState.lastOk);
         renderQuiz();
       });
     });
     var check = document.getElementById('check');
     if (check) check.addEventListener('click', function () {
-      var v = (document.getElementById('typed').value || '').trim().toLowerCase();
+      var el = document.getElementById('typed');
+      var v = (el.value || '').trim().toLowerCase();
       if (!v) return;
-      quizState.typed = document.getElementById('typed').value;
+      quizState.typed = el.value;
       quizState.answered = true;
       quizState.lastOk = q.ans.some(function (a) { return a.toLowerCase() === v; });
       if (quizState.lastOk) quizState.correct++;
+      recordMistake(q, q.ans[0], quizState.lastOk);
       renderQuiz();
     });
     var next = document.getElementById('next');
@@ -331,9 +453,25 @@
         title: quizState.les.t, score: p, ts: Date.now()
       });
       store.recent = store.recent.slice(0, 20);
+      markDay();
       save();
       renderQuiz();
     });
+  }
+
+  function recordMistake(q, answer, ok) {
+    if (!store.mistakes) store.mistakes = [];
+    var idx = -1;
+    store.mistakes.forEach(function (m, k) { if (m.q === q.q) idx = k; });
+    if (ok) {
+      if (idx >= 0) store.mistakes.splice(idx, 1);
+    } else {
+      var item = { q: q.q, a: answer, lang: quizState.lang, ts: Date.now() };
+      if (idx >= 0) store.mistakes.splice(idx, 1);
+      store.mistakes.unshift(item);
+      store.mistakes = store.mistakes.slice(0, 20);
+    }
+    save();
   }
 
   function startQuiz(lang, level, section, idx, les, rtl) {
@@ -341,7 +479,7 @@
     renderQuiz();
   }
 
-  // ---------- router ----------
+  /* ---------- router ---------- */
   function route() {
     var h = (location.hash || '#/').replace(/^#\/?/, '');
     var parts = h.split('/').filter(Boolean);
@@ -359,6 +497,10 @@
     view.innerHTML = html;
     view.setAttribute('data-lang', parts[1] || 'en');
     who.textContent = store.name || '';
+    var s = streak();
+    streakEl.className = 'streak' + (s > 0 ? ' on' : '');
+    streakEl.innerHTML = s > 0 ? '\uD83D\uDD25 ' + s : '';
+
     Array.prototype.forEach.call(document.querySelectorAll('[data-nav]'), function (a) {
       var k = a.getAttribute('data-nav');
       var on = (k === 'home' && parts.length === 0) || (k === 'progress' && parts[0] === 'progress');
@@ -367,7 +509,7 @@
     var reset = document.getElementById('reset');
     if (reset) reset.addEventListener('click', function () {
       if (!confirm('Reset all progress? Your name stays.')) return;
-      store.p = {}; store.recent = []; save(); route();
+      store.p = {}; store.recent = []; store.mistakes = []; store.days = []; save(); route();
     });
     if (parts.length === 5) {
       var l = LANGS.filter(function (x) { return x.id === parts[1]; })[0];
@@ -377,30 +519,11 @@
     window.scrollTo(0, 0);
   }
 
-  function speak(text, langId) {
-    try {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text);
-      u.lang = SPEECH[langId] || 'en-GB';
-      u.rate = 0.9;
-      window.speechSynthesis.speak(u);
-    } catch (e) {}
-  }
-
-  view.addEventListener('click', function (e) {
-    var b = e.target.closest ? e.target.closest('[data-say]') : null;
-    if (!b) return;
-    speak(b.getAttribute('data-say'), view.getAttribute('data-lang'));
-  });
-
-  // ---------- gate ----------
+  /* ---------- gate ---------- */
   var gate = document.getElementById('gate');
   var gateForm = document.getElementById('gate-form');
   var gateName = document.getElementById('gate-name');
-  if (!store.name) {
-    gate.hidden = false;
-  }
+  if (!store.name) gate.hidden = false;
   gateForm.addEventListener('submit', function (e) {
     e.preventDefault();
     var n = (gateName.value || '').trim();
