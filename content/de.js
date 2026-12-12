@@ -688,6 +688,118 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Einen Fahrplan lesen",
+     "intro": "Timetables put the time first and the name second. Read across the line.",
+     "pts": [
+      "Abfahrt is departure, Ankunft is arrival.",
+      "The platform number is usually the last column."
+     ],
+     "ex": [
+      [
+       "Abfahrt 7:40, Ankunft 9:05, Gleis 3.",
+       "Leaves at 7:40, arrives at 9:05, platform 3."
+      ],
+      [
+       "Montag bis Freitag.",
+       "Monday to Friday only."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Abfahrt means...",
+       "o": [
+        "departure",
+        "arrival",
+        "price"
+       ],
+       "a": 0,
+       "w": "Abfahrt is leaving; arrival is Ankunft."
+      },
+      {
+       "q": "Montag bis Freitag means it does not run on...",
+       "o": [
+        "Monday",
+        "Sunday",
+        "Friday"
+       ],
+       "a": 1,
+       "w": "The range stops at Friday, so the weekend is excluded."
+      },
+      {
+       "q": "Type the German word for platform.",
+       "ans": [
+        "gleis"
+       ]
+      },
+      {
+       "q": "Ankunft is when the train...",
+       "o": [
+        "leaves",
+        "arrives",
+        "stops for fuel"
+       ],
+       "a": 1,
+       "w": "Ankunft is arrival, not departure."
+      }
+     ]
+    },
+    {
+     "t": "Eine Speisekarte lesen",
+     "intro": "Menus group dishes and mark what the price includes.",
+     "pts": [
+      "Vorspeise starter, Hauptgericht main, Nachtisch dessert.",
+      "Mit means included with the dish."
+     ],
+     "ex": [
+      [
+       "Hähnchen mit Reis.",
+       "Chicken with rice, rice is included."
+      ],
+      [
+       "Alle Hauptgerichte mit Getränk.",
+       "Every main includes a drink."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Vorspeise is...",
+       "o": [
+        "the starter",
+        "the main",
+        "a drink"
+       ],
+       "a": 0,
+       "w": "Vor means before, so it comes first."
+      },
+      {
+       "q": "mit Reis means...",
+       "o": [
+        "rice included",
+        "rice extra",
+        "no rice"
+       ],
+       "a": 0,
+       "w": "mit means the rice comes with it."
+      },
+      {
+       "q": "Type the German word for dessert.",
+       "ans": [
+        "nachtisch"
+       ]
+      },
+      {
+       "q": "Hauptgericht is...",
+       "o": [
+        "the main dish",
+        "a starter",
+        "a drink"
+       ],
+       "a": 0,
+       "w": "Haupt means main."
+      }
+     ]
     }
    ],
    "writing": [
@@ -738,6 +850,118 @@ window.VEXA.de = {
        "ans": [
         "morgen"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Eine kurze Nachricht schreiben",
+     "intro": "A note is one or two lines with one clear purpose.",
+     "pts": [
+      "Schlüssel unter der Matte.",
+      "Bitte ruf mich zurück."
+     ],
+     "ex": [
+      [
+       "Der Schlüssel liegt unter der Matte.",
+       "The key is under the mat."
+      ],
+      [
+       "Bitte ruf mich heute zurück.",
+       "Please call me back today."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "unter means...",
+       "o": [
+        "under",
+        "over",
+        "inside"
+       ],
+       "a": 0,
+       "w": "unter is below; über is above."
+      },
+      {
+       "q": "zurückrufen means...",
+       "o": [
+        "call back",
+        "write back",
+        "come back"
+       ],
+       "a": 0,
+       "w": "zurück is back, rufen is to call."
+      },
+      {
+       "q": "Type the German word for please.",
+       "ans": [
+        "bitte"
+       ]
+      },
+      {
+       "q": "A good note has...",
+       "o": [
+        "one clear message",
+        "five paragraphs",
+        "no name"
+       ],
+       "a": 0,
+       "w": "One purpose keeps a note readable at a glance."
+      }
+     ]
+    },
+    {
+     "t": "Deinen Tag beschreiben",
+     "intro": "Use the Perfekt for the spoken past and time words to order the day.",
+     "pts": [
+      "Ich bin um sieben aufgestanden.",
+      "zuerst first, dann then, danach after that."
+     ],
+     "ex": [
+      [
+       "Ich habe bis vier gearbeitet.",
+       "I worked until four."
+      ],
+      [
+       "Danach bin ich nach Hause gegangen.",
+       "After that I went home."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "danach means...",
+       "o": [
+        "after that",
+        "before",
+        "because"
+       ],
+       "a": 0,
+       "w": "danach moves the story to the next step."
+      },
+      {
+       "q": "aufgestanden means...",
+       "o": [
+        "got up",
+        "went to bed",
+        "ate"
+       ],
+       "a": 0,
+       "w": "aufstehen is to get up."
+      },
+      {
+       "q": "Type the German word for then.",
+       "ans": [
+        "dann"
+       ]
+      },
+      {
+       "q": "Perfekt uses haben or sein plus...",
+       "o": [
+        "the past participle",
+        "the infinitive",
+        "a noun"
+       ],
+       "a": 0,
+       "w": "The past participle carries the meaning."
       }
      ]
     }
@@ -793,6 +1017,118 @@ window.VEXA.de = {
         "haben"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "Telefonnummern verstehen",
+     "intro": "Numbers come in groups and are often repeated in pairs.",
+     "pts": [
+      "0 can be null or oh.",
+      "Doppelt vier means 44."
+     ],
+     "ex": [
+      [
+       "Meine Nummer ist null sieben neun, doppelt vier, zwei eins.",
+       "079, 44, 21."
+      ],
+      [
+       "Das ist K wie Kaufmann, A, R, I, M.",
+       "Spelling a name."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "doppelt vier means...",
+       "o": [
+        "44",
+        "4",
+        "84"
+       ],
+       "a": 0,
+       "w": "doppelt marks a repeated digit."
+      },
+      {
+       "q": "null can be said as...",
+       "o": [
+        "oh",
+        "eins",
+        "zwei"
+       ],
+       "a": 0,
+       "w": "null is zero, sometimes said oh on the phone."
+      },
+      {
+       "q": "Type the German word for number.",
+       "ans": [
+        "nummer"
+       ]
+      },
+      {
+       "q": "When spelling a name, speakers say...",
+       "o": [
+        "each letter",
+        "the whole word",
+        "a number"
+       ],
+       "a": 0,
+       "w": "Spelling names out loud means naming each letter."
+      }
+     ]
+    },
+    {
+     "t": "Wetter und Pläne",
+     "intro": "Weather words decide plans, so listen for the condition.",
+     "pts": [
+      "Es wird regnen. Es wird heiß.",
+      "Wenn es regnet, bleiben wir zu Hause."
+     ],
+     "ex": [
+      [
+       "Es wird heute Nachmittag regnen.",
+       "It will rain this afternoon."
+      ],
+      [
+       "Wenn die Sonne scheint, gehen wir spazieren.",
+       "If it is sunny we will walk."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Es wird regnen means...",
+       "o": [
+        "it will rain",
+        "it rained",
+        "it is snowing"
+       ],
+       "a": 0,
+       "w": "wird plus infinitive points to the future."
+      },
+      {
+       "q": "wenn introduces...",
+       "o": [
+        "a condition",
+        "a result",
+        "a question"
+       ],
+       "a": 0,
+       "w": "wenn sets the condition for the plan."
+      },
+      {
+       "q": "Type the German word for rain.",
+       "ans": [
+        "regen"
+       ]
+      },
+      {
+       "q": "Nachmittag means...",
+       "o": [
+        "afternoon",
+        "morning",
+        "night"
+       ],
+       "a": 0,
+       "w": "nach is after, Mittag is midday."
       }
      ]
     }
@@ -851,6 +1187,118 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Nach dem Weg fragen",
+     "intro": "Two questions cover almost every situation.",
+     "pts": [
+      "Entschuldigung, wo ist der Bahnhof?",
+      "Geradeaus, links, rechts."
+     ],
+     "ex": [
+      [
+       "Entschuldigung, wie komme ich zum Bahnhof?",
+       "Excuse me, how do I get to the station?"
+      ],
+      [
+       "Gehen Sie geradeaus und dann links.",
+       "Go straight and then left."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "geradeaus means...",
+       "o": [
+        "straight ahead",
+        "back",
+        "up"
+       ],
+       "a": 0,
+       "w": "geradeaus is straight on."
+      },
+      {
+       "q": "links is the opposite of...",
+       "o": [
+        "rechts",
+        "oben",
+        "vorne"
+       ],
+       "a": 0,
+       "w": "links is left, rechts is right."
+      },
+      {
+       "q": "Type the German word for station.",
+       "ans": [
+        "bahnhof"
+       ]
+      },
+      {
+       "q": "Entschuldigung is used to...",
+       "o": [
+        "open a polite question",
+        "say goodbye",
+        "thank"
+       ],
+       "a": 0,
+       "w": "It is the polite opener before a request."
+      }
+     ]
+    },
+    {
+     "t": "Über die Vergangenheit sprechen",
+     "intro": "Perfekt plus a time word tells a short story.",
+     "pts": [
+      "Gestern, letzte Woche, letzten Monat.",
+      "Ich habe einen Film gesehen."
+     ],
+     "ex": [
+      [
+       "Gestern habe ich einen Film gesehen.",
+       "Yesterday I watched a film."
+      ],
+      [
+       "Letzte Woche sind wir nach Berlin gefahren.",
+       "Last week we went to Berlin."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "gesehen means...",
+       "o": [
+        "seen",
+        "said",
+        "bought"
+       ],
+       "a": 0,
+       "w": "gesehen is the past participle of sehen."
+      },
+      {
+       "q": "letzte Woche means...",
+       "o": [
+        "last week",
+        "next week",
+        "this week"
+       ],
+       "a": 0,
+       "w": "letzte is last, Woche is week."
+      },
+      {
+       "q": "Type the German word for yesterday.",
+       "ans": [
+        "gestern"
+       ]
+      },
+      {
+       "q": "Movement verbs take...",
+       "o": [
+        "sein",
+        "haben",
+        "werden"
+       ],
+       "a": 0,
+       "w": "Verbs of movement use sein in the Perfekt."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -901,6 +1349,118 @@ window.VEXA.de = {
        "ans": [
         "gelernt"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Komparativ",
+     "intro": "Compare two things with -er or mehr.",
+     "pts": [
+      "billig wird billiger, teuer wird teurer.",
+      "Use als after the comparison."
+     ],
+     "ex": [
+      [
+       "Das Handy ist billiger als das andere.",
+       "The phone is cheaper than the other one."
+      ],
+      [
+       "Der Zug ist bequemer als der Bus.",
+       "The train is more comfortable than the bus."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "The comparative of billig is...",
+       "o": [
+        "billiger",
+        "mehr billig",
+        "billigst"
+       ],
+       "a": 0,
+       "w": "Short adjectives add -er."
+      },
+      {
+       "q": "Which word follows a comparison?",
+       "o": [
+        "als",
+        "wie",
+        "dass"
+       ],
+       "a": 0,
+       "w": "als marks the second item in a comparison."
+      },
+      {
+       "q": "Type the comparative of gut.",
+       "ans": [
+        "besser"
+       ]
+      },
+      {
+       "q": "teuer becomes...",
+       "o": [
+        "teurer",
+        "teuerer",
+        "mehr teuer"
+       ],
+       "a": 0,
+       "w": "teuer drops the e before -er."
+      }
+     ]
+    },
+    {
+     "t": "Pläne mit werden",
+     "intro": "werden plus infinitive states a plan or prediction.",
+     "pts": [
+      "Ich werde lernen. Wir werden reisen.",
+      "The verb goes to the end."
+     ],
+     "ex": [
+      [
+       "Wir werden im Juli reisen.",
+       "We will travel in July."
+      ],
+      [
+       "Es wird besser werden.",
+       "It will get better."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "werden plus infinitive expresses...",
+       "o": [
+        "the future",
+        "the past",
+        "a command"
+       ],
+       "a": 0,
+       "w": "The construction points forward."
+      },
+      {
+       "q": "In the sentence the infinitive goes...",
+       "o": [
+        "to the end",
+        "first",
+        "after werden only"
+       ],
+       "a": 0,
+       "w": "The finite verb sits second, the infinitive last."
+      },
+      {
+       "q": "Type the German word for July.",
+       "ans": [
+        "juli"
+       ]
+      },
+      {
+       "q": "Wir werden reisen means...",
+       "o": [
+        "we will travel",
+        "we travelled",
+        "we travel daily"
+       ],
+       "a": 0,
+       "w": "werden plus reisen is future."
       }
      ]
     }
@@ -958,6 +1518,118 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Reisen",
+     "intro": "The words you need when moving from place to place.",
+     "pts": [
+      "Fahrkarte ticket, Pass passport, Gepäck luggage.",
+      "Abfahrt, Ankunft, Gleis, Buchung."
+     ],
+     "ex": [
+      [
+       "Mein Gepäck ist schwer.",
+       "My luggage is heavy."
+      ],
+      [
+       "Ich habe eine Fahrkarte gekauft.",
+       "I bought a ticket."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Gepäck means...",
+       "o": [
+        "luggage",
+        "ticket",
+        "seat"
+       ],
+       "a": 0,
+       "w": "Gepäck is the bags you travel with."
+      },
+      {
+       "q": "Fahrkarte is...",
+       "o": [
+        "a ticket",
+        "a passport",
+        "a platform"
+       ],
+       "a": 0,
+       "w": "Fahrt is journey, Karte is card or ticket."
+      },
+      {
+       "q": "Type the German word for passport.",
+       "ans": [
+        "pass"
+       ]
+      },
+      {
+       "q": "Buchung means...",
+       "o": [
+        "booking",
+        "bill",
+        "boarding"
+       ],
+       "a": 0,
+       "w": "buchen is to book, so Buchung is a booking."
+      }
+     ]
+    },
+    {
+     "t": "Essen und Trinken",
+     "intro": "Words for a restaurant or a shop.",
+     "pts": [
+      "Frühstück, Mittagessen, Abendessen.",
+      "süß sweet, salzig salty, scharf spicy."
+     ],
+     "ex": [
+      [
+       "Ich esse gern scharfes Essen.",
+       "I like spicy food."
+      ],
+      [
+       "Die Suppe ist zu salzig.",
+       "The soup is too salty."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Abendessen is...",
+       "o": [
+        "dinner",
+        "breakfast",
+        "lunch"
+       ],
+       "a": 0,
+       "w": "Abend is evening, so it is the evening meal."
+      },
+      {
+       "q": "scharf means...",
+       "o": [
+        "spicy",
+        "sweet",
+        "salty"
+       ],
+       "a": 0,
+       "w": "scharf describes hot, peppery food."
+      },
+      {
+       "q": "Type the German word for soup.",
+       "ans": [
+        "suppe"
+       ]
+      },
+      {
+       "q": "zu salzig means...",
+       "o": [
+        "too salty",
+        "not salty",
+        "perfectly salty"
+       ],
+       "a": 0,
+       "w": "zu before an adjective means too much."
+      }
+     ]
     }
    ]
   },
@@ -1010,6 +1682,62 @@ window.VEXA.de = {
        "ans": [
         "zug"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Gezielt lesen",
+     "intro": "At B1 you read with a question, not from the top.",
+     "pts": [
+      "Decide what you need first: a date, a name, a number.",
+      "Move fast until the shape matches, then read the sentence."
+     ],
+     "ex": [
+      [
+       "Anmeldeschluss ist der 14. März.",
+       "The deadline is 14 March."
+      ],
+      [
+       "Erwachsene 40 Euro, Studierende 20 Euro.",
+       "Adults 40, students 20."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Anmeldeschluss means...",
+       "o": [
+        "deadline",
+        "start",
+        "price"
+       ],
+       "a": 0,
+       "w": "Schluss is the end, so it is the closing date."
+      },
+      {
+       "q": "Studierende pay...",
+       "o": [
+        "40",
+        "20",
+        "nothing"
+       ],
+       "a": 1,
+       "w": "The sentence gives 20 for students and 40 for adults."
+      },
+      {
+       "q": "Type the German word for adult (plural).",
+       "ans": [
+        "erwachsene"
+       ]
+      },
+      {
+       "q": "Gezielt lesen means reading...",
+       "o": [
+        "for a specific fact",
+        "every word",
+        "aloud"
+       ],
+       "a": 0,
+       "w": "gezielt is targeted, aimed at one thing."
       }
      ]
     }
@@ -1068,6 +1796,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Einen Absatz argumentieren",
+     "intro": "One paragraph, one claim, one reason, one example.",
+     "pts": [
+      "State the claim, support it, close with the consequence.",
+      "Use weil and deshalb rather than only und."
+     ],
+     "ex": [
+      [
+       "Weil die Pendelzeit wegfällt, sind die Mitarbeiter frischer.",
+       "Because commuting is gone, staff are fresher."
+      ],
+      [
+       "Die App lädt in einer Sekunde, deshalb bleiben Nutzer länger.",
+       "The app loads in a second, so users stay longer."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "deshalb introduces...",
+       "o": [
+        "a consequence",
+        "a contrast",
+        "a question"
+       ],
+       "a": 0,
+       "w": "deshalb carries the result of the reason."
+      },
+      {
+       "q": "A paragraph should carry...",
+       "o": [
+        "one claim",
+        "five claims",
+        "none"
+       ],
+       "a": 0,
+       "w": "Several claims in one paragraph blur the point."
+      },
+      {
+       "q": "Type the German word for because.",
+       "ans": [
+        "weil"
+       ]
+      },
+      {
+       "q": "In a weil clause the verb goes...",
+       "o": [
+        "last",
+        "first",
+        "second"
+       ],
+       "a": 0,
+       "w": "Subordinate clauses send the finite verb to the end."
+      }
+     ]
     }
    ],
    "listening": [
@@ -1118,6 +1902,62 @@ window.VEXA.de = {
        "ans": [
         "bitte"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Zahlen im Gespräch",
+     "intro": "Spoken numbers are fast and often rounded.",
+     "pts": [
+      "etwa, ungefähr, circa mean about.",
+      "Catch the magnitude before the exact digit."
+     ],
+     "ex": [
+      [
+       "Es kamen etwa dreihundert Leute.",
+       "About three hundred people came."
+      ],
+      [
+       "Das kostet ungefähr zweitausend Euro.",
+       "That costs roughly two thousand euros."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "etwa means...",
+       "o": [
+        "approximately",
+        "exactly",
+        "never"
+       ],
+       "a": 0,
+       "w": "etwa signals a rounded figure."
+      },
+      {
+       "q": "ungefähr means...",
+       "o": [
+        "roughly",
+        "certainly",
+        "zero"
+       ],
+       "a": 0,
+       "w": "ungefähr is about, not exact."
+      },
+      {
+       "q": "Type the German word for three hundred.",
+       "ans": [
+        "dreihundert"
+       ]
+      },
+      {
+       "q": "Which is bigger?",
+       "o": [
+        "fünfzehn",
+        "fünfzig",
+        "equal"
+       ],
+       "a": 1,
+       "w": "fünfzig is 50, fünfzehn is 15."
       }
      ]
     }
@@ -1175,6 +2015,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Ein Problem erklären",
+     "intro": "Three moves: what happened, what it affects, what you need.",
+     "pts": [
+      "Die Datei kam nicht an, deshalb ist der Bericht spät.",
+      "Ich brauche sie bis Mittag."
+     ],
+     "ex": [
+      [
+       "Die Zahlung ist zweimal fehlgeschlagen, deshalb kann ich die Bestellung nicht bestätigen.",
+       "The payment failed twice, so I cannot confirm the order."
+      ],
+      [
+       "Könnten Sie es vor Mittag schicken?",
+       "Could you send it before noon?"
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A problem report starts with...",
+       "o": [
+        "what happened",
+        "who to blame",
+        "an apology"
+       ],
+       "a": 0,
+       "w": "Starting with blame makes the other side defensive."
+      },
+      {
+       "q": "fehlgeschlagen means...",
+       "o": [
+        "failed",
+        "succeeded",
+        "waited"
+       ],
+       "a": 0,
+       "w": "fehlschlagen is to fail."
+      },
+      {
+       "q": "Type the German word for order (purchase).",
+       "ans": [
+        "bestellung"
+       ]
+      },
+      {
+       "q": "vor Mittag means...",
+       "o": [
+        "before noon",
+        "after noon",
+        "at night"
+       ],
+       "a": 0,
+       "w": "vor is before, Mittag is noon."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1230,6 +2126,62 @@ window.VEXA.de = {
        "a": 2
       }
      ]
+    },
+    {
+     "t": "Nebensätze mit dass und obwohl",
+     "intro": "In a subordinate clause the finite verb goes to the end.",
+     "pts": [
+      "Ich glaube, dass er recht hat.",
+      "Obwohl es regnete, gingen wir spazieren."
+     ],
+     "ex": [
+      [
+       "Ich lerne Deutsch, weil ich in Berlin arbeite.",
+       "The verb arbeite goes last."
+      ],
+      [
+       "Obwohl der Plan teuer ist, sparen wir langfristig.",
+       "The verb ist goes last."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "In a dass clause the verb goes...",
+       "o": [
+        "last",
+        "first",
+        "second"
+       ],
+       "a": 0,
+       "w": "Subordinate word order puts the finite verb at the end."
+      },
+      {
+       "q": "obwohl means...",
+       "o": [
+        "although",
+        "because",
+        "therefore"
+       ],
+       "a": 0,
+       "w": "obwohl concedes a contrast."
+      },
+      {
+       "q": "Type the German word for that (conjunction).",
+       "ans": [
+        "dass"
+       ]
+      },
+      {
+       "q": "Which word order is correct in a subordinate clause?",
+       "o": [
+        "verb last",
+        "verb second",
+        "verb first"
+       ],
+       "a": 0,
+       "w": "The conjunction pushes the verb to the end."
+      }
+     ]
     }
    ],
    "vocabulary": [
@@ -1279,6 +2231,62 @@ window.VEXA.de = {
        "ans": [
         "grund"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Veränderungen beschreiben",
+     "intro": "Words that describe change over time.",
+     "pts": [
+      "steigen rise, fallen fall, zunehmen increase, abnehmen decrease.",
+      "stabil bleiben, den Höhepunkt erreichen."
+     ],
+     "ex": [
+      [
+       "Der Umsatz ist um zehn Prozent gestiegen.",
+       "Sales rose by ten percent."
+      ],
+      [
+       "Die Preise blieben ein Jahr stabil.",
+       "Prices stayed stable for a year."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "stabil bleiben means...",
+       "o": [
+        "stay the same",
+        "rise fast",
+        "fall"
+       ],
+       "a": 0,
+       "w": "stabil means unchanged."
+      },
+      {
+       "q": "den Höhepunkt erreichen means...",
+       "o": [
+        "reach the peak",
+        "fall to zero",
+        "stay flat"
+       ],
+       "a": 0,
+       "w": "Höhepunkt is the highest point."
+      },
+      {
+       "q": "Type the German word for fall (verb).",
+       "ans": [
+        "fallen"
+       ]
+      },
+      {
+       "q": "gestiegen means...",
+       "o": [
+        "risen",
+        "fallen",
+        "unchanged"
+       ],
+       "a": 0,
+       "w": "steigen is to rise, so gestiegen is risen."
       }
      ]
     }
@@ -1335,6 +2343,62 @@ window.VEXA.de = {
        ]
       }
      ]
+    },
+    {
+     "t": "Ein schwaches Argument erkennen",
+     "intro": "A weak argument slides from one claim to another without support.",
+     "pts": [
+      "Check that the evidence is about the same claim.",
+      "Beware of alle wissen and es ist offensichtlich."
+     ],
+     "ex": [
+      [
+       "Alle wissen, dass das neue System schneller ist, also sollten wir es einführen.",
+       "No evidence, only assertion."
+      ],
+      [
+       "Der Umsatz fiel nach dem Redesign, also war das Redesign die Ursache.",
+       "Sequence is not proof of cause."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Alle wissen is...",
+       "o": [
+        "an assertion, not evidence",
+        "proof",
+        "a statistic"
+       ],
+       "a": 0,
+       "w": "Widespread belief is still a claim."
+      },
+      {
+       "q": "One event after another...",
+       "o": [
+        "does not prove cause",
+        "always proves cause",
+        "is a definition"
+       ],
+       "a": 0,
+       "w": "Temporal sequence alone does not establish causation."
+      },
+      {
+       "q": "Type the German word for evidence.",
+       "ans": [
+        "beweis"
+       ]
+      },
+      {
+       "q": "Weak arguments often...",
+       "o": [
+        "change the subject quietly",
+        "cite data",
+        "use sources"
+       ],
+       "a": 0,
+       "w": "Quiet subject changes hide the missing support."
+      }
+     ]
     }
    ],
    "writing": [
@@ -1386,6 +2450,62 @@ window.VEXA.de = {
         "jedoch",
         "trotzdem"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Eine Zusammenfassung schreiben",
+     "intro": "A summary keeps the claims and drops the examples.",
+     "pts": [
+      "One sentence per main point.",
+      "Reporting verbs: argumentiert, zeigt, behauptet, deutet an."
+     ],
+     "ex": [
+      [
+       "Der Bericht argumentiert, dass Homeoffice die Produktivität erhöht, aber neue Mitarbeiter belastet.",
+       "Two claims in one line."
+      ],
+      [
+       "Die Daten deuten auf eine Verlangsamung hin.",
+       "deutet an is cautious."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A summary keeps...",
+       "o": [
+        "the main claims",
+        "every example",
+        "quotations"
+       ],
+       "a": 0,
+       "w": "Examples are detail; the claim is the point."
+      },
+      {
+       "q": "deutet an is...",
+       "o": [
+        "cautious",
+        "certain",
+        "hostile"
+       ],
+       "a": 0,
+       "w": "andeuten signals a tentative reading."
+      },
+      {
+       "q": "Type the German word for summary.",
+       "ans": [
+        "zusammenfassung"
+       ]
+      },
+      {
+       "q": "Which belongs in a summary?",
+       "o": [
+        "The main point",
+        "A long example",
+        "A joke"
+       ],
+       "a": 0,
+       "w": "Only the main point survives compression."
       }
      ]
     }
@@ -1441,6 +2561,62 @@ window.VEXA.de = {
         "certain"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "Auf den Tonfall hören",
+     "intro": "Tone carries meaning: a flat ganz gut can mean it is not good.",
+     "pts": [
+      "Hedges: vielleicht, sozusagen, ich glaube.",
+      "Hesitation before an opinion often signals doubt."
+     ],
+     "ex": [
+      [
+       "Das ist ganz gut, glaube ich.",
+       "Politely unimpressed."
+      ],
+      [
+       "Es ist in Ordnung, wirklich.",
+       "The stress suggests it is not."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "glaube ich often signals...",
+       "o": [
+        "mild doubt",
+        "certainty",
+        "anger"
+       ],
+       "a": 0,
+       "w": "The tag softens the claim into an opinion."
+      },
+      {
+       "q": "A hedge is used to...",
+       "o": [
+        "soften a claim",
+        "shout",
+        "repeat"
+       ],
+       "a": 0,
+       "w": "Hedges reduce the force of a statement."
+      },
+      {
+       "q": "Type the German word for maybe.",
+       "ans": [
+        "vielleicht"
+       ]
+      },
+      {
+       "q": "ganz gut can mean...",
+       "o": [
+        "not good at all",
+        "excellent",
+        "certain"
+       ],
+       "a": 0,
+       "w": "The flat tone turns faint praise into doubt."
       }
      ]
     }
@@ -1499,6 +2675,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Höfliche Bitten",
+     "intro": "Soften the request so it can be refused politely.",
+     "pts": [
+      "Könnten Sie...? Ich würde gern...",
+      "Give a reason and offer an alternative."
+     ],
+     "ex": [
+      [
+       "Könnten Sie es bis Donnerstag schicken?",
+       "Could you send it before Thursday?"
+      ],
+      [
+       "Wenn das nicht geht, passt Freitag auch.",
+       "If that does not work, Friday is fine too."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Könnten Sie...? is...",
+       "o": [
+        "polite",
+        "rude",
+        "a command"
+       ],
+       "a": 0,
+       "w": "The Konjunktiv II softens the request."
+      },
+      {
+       "q": "Offering an alternative makes a request...",
+       "o": [
+        "easier to accept",
+        "rude",
+        "unclear"
+       ],
+       "a": 0,
+       "w": "A second option gives the other side a way to say yes."
+      },
+      {
+       "q": "Type the German word for Thursday.",
+       "ans": [
+        "donnerstag"
+       ]
+      },
+      {
+       "q": "Wenn das nicht geht means...",
+       "o": [
+        "if that does not work",
+        "if that works",
+        "never"
+       ],
+       "a": 0,
+       "w": "nicht geht is does not work."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1551,6 +2783,63 @@ window.VEXA.de = {
         "wäre",
         "ware"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Konjunktiv II",
+     "intro": "The Konjunktiv II expresses wishes and imagined situations.",
+     "pts": [
+      "Wenn ich Zeit hätte, würde ich lernen.",
+      "würde plus infinitive is the common form."
+     ],
+     "ex": [
+      [
+       "Ich würde gern mitkommen.",
+       "I would like to come along."
+      ],
+      [
+       "Wenn ich reich wäre, würde ich reisen.",
+       "An imagined situation."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Wenn ich reich ___, würde ich reisen.",
+       "o": [
+        "wäre",
+        "bin",
+        "war"
+       ],
+       "a": 0,
+       "w": "The unreal condition takes wäre."
+      },
+      {
+       "q": "würde is used with...",
+       "o": [
+        "an infinitive",
+        "a noun",
+        "a preposition"
+       ],
+       "a": 0,
+       "w": "würde plus infinitive forms the conditional."
+      },
+      {
+       "q": "Type the Konjunktiv II of haben (ich).",
+       "ans": [
+        "hätte",
+        "hatte"
+       ]
+      },
+      {
+       "q": "Konjunktiv II expresses...",
+       "o": [
+        "imagined situations",
+        "past facts",
+        "commands"
+       ],
+       "a": 0,
+       "w": "It describes what is not real, or a wish."
       }
      ]
     }
@@ -1607,6 +2896,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Arbeit und Geld",
+     "intro": "Precise words for professional situations.",
+     "pts": [
+      "Budget, Umsatz, Gewinn, Frist, Kunde, Rechnung.",
+      "Gewinn is profit, Umsatz is revenue."
+     ],
+     "ex": [
+      [
+       "Der Umsatz stieg, aber der Gewinn fiel.",
+       "Revenue rose but profit fell."
+      ],
+      [
+       "Die Rechnung ist nächste Woche fällig.",
+       "The invoice is due next week."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Gewinn is...",
+       "o": [
+        "profit",
+        "revenue",
+        "tax"
+       ],
+       "a": 0,
+       "w": "Gewinn is what is left after costs; Umsatz is income."
+      },
+      {
+       "q": "Rechnung means...",
+       "o": [
+        "invoice",
+        "meeting",
+        "salary"
+       ],
+       "a": 0,
+       "w": "Rechnung is the bill you receive."
+      },
+      {
+       "q": "Type the German word for deadline.",
+       "ans": [
+        "frist"
+       ]
+      },
+      {
+       "q": "fällig means...",
+       "o": [
+        "due",
+        "paid",
+        "cancelled"
+       ],
+       "a": 0,
+       "w": "fällig marks the date payment is owed."
+      }
+     ]
     }
    ]
   },
@@ -1659,6 +3004,62 @@ window.VEXA.de = {
        "ans": [
         "angeblich"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Zwischen den Zeilen lesen",
+     "intro": "At C1 the point is often implied rather than stated.",
+     "pts": [
+      "Notice what the writer avoids naming.",
+      "Watch for concession: zwar... aber, allerdings, dennoch."
+     ],
+     "ex": [
+      [
+       "Zwar sind die Kosten gesunken, allerdings auf Kosten der Qualität.",
+       "The gain comes with a hidden loss."
+      ],
+      [
+       "Man kann es so sehen.",
+       "A polite refusal to agree."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "allerdings signals...",
+       "o": [
+        "a qualification",
+        "agreement",
+        "an example"
+       ],
+       "a": 0,
+       "w": "allerdings limits what came before."
+      },
+      {
+       "q": "zwar... aber... is...",
+       "o": [
+        "a concession",
+        "a definition",
+        "a list"
+       ],
+       "a": 0,
+       "w": "zwar grants a point before the counter-claim."
+      },
+      {
+       "q": "Type the German word for nevertheless.",
+       "ans": [
+        "dennoch"
+       ]
+      },
+      {
+       "q": "Man kann es so sehen is...",
+       "o": [
+        "a soft disagreement",
+        "full agreement",
+        "a question"
+       ],
+       "a": 0,
+       "w": "It acknowledges the view without endorsing it."
       }
      ]
     }
@@ -1717,6 +3118,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Register steuern",
+     "intro": "Formality is a dial: vocabulary, pronouns, and sentence length.",
+     "pts": [
+      "Formal: Sehr geehrte, hiermit, bezüglich.",
+      "Informal: Hi, kurz gesagt, wegen."
+     ],
+     "ex": [
+      [
+       "Hiermit bestätige ich den Erhalt Ihrer Unterlagen.",
+       "Formal confirmation."
+      ],
+      [
+       "Kurze Frage: passt dir Donnerstag?",
+       "Informal and direct."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Sehr geehrte belongs to...",
+       "o": [
+        "formal writing",
+        "a text to a friend",
+        "a note"
+       ],
+       "a": 0,
+       "w": "It is the standard formal salutation."
+      },
+      {
+       "q": "hiermit means...",
+       "o": [
+        "hereby",
+        "later",
+        "never"
+       ],
+       "a": 0,
+       "w": "hiermit is the formal hereby."
+      },
+      {
+       "q": "Type the German word for regarding.",
+       "ans": [
+        "bezüglich"
+       ]
+      },
+      {
+       "q": "Shorter sentences usually read as...",
+       "o": [
+        "more direct",
+        "more formal",
+        "less clear"
+       ],
+       "a": 0,
+       "w": "Short sentences cut distance."
+      }
+     ]
     }
    ],
    "listening": [
@@ -1773,6 +3230,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Schnelles Gespräch verfolgen",
+     "intro": "Track the thread, not every word.",
+     "pts": [
+      "Listen for the pivot: aber, allerdings, das Problem ist.",
+      "Note names and numbers on the second pass."
+     ],
+     "ex": [
+      [
+       "Das Problem ist nicht der Preis, sondern die Zeit.",
+       "The pivot names the real issue."
+      ],
+      [
+       "Kurz gesagt, wir brauchen mehr Leute.",
+       "The summary line."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "nicht... sondern... marks...",
+       "o": [
+        "a correction",
+        "an example",
+        "a question"
+       ],
+       "a": 0,
+       "w": "sondern replaces the wrong item with the right one."
+      },
+      {
+       "q": "kurz gesagt introduces...",
+       "o": [
+        "a summary",
+        "a digression",
+        "a greeting"
+       ],
+       "a": 0,
+       "w": "It means in short."
+      },
+      {
+       "q": "Type the German word for problem.",
+       "ans": [
+        "problem"
+       ]
+      },
+      {
+       "q": "When you lose the thread you should...",
+       "o": [
+        "hold the last clear point",
+        "stop listening",
+        "repeat"
+       ],
+       "a": 0,
+       "w": "Anchoring to the last clear point keeps you in the conversation."
+      }
+     ]
     }
    ],
    "speaking": [
@@ -1825,6 +3338,62 @@ window.VEXA.de = {
        ]
       }
      ]
+    },
+    {
+     "t": "Nuanciert widersprechen",
+     "intro": "Disagree without closing the conversation.",
+     "pts": [
+      "Ich sehe das etwas anders, weil...",
+      "Da stimme ich zu, aber..."
+     ],
+     "ex": [
+      [
+       "Da stimme ich zu, allerdings würde ich die Reihenfolge ändern.",
+       "Agree, then qualify."
+      ],
+      [
+       "Ich sehe das etwas anders, weil die Daten dünn sind.",
+       "Disagree with a reason."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Ich sehe das etwas anders is...",
+       "o": [
+        "a polite disagreement",
+        "agreement",
+        "an insult"
+       ],
+       "a": 0,
+       "w": "etwas anders softens the disagreement."
+      },
+      {
+       "q": "Da stimme ich zu, aber... is...",
+       "o": [
+        "agreement then a caveat",
+        "pure refusal",
+        "a question"
+       ],
+       "a": 0,
+       "w": "Conceding first keeps the exchange open."
+      },
+      {
+       "q": "Type the German word for reason.",
+       "ans": [
+        "grund"
+       ]
+      },
+      {
+       "q": "Disagreeing with a reason is...",
+       "o": [
+        "more credible",
+        "rude",
+        "unclear"
+       ],
+       "a": 0,
+       "w": "A reason turns an opinion into an argument."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -1875,6 +3444,62 @@ window.VEXA.de = {
        "ans": [
         "gelesen"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Passiv und Nominalstil",
+     "intro": "Formal German hides the actor and packs verbs into nouns.",
+     "pts": [
+      "Die Entscheidung wurde getroffen.",
+      "Die Durchführung erfolgt nächste Woche."
+     ],
+     "ex": [
+      [
+       "Es wurde beschlossen, den Termin zu verschieben.",
+       "No actor is named."
+      ],
+      [
+       "Die Prüfung der Daten dauert an.",
+       "Noun instead of verb."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Passive is used to...",
+       "o": [
+        "leave the actor out",
+        "name the actor",
+        "ask"
+       ],
+       "a": 0,
+       "w": "The passive shifts focus to the action."
+      },
+      {
+       "q": "wurde getroffen is...",
+       "o": [
+        "passive past",
+        "active present",
+        "imperative"
+       ],
+       "a": 0,
+       "w": "wurde plus participle forms the passive past."
+      },
+      {
+       "q": "Type the German word for decision.",
+       "ans": [
+        "entscheidung"
+       ]
+      },
+      {
+       "q": "Nominalstil makes a text...",
+       "o": [
+        "denser",
+        "shorter and simpler",
+        "spoken"
+       ],
+       "a": 0,
+       "w": "Nouns replace verbs and the text compresses."
       }
      ]
     }
@@ -1932,6 +3557,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Abstrakte Begriffe",
+     "intro": "Abstract nouns carry argument and policy.",
+     "pts": [
+      "Voraussetzung, Auswirkung, Zusammenhang, Widerspruch.",
+      "These nouns pair with von and zwischen."
+     ],
+     "ex": [
+      [
+       "Die Voraussetzung für den Erfolg ist Geduld.",
+       "The prerequisite is patience."
+      ],
+      [
+       "Es gibt einen Widerspruch zwischen Plan und Praxis.",
+       "A contradiction between plan and practice."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Voraussetzung means...",
+       "o": [
+        "prerequisite",
+        "result",
+        "mistake"
+       ],
+       "a": 0,
+       "w": "voraus means ahead, so it is a precondition."
+      },
+      {
+       "q": "Zusammenhang means...",
+       "o": [
+        "connection",
+        "separation",
+        "delay"
+       ],
+       "a": 0,
+       "w": "zusammen is together, so it links two things."
+      },
+      {
+       "q": "Type the German word for contradiction.",
+       "ans": [
+        "widerspruch"
+       ]
+      },
+      {
+       "q": "Auswirkung means...",
+       "o": [
+        "effect",
+        "cause",
+        "price"
+       ],
+       "a": 0,
+       "w": "Auswirkung is the impact something has."
+      }
+     ]
     }
    ]
   },
@@ -1984,6 +3665,62 @@ window.VEXA.de = {
        "ans": [
         "ironie"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Ironie erkennen",
+     "intro": "Irony says the opposite and expects you to hear the gap.",
+     "pts": [
+      "Look for praise that contradicts the facts.",
+      "Exaggeration plus a flat tone is a common marker."
+     ],
+     "ex": [
+      [
+       "Ein wirklich beeindruckender Plan, der schon dreimal gescheitert ist.",
+       "Praise undercut by the record."
+      ],
+      [
+       "Natürlich hat es wieder perfekt funktioniert.",
+       "Sarcasm by exaggeration."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Irony works when...",
+       "o": [
+        "the words clash with the facts",
+        "the words are literal",
+        "the text is short"
+       ],
+       "a": 0,
+       "w": "The gap between claim and reality carries the meaning."
+      },
+      {
+       "q": "Exaggerated praise often signals...",
+       "o": [
+        "sarcasm",
+        "respect",
+        "neutrality"
+       ],
+       "a": 0,
+       "w": "Praise that overshoots reads as mockery."
+      },
+      {
+       "q": "Type the German word for irony.",
+       "ans": [
+        "ironie"
+       ]
+      },
+      {
+       "q": "Missing irony usually means...",
+       "o": [
+        "taking the opposite literally",
+        "reading faster",
+        "no issue"
+       ],
+       "a": 0,
+       "w": "Literal reading inverts the intended meaning."
       }
      ]
     }
@@ -2041,6 +3778,119 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Präzise formulieren",
+     "intro": "At C2 precision means removing the words that do no work.",
+     "pts": [
+      "Replace vague nouns with the exact one.",
+      "Cut doppelte Verneinungen and filler adverbs."
+     ],
+     "ex": [
+      [
+       "Die Maßnahme wird nicht ohne Wirkung bleiben.",
+       "Better: Die Maßnahme wirkt."
+      ],
+      [
+       "Es ist durchaus möglich, dass...",
+       "Better: Vermutlich..."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "A double negative usually...",
+       "o": [
+        "weakens the sentence",
+        "strengthens it",
+        "shortens it"
+       ],
+       "a": 0,
+       "w": "Two negations cancel and blur the claim."
+      },
+      {
+       "q": "Es ist durchaus möglich, dass... is...",
+       "o": [
+        "wordy",
+        "precise",
+        "informal"
+       ],
+       "a": 0,
+       "w": "It can be replaced by one adverb."
+      },
+      {
+       "q": "Type the German word for precise.",
+       "ans": [
+        "präzise",
+        "praezise"
+       ]
+      },
+      {
+       "q": "The best revision usually...",
+       "o": [
+        "cuts words",
+        "adds clauses",
+        "adds adjectives"
+       ],
+       "a": 0,
+       "w": "Cutting what does no work tightens the text."
+      }
+     ]
+    },
+    {
+     "t": "Einen Standpunkt verteidigen",
+     "intro": "Answer the strongest counter-argument, not the weakest.",
+     "pts": [
+      "Concede the real objection, then show why your claim still holds.",
+      "Name the limits of your own claim."
+     ],
+     "ex": [
+      [
+       "Der Einwand ist berechtigt, ändert aber nichts an der Grundlage.",
+       "Concede then hold."
+      ],
+      [
+       "Das gilt allerdings nur, solange die Daten aktuell sind.",
+       "State the limit."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Attacking a weak version of the other side is...",
+       "o": [
+        "a straw man",
+        "a proof",
+        "a concession"
+       ],
+       "a": 0,
+       "w": "Answering a distorted version is the straw man fallacy."
+      },
+      {
+       "q": "Conceding a real objection...",
+       "o": [
+        "strengthens your case",
+        "destroys it",
+        "is irrelevant"
+       ],
+       "a": 0,
+       "w": "Honest concession makes the rest credible."
+      },
+      {
+       "q": "Type the German word for objection.",
+       "ans": [
+        "einwand"
+       ]
+      },
+      {
+       "q": "Naming your own limits...",
+       "o": [
+        "builds credibility",
+        "weakens you",
+        "is rude"
+       ],
+       "a": 0,
+       "w": "A stated limit shows the claim was tested."
+      }
+     ]
     }
    ],
    "listening": [
@@ -2091,6 +3941,62 @@ window.VEXA.de = {
        "ans": [
         "implikation"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Implikaturen hören",
+     "intro": "Speakers imply what they do not say.",
+     "pts": [
+      "Einige würden sagen... often hints at the speaker's view.",
+      "Understatement: nicht schlecht can mean very good."
+     ],
+     "ex": [
+      [
+       "Einige würden sagen, das war riskant.",
+       "The speaker thinks it was risky."
+      ],
+      [
+       "Das war nicht schlecht.",
+       "High praise by understatement."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "nicht schlecht is usually...",
+       "o": [
+        "praise",
+        "criticism",
+        "neutral"
+       ],
+       "a": 0,
+       "w": "Understatement flips the negative into praise."
+      },
+      {
+       "q": "Einige würden sagen... often...",
+       "o": [
+        "hides the speaker's view",
+        "states a fact",
+        "ends the topic"
+       ],
+       "a": 0,
+       "w": "It shifts a personal view into a reported one."
+      },
+      {
+       "q": "Type the German word for understatement.",
+       "ans": [
+        "untertreibung"
+       ]
+      },
+      {
+       "q": "An implicature is...",
+       "o": [
+        "meaning beyond the words",
+        "a grammar rule",
+        "a mistake"
+       ],
+       "a": 0,
+       "w": "It is what the utterance suggests without stating."
       }
      ]
     }
@@ -2149,6 +4055,62 @@ window.VEXA.de = {
        "a": 0
       }
      ]
+    },
+    {
+     "t": "Verhandeln",
+     "intro": "Anchor, justify, and leave room.",
+     "pts": [
+      "State your number with a reason and a range.",
+      "Signal flexibility only where you have it."
+     ],
+     "ex": [
+      [
+       "Wir können bis 12.000 gehen, weil der Umfang gewachsen ist.",
+       "Number plus reason."
+      ],
+      [
+       "Beim Zeitplan sind wir flexibel, beim Preis nicht.",
+       "Name the flexibility."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "Anchoring means...",
+       "o": [
+        "setting the first number",
+        "accepting theirs",
+        "avoiding numbers"
+       ],
+       "a": 0,
+       "w": "The first figure shapes the range."
+      },
+      {
+       "q": "Justifying a number makes it...",
+       "o": [
+        "harder to dismiss",
+        "weaker",
+        "rude"
+       ],
+       "a": 0,
+       "w": "A reason gives the other side something to answer."
+      },
+      {
+       "q": "Type the German word for schedule.",
+       "ans": [
+        "zeitplan"
+       ]
+      },
+      {
+       "q": "Signalling flexibility you do not have...",
+       "o": [
+        "costs you later",
+        "helps",
+        "is neutral"
+       ],
+       "a": 0,
+       "w": "A promise you cannot keep damages trust."
+      }
+     ]
     }
    ],
    "grammar": [
@@ -2199,6 +4161,62 @@ window.VEXA.de = {
        "ans": [
         "nie"
        ]
+      }
+     ]
+    },
+    {
+     "t": "Partizipialkonstruktionen",
+     "intro": "Participles replace relative clauses and compress the text.",
+     "pts": [
+      "die stark gestiegenen Kosten = die Kosten, die stark gestiegen sind.",
+      "Keep the participle attached to its noun."
+     ],
+     "ex": [
+      [
+       "Die seit Jahren diskutierte Reform wurde beschlossen.",
+       "The reform discussed for years was passed."
+      ],
+      [
+       "Ein gut durchdachter Plan spart Zeit.",
+       "A well thought out plan."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "die stark gestiegenen Kosten equals...",
+       "o": [
+        "die Kosten, die stark gestiegen sind",
+        "die Kosten steigen",
+        "ohne Kosten"
+       ],
+       "a": 0,
+       "w": "The participle clause replaces the relative clause."
+      },
+      {
+       "q": "Participle constructions make German...",
+       "o": [
+        "denser",
+        "simpler",
+        "spoken"
+       ],
+       "a": 0,
+       "w": "Compression packs more into fewer words."
+      },
+      {
+       "q": "Type the German word for reform.",
+       "ans": [
+        "reform"
+       ]
+      },
+      {
+       "q": "A participle must agree with...",
+       "o": [
+        "its noun",
+        "the verb",
+        "the subject of the main clause"
+       ],
+       "a": 0,
+       "w": "The ending follows the noun it modifies."
       }
      ]
     }
@@ -2255,6 +4273,62 @@ window.VEXA.de = {
         "nehmen"
        ],
        "a": 0
+      }
+     ]
+    },
+    {
+     "t": "Wissenschaft und Debatte",
+     "intro": "Words for evidence, method and doubt.",
+     "pts": [
+      "Beleg, These, Annahme, Schlussfolgerung, Widerlegung.",
+      "These is a claim; Beleg is support."
+     ],
+     "ex": [
+      [
+       "Die These stützt sich auf dünne Belege.",
+       "The claim rests on thin evidence."
+      ],
+      [
+       "Die Schlussfolgerung ist nicht zwingend.",
+       "The conclusion does not follow."
+      ]
+     ],
+     "quiz": [
+      {
+       "q": "These means...",
+       "o": [
+        "a claim",
+        "a proof",
+        "a source"
+       ],
+       "a": 0,
+       "w": "A These is proposed, not proven."
+      },
+      {
+       "q": "Beleg means...",
+       "o": [
+        "evidence",
+        "opinion",
+        "summary"
+       ],
+       "a": 0,
+       "w": "Beleg is what backs a claim."
+      },
+      {
+       "q": "Type the German word for conclusion.",
+       "ans": [
+        "schlussfolgerung"
+       ]
+      },
+      {
+       "q": "zwingend means...",
+       "o": [
+        "compelling",
+        "optional",
+        "unclear"
+       ],
+       "a": 0,
+       "w": "zwingend is what cannot be resisted logically."
       }
      ]
     }
