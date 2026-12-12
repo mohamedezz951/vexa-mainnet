@@ -3919,7 +3919,7 @@ window.VEXA.de = {
       ],
       [
        "Die Ergebnisse überraschten uns.",
-       "Instead of: Die Ergebnisse waren für uns überraschend."
+       "The measure will have an effect."
       ]
      ],
      "quiz": [
@@ -3976,7 +3976,7 @@ window.VEXA.de = {
       ],
       [
        "Es ist durchaus möglich, dass...",
-       "The measure will have an effect."
+       "It is quite possible that..."
       ]
      ],
      "quiz": [
