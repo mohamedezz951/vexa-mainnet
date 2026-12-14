@@ -70,13 +70,21 @@
     });
     return best;
   }
+  /* The profile this device is actually using: the guest profile when it holds
+     anything, otherwise the fullest legacy profile, so an empty guest entry can
+     never hide older progress. */
+  function deviceProfile() {
+    var guest = (store.byUser && store.byUser[GUEST]) ? store.byUser[GUEST] : null;
+    if (profileHasProgress(guest)) return guest;
+    return legacyDeviceProfile() || guest;
+  }
   function normalizeIdentity() {
     store.byUser = store.byUser || {};
     var key = store.activeKey || '';
     if (key.indexOf('pi:') === 0) {
       /* Last session ended on a Pi profile: park it, then show the device profile. */
       store.byUser[key] = snapshotProgress();
-      restoreProgress(store.byUser[GUEST] || legacyDeviceProfile() || null);
+      restoreProgress(deviceProfile() || null);
     }
     /* A legacy 'local:<name>' key, or no key at all, means the progress already in place
        belongs to this device: it stays exactly where it is. */
@@ -122,7 +130,7 @@
     store.byUser = store.byUser || {};
     var key = 'pi:' + uid;
     store.byUser[store.activeKey] = snapshotProgress();
-    var device = store.byUser[GUEST] || null;
+    var device = deviceProfile();
     store.piUser = { uid: uid, username: username || '' };
     restoreProgress(store.byUser[key] || null);
     store.activeKey = key;
@@ -145,7 +153,7 @@
     if (!store.piUser) return;
     store.byUser[store.activeKey] = snapshotProgress();
     store.piUser = null;
-    restoreProgress(store.byUser[GUEST] || null);
+    restoreProgress(deviceProfile() || null);
     store.activeKey = GUEST;
     save();
     setNotice('');
