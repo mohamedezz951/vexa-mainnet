@@ -731,8 +731,10 @@
       (recent ? '<ul class="list">' + recent + '</ul>' : '<p class="muted">No lessons finished yet.</p>') +
       signInCard() +
       '<div class="btn-row">' +
-        (store.piUser ? '<button class="btn" id="signout">Sign out</button>' : '') +
-        '<button class="btn" id="reset">Reset all progress</button></div>';
+        (store.piUser
+          ? '<button class="btn" id="signout">Sign out</button>'
+          : '<button class="btn" id="reset">Reset all progress</button>') +
+      '</div>';
   }
 
   /* ---------- quiz ---------- */
