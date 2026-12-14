@@ -2,11 +2,44 @@
   'use strict';
 
   var LANGS = [
-    { id: 'en', name: 'English', native: 'English', flag: '\uD83C\uDDEC\uD83C\uDDE7', rtl: false },
-    { id: 'ar', name: 'Arabic', native: '\u0627\u0644\u0639\u0631\u0628\u064A\u0629', flag: '\uD83C\uDDF8\uD83C\uDDE6', rtl: true },
-    { id: 'zh', name: 'Chinese', native: '\u4E2D\u6587', flag: '\uD83C\uDDE8\uD83C\uDDF3', rtl: false },
-    { id: 'de', name: 'German', native: 'Deutsch', flag: '\uD83C\uDDE9\uD83C\uDDEA', rtl: false }
+    { id: 'en', name: 'English', native: 'English', rtl: false },
+    { id: 'ar', name: 'Arabic', native: '\u0627\u0644\u0639\u0631\u0628\u064A\u0629', rtl: true },
+    { id: 'zh', name: 'Chinese', native: '\u4E2D\u6587', rtl: false },
+    { id: 'de', name: 'German', native: 'Deutsch', rtl: false }
   ];
+  /* Flags are drawn, not emoji: emoji flags have no glyph on some devices and
+     show as empty boxes there. Same countries as before: GB, SA, CN, DE. */
+  function flagSvg(id, cls) {
+    var open = '<svg viewBox="0 0 24 16" class="' + (cls || 'flag-svg') + '" aria-hidden="true" focusable="false" role="presentation">';
+    var end = '</svg>';
+    if (id === 'en') {
+      return open +
+        '<rect width="24" height="16" fill="#012169"/>' +
+        '<path d="M0 0 24 16M24 0 0 16" stroke="#ffffff" stroke-width="3.2"/>' +
+        '<path d="M0 0 24 16M24 0 0 16" stroke="#c8102e" stroke-width="1.5"/>' +
+        '<path d="M12 0v16M0 8h24" stroke="#ffffff" stroke-width="5.2"/>' +
+        '<path d="M12 0v16M0 8h24" stroke="#c8102e" stroke-width="3"/>' + end;
+    }
+    if (id === 'ar') {
+      return open +
+        '<rect width="24" height="16" fill="#006c35"/>' +
+        '<path d="M4.4 10.9h15.2" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>' +
+        '<path d="M4.6 8.4c.9-1.1 1.9-1.1 2.8 0s1.8 1.1 2.7 0 1.8-1.1 2.7 0 1.8 1.1 2.7 0 1.7-.9 2.5-.3" fill="none" stroke="#ffffff" stroke-width="1.05" stroke-linecap="round"/>' + end;
+    }
+    if (id === 'zh') {
+      return open +
+        '<rect width="24" height="16" fill="#de2910"/>' +
+        '<path d="M5 1.7l1 2.9h3l-2.4 1.8.9 2.9L5 7.5 2.5 9.3l.9-2.9L1 4.6h3z" fill="#ffde00"/>' +
+        '<circle cx="9.5" cy="2.5" r=".65" fill="#ffde00"/>' +
+        '<circle cx="10.7" cy="4.3" r=".65" fill="#ffde00"/>' +
+        '<circle cx="10.7" cy="6.4" r=".65" fill="#ffde00"/>' +
+        '<circle cx="9.5" cy="8.1" r=".65" fill="#ffde00"/>' + end;
+    }
+    return open +
+      '<rect width="24" height="16" fill="#000000"/>' +
+      '<rect y="5.33" width="24" height="5.34" fill="#dd0000"/>' +
+      '<rect y="10.67" width="24" height="5.33" fill="#ffce00"/>' + end;
+  }
   var SPEECH = { en: 'en-GB', ar: 'ar-EG', zh: 'zh-CN', de: 'de-DE', fr: 'fr-FR', es: 'es-ES' };
   var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var SECTIONS = [
@@ -568,7 +601,7 @@
     var cards = LANGS.map(function (l) {
       var c = counts(l.id);
       return '<a class="card" href="#/l/' + l.id + '">' +
-        '<div class="row"><div class="flag">' + l.flag + '</div><span class="code">' + l.id.toUpperCase() + '</span></div>' +
+        '<div class="row"><div class="flag">' + flagSvg(l.id) + '</div><span class="code">' + l.id.toUpperCase() + '</span></div>' +
         '<div class="name" style="margin-top:12px">' + esc(l.name) + '</div>' +
         (l.native !== l.name ? '<div class="native">' + esc(l.native) + '</div>' : '<div class="native">&nbsp;</div>') +
         '<div class="row" style="align-items:flex-end;margin-top:10px">' +
@@ -596,7 +629,7 @@
         '</a>';
     }).join('');
     return '<a class="back" href="#/">All languages</a>' +
-      '<h1>' + l.flag + ' ' + esc(l.name) + '</h1>' +
+      '<h1>' + flagSvg(l.id, 'flag-inline') + esc(l.name) + '</h1>' +
       '<p class="lead">' + esc(l.native) + ' \u00B7 six levels, six skills each.</p>' +
       '<div class="grid three">' + cards + '</div>';
   }
@@ -671,7 +704,7 @@
     var rows = LANGS.map(function (l) {
       var c = counts(l.id);
       return '<div class="card" style="margin-bottom:12px">' +
-        '<div class="row"><div><div class="name">' + l.flag + ' ' + esc(l.name) + '</div>' +
+        '<div class="row"><div><div class="name">' + flagSvg(l.id, 'flag-inline') + esc(l.name) + '</div>' +
         '<div class="sub" style="margin-top:4px">' + c.done + ' of ' + c.total + ' complete \u00B7 average ' + c.avg + '%</div></div>' +
         ring(c.done, c.total) + '</div>' +
         '<div style="margin-top:14px">' + LEVELS.map(function (lv) {
@@ -703,7 +736,7 @@
       ? '<a class="card next" href="#/l/' + nx.lang.id + '/' + nx.level + '/' + nx.section.id + '/' + nx.idx + '">' +
         '<div class="eyebrow" style="margin:0 0 6px">Continue where you stopped</div>' +
         '<div class="name">' + esc(nx.title) + '</div>' +
-        '<div class="sub">' + nx.lang.flag + ' ' + esc(nx.lang.name) + ' \u00B7 ' + nx.level + ' \u00B7 ' + esc(nx.section.label) + '</div>' +
+        '<div class="sub">' + flagSvg(nx.lang.id, 'flag-inline') + esc(nx.lang.name) + ' \u00B7 ' + nx.level + ' \u00B7 ' + esc(nx.section.label) + '</div>' +
         '<div class="btn primary" style="margin-top:14px;text-align:center">Start this lesson</div></a>'
       : '<div class="card"><div class="name">Everything is complete</div><div class="sub">Reset your progress to start again.</div></div>';
 
