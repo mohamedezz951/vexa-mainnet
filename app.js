@@ -116,16 +116,45 @@
     setNotice('');
     route();
   }
-  var signingIn = false;
+  var signingIn = false;   /* display state: button label and disabled flag */
+  var authPending = false; /* a real Pi authenticate call is in flight */
+  var signInGuard = null;
+
   function signIn() {
-    if (signingIn) return;
     setNotice('');
     if (!window.Pi || typeof window.Pi.authenticate !== 'function') {
       setNotice('Signing in with Pi happens inside the Pi Browser app. Open Vexa there to use your Pi account. The lessons keep working here as a guest.');
       return;
     }
+    if (authPending) {
+      /* One call at a time: never start a second authenticate while one is open. */
+      setNotice('Pi is still waiting for an answer. If no Pi window opened, sign in from inside the Pi Browser app. The lessons keep working as a guest.');
+      return;
+    }
+    authPending = true;
     signingIn = true;
     renderWho();
+
+    var done = false;
+    clearTimeout(signInGuard);
+    signInGuard = setTimeout(function () {
+      if (done) return;
+      /* Display only. The Pi sign-in call keeps running untouched: nothing is
+         cancelled, rejected, aborted or changed here. If it answers later, the
+         sign-in still completes and clears this notice. */
+      signingIn = false;
+      renderWho();
+      setNotice('Pi has not answered yet. If no Pi window opened, sign in from inside the Pi Browser app. The lessons keep working as a guest.');
+    }, 20000);
+
+    var finish = function () {
+      done = true;
+      clearTimeout(signInGuard);
+      authPending = false;
+      signingIn = false;
+      renderWho();
+    };
+
     var init = Promise.resolve();
     try {
       if (typeof window.Pi.init === 'function') {
@@ -145,11 +174,9 @@
       setNotice(stage === 'verify'
         ? 'Pi could not verify this account just now. Try again in a moment. The lessons keep working as a guest.'
         : 'Sign-in was not completed. The lessons keep working as a guest.');
-    }).then(function () {
-      signingIn = false;
-      renderWho();
-    });
+    }).then(finish, finish);
   }
+
   function setNotice(msg) {
     var n = document.getElementById('notice');
     if (!n) return;
