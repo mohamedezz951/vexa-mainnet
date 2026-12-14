@@ -95,15 +95,50 @@
       });
     });
   }
+  function profileHasProgress(prof) {
+    if (!prof) return false;
+    if ((prof.xp || 0) > 0) return true;
+    if (prof.recent && prof.recent.length) return true;
+    if (prof.days && prof.days.length) return true;
+    if (prof.mistakes && prof.mistakes.length) return true;
+    if (prof.badges && Object.keys(prof.badges).length) return true;
+    var p = prof.p || {};
+    for (var lang in p) {
+      var levels = p[lang] || {};
+      for (var level in levels) {
+        var sections = levels[level] || {};
+        for (var sec in sections) {
+          var items = sections[sec] || {};
+          for (var i in items) { if (items[i]) return true; }
+        }
+      }
+    }
+    return false;
+  }
+  function alreadyMigrated(key) {
+    return !!(store.migratedPi && store.migratedPi[key]);
+  }
   function applyPiUser(uid, username) {
     store.byUser = store.byUser || {};
-    store.byUser[store.activeKey] = snapshotProgress();
     var key = 'pi:' + uid;
+    store.byUser[store.activeKey] = snapshotProgress();
+    var device = store.byUser[GUEST] || null;
     store.piUser = { uid: uid, username: username || '' };
     restoreProgress(store.byUser[key] || null);
     store.activeKey = key;
+    var migrated = false;
+    /* First verified sign-in on this device: when the Pi profile is still empty and the
+       device has progress, copy it once so the learner continues where they were. The
+       device profile itself is never changed, and this runs at most once per Pi account. */
+    if (!profileHasProgress(snapshotProgress()) && profileHasProgress(device) && !alreadyMigrated(key)) {
+      restoreProgress(device);
+      store.byUser[key] = snapshotProgress();
+      store.migratedPi = store.migratedPi || {};
+      store.migratedPi[key] = Date.now();
+      migrated = true;
+    }
     save();
-    setNotice('');
+    setNotice(migrated ? 'Your progress was moved to your Pi account.' : '', migrated ? 9000 : 0);
     route();
   }
   function signOut() {
@@ -177,10 +212,19 @@
     }).then(finish, finish);
   }
 
-  function setNotice(msg) {
+  var noticeTimer = null;
+  function setNotice(msg, ms) {
     var n = document.getElementById('notice');
     if (!n) return;
-    if (msg) { n.textContent = msg; n.hidden = false; } else { n.textContent = ''; n.hidden = true; }
+    clearTimeout(noticeTimer);
+    if (msg) {
+      n.textContent = msg;
+      n.hidden = false;
+      if (ms) noticeTimer = setTimeout(function () { setNotice(''); }, ms);
+    } else {
+      n.textContent = '';
+      n.hidden = true;
+    }
   }
   function renderWho() {
     var on = !!(store.piUser && store.piUser.uid);
