@@ -30,16 +30,20 @@
           s.xp = s.xp || 0; s.badges = s.badges || {};
           s.myLang = s.myLang || 'en';
           s.byUser = s.byUser || {}; s.piUser = s.piUser || null;
-          if (!s.activeKey) s.activeKey = s.piUser ? 'pi:' + s.piUser.uid : 'local:' + (s.name || '');
           return s;
         }
       }
     } catch (e) {}
-    return { name: '', p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {}, myLang: 'en', byUser: {}, piUser: null, activeKey: 'local:' };
+    return { p: {}, recent: [], days: [], mistakes: [], xp: 0, badges: {}, myLang: 'en', byUser: {}, piUser: null, activeKey: 'guest' };
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
 
-  /* ---------- identity: Pi user when signed in, local name otherwise ---------- */
+  /* ---------- identity: a guest profile on this device, or a verified Pi account ----------
+     There is no name entry and no stored login. The device profile ("guest") holds progress
+     with no account behind it. A Pi account is a separate profile, created only after
+     Pi.authenticate() and a server-side /api/pi/me check. Nothing is copied between them. */
+  var GUEST = 'guest';
+
   function snapshotProgress() {
     return { p: store.p || {}, recent: store.recent || [], days: store.days || [],
              mistakes: store.mistakes || [], xp: store.xp || 0, badges: store.badges || {} };
@@ -49,44 +53,127 @@
     store.p = s.p || {}; store.recent = s.recent || []; store.days = s.days || [];
     store.mistakes = s.mistakes || []; store.xp = s.xp || 0; store.badges = s.badges || {};
   }
-  function identityKey() {
-    return (store.piUser && store.piUser.uid) ? 'pi:' + store.piUser.uid : 'local:' + (store.name || '');
+  function profileWeight(prof) {
+    if (!prof) return 0;
+    var langs = prof.p ? Object.keys(prof.p).length : 0;
+    var recent = prof.recent ? prof.recent.length : 0;
+    return langs * 100 + recent * 10 + (prof.xp || 0);
   }
-  function switchIdentity() {
-    var key = identityKey();
-    if (key === store.activeKey) return;
+  /* Older builds saved progress under 'local:<name>'. The fullest of those becomes the
+     device profile, so the work stays visible and usable with no name and no login. */
+  function legacyDeviceProfile() {
+    var best = null, bestW = 0;
+    Object.keys(store.byUser || {}).forEach(function (k) {
+      if (k.indexOf('local:') !== 0) return;
+      var w = profileWeight(store.byUser[k]);
+      if (w > bestW) { bestW = w; best = store.byUser[k]; }
+    });
+    return best;
+  }
+  function normalizeIdentity() {
     store.byUser = store.byUser || {};
-    store.byUser[store.activeKey] = snapshotProgress();
-    restoreProgress(store.byUser[key] || null);
-    store.activeKey = key;
-  }
-  function signedInName() {
-    return (store.piUser && (store.piUser.username || store.piUser.uid)) || store.name || '';
+    var key = store.activeKey || '';
+    if (key.indexOf('pi:') === 0) {
+      /* Last session ended on a Pi profile: park it, then show the device profile. */
+      store.byUser[key] = snapshotProgress();
+      restoreProgress(store.byUser[GUEST] || legacyDeviceProfile() || null);
+    }
+    /* A legacy 'local:<name>' key, or no key at all, means the progress already in place
+       belongs to this device: it stays exactly where it is. */
+    store.activeKey = GUEST;
+    store.piUser = null; /* a stored Pi identity is never trusted before verification */
+    save();
   }
   function piVerify(accessToken) {
     return fetch('/api/pi/me', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ accessToken: accessToken })
-    }).then(function (r) { return r.json().catch(function () { return {}; }); });
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        return { ok: r.ok, data: d || {} };
+      });
+    });
   }
-  function initPi() {
-    if (!window.Pi || typeof window.Pi.authenticate !== 'function') return;
+  function applyPiUser(uid, username) {
+    store.byUser = store.byUser || {};
+    store.byUser[store.activeKey] = snapshotProgress();
+    var key = 'pi:' + uid;
+    store.piUser = { uid: uid, username: username || '' };
+    restoreProgress(store.byUser[key] || null);
+    store.activeKey = key;
+    save();
+    setNotice('');
+    route();
+  }
+  function signOut() {
+    if (!store.piUser) return;
+    store.byUser[store.activeKey] = snapshotProgress();
+    store.piUser = null;
+    restoreProgress(store.byUser[GUEST] || null);
+    store.activeKey = GUEST;
+    save();
+    setNotice('');
+    route();
+  }
+  var signingIn = false;
+  function signIn() {
+    if (signingIn) return;
+    setNotice('');
+    if (!window.Pi || typeof window.Pi.authenticate !== 'function') {
+      setNotice('Signing in with Pi happens inside the Pi Browser app. Open Vexa there to use your Pi account. The lessons keep working here as a guest.');
+      return;
+    }
+    signingIn = true;
+    renderWho();
+    var init = Promise.resolve();
     try {
       if (typeof window.Pi.init === 'function') {
-        try { window.Pi.init({ version: '2.0', sandbox: false }); } catch (e) {}
+        init = Promise.resolve(window.Pi.init({ version: '2.0', sandbox: false }));
       }
-      window.Pi.authenticate(['username'], function () {}).then(function (auth) {
-        if (!auth || !auth.accessToken) return;
-        return piVerify(auth.accessToken).then(function (d) {
-          if (!d || !d.uid) return;
-          store.piUser = { uid: String(d.uid), username: d.username || '' };
-          switchIdentity();
-          save();
-          route();
-        });
-      }).catch(function () {});
     } catch (e) {}
+    init.then(function () {
+      return window.Pi.authenticate(['username'], function () {});
+    }).then(function (auth) {
+      if (!auth || !auth.accessToken) throw { stage: 'auth' };
+      return piVerify(auth.accessToken).then(function (res) {
+        if (!res.ok || !res.data || !res.data.uid) throw { stage: 'verify' };
+        applyPiUser(String(res.data.uid), res.data.username || '');
+      });
+    }).catch(function (err) {
+      var stage = err && err.stage;
+      setNotice(stage === 'verify'
+        ? 'Pi could not verify this account just now. Try again in a moment. The lessons keep working as a guest.'
+        : 'Sign-in was not completed. The lessons keep working as a guest.');
+    }).then(function () {
+      signingIn = false;
+      renderWho();
+    });
+  }
+  function setNotice(msg) {
+    var n = document.getElementById('notice');
+    if (!n) return;
+    if (msg) { n.textContent = msg; n.hidden = false; } else { n.textContent = ''; n.hidden = true; }
+  }
+  function renderWho() {
+    var on = !!(store.piUser && store.piUser.uid);
+    var whoEl = document.getElementById('who');
+    if (whoEl) whoEl.textContent = on ? '@' + (store.piUser.username || 'pi') : '';
+    var btn = document.getElementById('signin');
+    if (btn) {
+      btn.disabled = signingIn;
+      btn.textContent = signingIn ? 'Signing in\u2026' : 'Sign in with Pi';
+    }
+  }
+  function signInCard() {
+    if (store.piUser) return '';
+    return '<div class="card signin">' +
+      '<div class="name">Sign in with Pi</div>' +
+      '<div class="sub">Guest: lessons and progress work with no account. Everything stays in this browser.</div>' +
+      '<div class="sub">Pi: progress is kept for your verified Pi account, in this browser on this device.</div>' +
+      '<div class="sub tiny">Progress is not uploaded to a server in this version.</div>' +
+      '<button class="btn primary" id="signin" type="button" style="margin-top:12px">Sign in with Pi</button>' +
+      '</div>';
   }
 
   function data(lang) { return (window.VEXA && window.VEXA[lang]) || null; }
@@ -411,8 +498,9 @@
     }).join('');
     var s = streak();
     return '<div class="eyebrow">Your languages</div>' +
-      '<h1>Hi ' + esc(store.name || 'there') + '</h1>' +
+      '<h1>' + (store.piUser ? 'Hi ' + esc(store.piUser.username || 'there') : 'Hi there') + '</h1>' +
       '<p class="lead">Pick a language. Every lesson ends with a short quiz; 60% or more marks it complete.</p>' +
+      signInCard() +
       '<div class="grid two">' + cards + '</div>' +
       (s > 1 ? '<p class="lead" style="margin-top:20px">' + s + ' days in a row. Keep it going.</p>' : '');
   }
@@ -546,7 +634,9 @@
     }).join('');
 
     return '<h1>Progress</h1>' +
-      '<p class="lead">Signed in on this device as <b>' + esc(store.name || '\u2014') + '</b>.</p>' +
+      '<p class="lead">' + (store.piUser
+        ? 'Signed in with Pi as <b>@' + esc(store.piUser.username || 'pi') + '</b>. This account keeps its progress in this browser on this device.'
+        : 'Using Vexa as a guest. Progress is saved in this browser on this device.') + '</p>' +
       nextCard +
       '<h2>Achievements</h2><div class="badges">' + badgeRow + '</div>' +
       '<div class="grid two" style="margin-bottom:8px">' +
@@ -560,7 +650,10 @@
       (misses ? '<ul class="list">' + misses + '</ul>' : '<p class="muted">No mistakes recorded yet. Anything you get wrong shows up here.</p>') +
       '<h2>Recent activity</h2>' +
       (recent ? '<ul class="list">' + recent + '</ul>' : '<p class="muted">No lessons finished yet.</p>') +
-      '<div class="btn-row"><button class="btn" id="reset">Reset all progress</button></div>';
+      signInCard() +
+      '<div class="btn-row">' +
+        (store.piUser ? '<button class="btn" id="signout">Sign out</button>' : '') +
+        '<button class="btn" id="reset">Reset all progress</button></div>';
   }
 
   /* ---------- quiz ---------- */
@@ -715,7 +808,7 @@
 
     view.innerHTML = html;
     view.setAttribute('data-lang', parts[1] || 'en');
-    who.textContent = signedInName();
+    renderWho();
     var xpEl = document.getElementById('xp');
     if (xpEl) xpEl.textContent = (store.xp || 0) + ' XP';
     var s = streak();
@@ -736,9 +829,13 @@
         route();
       };
     }
+    var signinBtn = document.getElementById('signin');
+    if (signinBtn) signinBtn.addEventListener('click', signIn);
+    var signoutBtn = document.getElementById('signout');
+    if (signoutBtn) signoutBtn.addEventListener('click', signOut);
     var reset = document.getElementById('reset');
     if (reset) reset.addEventListener('click', function () {
-      if (!confirm('Reset all progress? Your name stays.')) return;
+      if (!confirm('Reset the progress on this profile?')) return;
       store.p = {}; store.recent = []; store.mistakes = []; store.days = []; save(); route();
     });
     if (parts.length === 5) {
@@ -749,24 +846,9 @@
     window.scrollTo(0, 0);
   }
 
-  /* ---------- gate ---------- */
-  var gate = document.getElementById('gate');
-  var gateForm = document.getElementById('gate-form');
-  var gateName = document.getElementById('gate-name');
-  if (!signedInName()) gate.hidden = false;
-  gateForm.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var n = (gateName.value || '').trim();
-    if (!n) return;
-    store.name = n.slice(0, 24);
-    switchIdentity();
-    save();
-    gate.hidden = true;
-    route();
-  });
-
+  /* ---------- boot ---------- */
+  normalizeIdentity();
   window.addEventListener('hashchange', route);
   syncBadges();
   route();
-  initPi();
 })();

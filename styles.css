@@ -401,3 +401,13 @@ h1{font-size:22px;margin:6px 0 4px}
 .grid.three .card .ring{display:none}
 .grid.three .card .name{min-width:28px}
 .grid.three .card .sub{margin-left:2px!important;white-space:nowrap}
+
+/* Pi sign-in (review build): sign-in card and inline notice */
+.card.signin{border-color:rgba(231,194,125,.32);background:linear-gradient(170deg,rgba(231,194,125,.10),rgba(231,194,125,.02));margin-bottom:var(--sp-3)}
+.card.signin .sub{margin-top:6px}
+.notice{
+  margin:10px 14px 0;padding:10px 14px;border-radius:14px;
+  border:1px solid rgba(231,194,125,.35);background:rgba(231,194,125,.10);
+  color:#f0e3c6;font-size:13px;line-height:1.55;
+}
+.notice[hidden]{display:none}

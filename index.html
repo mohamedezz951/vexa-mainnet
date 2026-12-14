@@ -9,20 +9,6 @@
 </head>
 <body>
 
-<div id="gate" class="gate" hidden>
-  <div class="gate-card">
-    <div class="logo-mark">V</div>
-    <h1>Welcome to Vexa</h1>
-    <p class="muted">Pick a display name. It stays on this device and is only used to greet you.</p>
-    <form id="gate-form" autocomplete="off">
-      <label class="sr-only" for="gate-name">Display name</label>
-      <input id="gate-name" name="name" type="text" maxlength="24" placeholder="Your name" required>
-      <button class="btn primary" type="submit">Start learning</button>
-    </form>
-    <p class="tiny muted">Pi sign-in is not connected yet. This is a local profile for now.</p>
-  </div>
-</div>
-
 <header class="topbar">
   <a class="brand" href="#/">
     <span class="logo-mark small">V</span>
@@ -45,6 +31,8 @@
     <span class="who" id="who"></span>
   </div>
 </header>
+
+<div class="notice" id="notice" role="status" hidden></div>
 
 <main id="view" class="view" aria-live="polite"></main>
 
