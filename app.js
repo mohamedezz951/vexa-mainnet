@@ -40,6 +40,13 @@
       '<rect y="5.33" width="24" height="5.34" fill="#dd0000"/>' +
       '<rect y="10.67" width="24" height="5.33" fill="#ffce00"/>' + end;
   }
+  /* The streak icon is drawn too: the fire emoji has no glyph on some devices
+     and shows as an empty box there. */
+  function flameSvg(cls) {
+    return '<svg viewBox="0 0 16 16" class="' + (cls || 'ico-svg') + '" aria-hidden="true" focusable="false" role="presentation">' +
+      '<path d="M8.1 1.1c.5 1.9-.4 3-.9 3.9-.5.9-.9 1.6-.3 2.5.7-.5 1.2-1.2 1.5-2.1 1.4 1.2 2.3 2.6 2.3 4.2 0 2.6-2 4.5-4.6 4.5S1.5 12.2 1.5 9.6c0-2.2 1.4-3.9 3-5.4.9-.9 1.6-1.8 2-3.1.6.5 1.1 1.1 1.6 1.9z" fill="currentColor"/>' +
+      '</svg>';
+  }
   var SPEECH = { en: 'en-GB', ar: 'ar-EG', zh: 'zh-CN', de: 'de-DE', fr: 'fr-FR', es: 'es-ES' };
   var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var SECTIONS = [
@@ -549,7 +556,7 @@
     { id: 'first', name: 'First lesson', ico: '\u25C6', test: function (st) { return totalDone() >= 1; } },
     { id: 'five', name: 'Five lessons', ico: '\u25C7', test: function (st) { return totalDone() >= 5; } },
     { id: 'perfect', name: 'Perfect quiz', ico: '\u2605', test: function (st) { return !!st.perfect; } },
-    { id: 'streak7', name: 'Seven day streak', ico: '\uD83D\uDD25', test: function () { return streak() >= 7; } },
+    { id: 'streak7', name: 'Seven day streak', ico: flameSvg('ico-svg'), test: function () { return streak() >= 7; } },
     { id: 'level', name: 'A level complete', ico: '\u25B2', test: function () { return anyLevelDone(); } }
   ];
   function totalDone() {
@@ -927,7 +934,7 @@
     if (xpEl) xpEl.textContent = (store.xp || 0) + ' XP';
     var s = streak();
     streakEl.className = 'streak' + (s > 0 ? ' on' : '');
-    streakEl.innerHTML = s > 0 ? '\uD83D\uDD25 ' + s : '';
+    streakEl.innerHTML = s > 0 ? flameSvg('ico-svg streak-ico') + '<span>' + s + '</span>' : '';
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-nav]'), function (a) {
       var k = a.getAttribute('data-nav');
