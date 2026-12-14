@@ -66,6 +66,7 @@ button{font:inherit}
   width:30px;height:30px;border-radius:10px;font-size:15px;
   box-shadow:0 8px 18px -8px rgba(185,143,66,.8), inset 0 1px 0 rgba(255,255,255,.4);
 }
+img.logo-mark.small{display:block;object-fit:cover;background:none;flex:0 0 auto}
 .top-right{display:flex;align-items:center;gap:10px}
 .streak{
   display:none;align-items:center;gap:5px;
