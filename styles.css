@@ -411,3 +411,7 @@ h1{font-size:22px;margin:6px 0 4px}
   color:#f0e3c6;font-size:13px;line-height:1.55;
 }
 .notice[hidden]{display:none}
+
+/* footer legal links */
+.footer a{color:#8ea2d6;text-decoration:none}
+.footer a:hover,.footer a:focus{text-decoration:underline}
