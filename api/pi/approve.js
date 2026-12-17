@@ -1,7 +1,10 @@
-// Vercel Serverless Function — Testnet only
-// Migrated from netlify/functions/approve.js
+// Vercel Serverless Function — Pi mainnet app.
 // Route: POST /api/pi/approve
-// Env: PI_SECRET_KEY (Testnet Pi app secret — NOT the Mainnet value)
+// Env: PI_SECRET_KEY (this mainnet app's Server API Key, from the Pi Developer Portal)
+//
+// Phase I of the Pi payment flow: the browser hands the payment id to this
+// function, which marks the payment approved so the Pioneer can sign the
+// transaction in the Pi payment sheet.
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {

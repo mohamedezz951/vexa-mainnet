@@ -1,8 +1,7 @@
-// Vercel Serverless Function — Testnet only
-// Migrated from netlify/functions/complete.js, plus server-side Supabase recording.
+// Vercel Serverless Function — Pi mainnet app.
 // Route: POST /api/pi/complete
 // Env:
-//   PI_SECRET_KEY (Testnet Pi app secret — NOT the Mainnet value)
+//   PI_SECRET_KEY (this mainnet app's Server API Key, from the Pi Developer Portal)
 //   SUPABASE_URL (e.g. https://valmvuperfpsftqoptbp.supabase.co)
 //   SUPABASE_SERVICE_ROLE_KEY (preferred, server-only — never put in frontend code)
 //     — if it is not set, SUPABASE_ANON_KEY is used as a fallback, but only if the
