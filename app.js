@@ -300,7 +300,18 @@
   function startPay(btn) {
     if (btn) btn.disabled = true;
     payStatus('Opening the Pi payment sheet\u2026', 'pending');
+    var done = false;
+    /* Display only: outside the Pi Browser app the SDK can wait forever, so the
+       button frees itself and says where the payment really runs. The Pi call
+       itself is never cancelled, so it still completes if it answers late. */
+    var guard = setTimeout(function () {
+      if (done) return;
+      payStatus('Pi has not answered. If no payment sheet opened, open Vexa inside the Pi Browser app and tap Pay 1 Pi there.', 'err');
+      if (btn) btn.disabled = false;
+    }, 15000);
     ensurePiPayments().then(runPayment).then(function (res) {
+      done = true;
+      clearTimeout(guard);
       var dto = res.dto || {};
       var tx = dto.transaction || {};
       store.lastPay = {
@@ -318,6 +329,8 @@
       payStatus('Paid ' + store.lastPay.amount + ' Pi. Payment id ' + store.lastPay.id + ' \u00b7 TxID ' + (store.lastPay.txid || 'not returned') + '.', 'ok');
       route();
     }).catch(function (e) {
+      done = true;
+      clearTimeout(guard);
       payStatus((e && e.message) || String(e), 'err');
       if (btn) btn.disabled = false;
     });
