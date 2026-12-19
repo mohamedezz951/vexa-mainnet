@@ -309,6 +309,18 @@
       btn.textContent = signingIn ? 'Signing in\u2026' : 'Sign in with Pi';
     }
   }
+  /* The signed-in account, with its way out, on the home screen: signing out
+     used to be reachable only from the Progress page. */
+  function accountCard() {
+    if (!store.piUser || !store.piUser.uid) return '';
+    return '<div class="card account">' +
+      '<div class="eyebrow" style="margin:0 0 6px">Signed in with Pi</div>' +
+      '<div class="name">@' + esc(store.piUser.username || 'pi') + '</div>' +
+      '<div class="sub" style="margin-top:4px">This account keeps its progress in this browser on this device.</div>' +
+      '<button class="btn" id="home-signout" type="button" style="margin-top:10px">Sign out</button>' +
+      '</div>';
+  }
+
   function signInCard() {
     if (store.piUser) return '';
     return '<div class="card signin">' +
@@ -645,6 +657,7 @@
       '<h1>' + (store.piUser ? 'Hi ' + esc(store.piUser.username || 'there') : 'Hi there') + '</h1>' +
       '<p class="lead">Pick a language. Every lesson ends with a short quiz; 60% or more marks it complete.</p>' +
       signInCard() +
+      accountCard() +
       '<div class="grid two">' + cards + '</div>' +
       (s > 1 ? '<p class="lead" style="margin-top:20px">' + s + ' days in a row. Keep it going.</p>' : '');
   }
@@ -977,6 +990,8 @@
     }
     var signinBtn = document.getElementById('signin');
     if (signinBtn) signinBtn.addEventListener('click', signIn);
+    var homeSignout = document.getElementById('home-signout');
+    if (homeSignout) homeSignout.addEventListener('click', signOut);
     var signoutBtn = document.getElementById('signout');
     if (signoutBtn) signoutBtn.addEventListener('click', signOut);
     var reset = document.getElementById('reset');
