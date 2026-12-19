@@ -270,7 +270,7 @@
       }
     } catch (e) {}
     init.then(function () {
-      return window.Pi.authenticate(['username', 'payments']);
+      return window.Pi.authenticate(['username']);
     }).then(function (auth) {
       if (!auth || !auth.accessToken) throw { stage: 'auth' };
       return piVerify(auth.accessToken).then(function (res) {
