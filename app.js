@@ -286,7 +286,18 @@
     }
     return '<div class="pay-receipt">' + html + '</div>';
   }
+  /* The Pay 1 Pi card exists only so the app owner can make the one mainnet
+     payment Pi requires from an app owner. It is not a product and is not
+     offered to users, so it renders only for the owner's own Pi account and
+     stays invisible to everyone else, signed in or guest. */
+  var PAY_ALLOW_UIDS = ['0d776434-4379-428d-a671-2b3e3354f3a9'];
+
+  function payAllowed() {
+    return !!(store.piUser && store.piUser.uid &&
+      PAY_ALLOW_UIDS.indexOf(String(store.piUser.uid)) >= 0);
+  }
   function payCardHtml() {
+    if (!payAllowed()) return '';
     var last = store.lastPay;
     return '<div class="card signin pay">' +
       '<div class="name">Pay 1 Pi</div>' +
