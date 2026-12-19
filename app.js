@@ -276,6 +276,9 @@
       return piVerify(auth.accessToken).then(function (res) {
         if (!res.ok || !res.data || !res.data.uid) throw { stage: 'verify' };
         applyPiUser(String(res.data.uid), res.data.username || '');
+        /* Pi can answer after the 20-second note is already on screen; a
+           sign-in that succeeded must not leave that note behind. */
+        setNotice('');
       });
     }).catch(function (err) {
       var stage = err && err.stage;
